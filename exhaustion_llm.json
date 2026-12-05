@@ -1,77 +1,79 @@
 {
- "date": "2026-11-28",
- "generated_utc": "2026-11-28T15:08:44+00:00",
+ "date": "2026-12-05",
+ "generated_utc": "2026-12-05T15:16:41+00:00",
  "themes": {
   "ai": {
    "theme": "ai",
    "extremity": -4,
-   "kol_unanimity": "split",
+   "kol_unanimity": "bearish",
    "direction_2wk": "cooler",
    "evidence": [
-    "Nvidia fell ~48% from October peak amid SEC accounting-probe reports and Jensen Huang leadership turmoil (Yahoo Finance)",
-    "London Business School/Cambridge study put AI bubble probability at 97% in September before the selloff erased trillions (BigGo Finance/DigitalToday)",
-    "Kobeissi Letter framed the rout as '-$6 Trillion In 45 Days' while Allianz called it a correction, not a popped bubble",
-    "Dan Ives kept calling it a 'golden buying opportunity' and panic-driven selloff while Michael Burry closed his AI shorts entirely, turning 'temporarily bullish'"
+    "Nvidia fell nearly 8% on Dec 4, 2026, its steepest one-day drop since Nov 20, on AI-ROI skepticism (GuruFocus)",
+    "Fed's Nov Financial Stability Report flagged $3T+ in off-balance-sheet AI datacenter commitments; banks pulling back from datacenter financing amid a liquidity crunch (Bloomberg/TokenPost)",
+    "AI-bubble-burst prediction market odds for Dec 31 jumped from 12% to 20.6% in 24 hours (TokenPost)",
+    "Fund managers slashed tech overweight from 37% to 12% in November, the biggest monthly cut since 2006, even as retail kept buying dips (AAII/BofA survey data)",
+    "Michael Burry ranked Nvidia 44th of 60 stocks and remains heavily short AI names, while a hedge fund veteran says 'true capitulation' washout still hasn't occurred"
    ]
   },
   "grid": {
    "theme": "grid",
-   "extremity": -3,
+   "extremity": 2,
    "kol_unanimity": "split",
    "direction_2wk": "cooler",
    "evidence": [
-    "Oklo down 75% YTD, 'wiped out much of the enthusiasm that lifted nuclear startups' (247wallst)",
-    "Whipsaw action: NuScale +13%/Oklo +7% days after both fell 8-9% in the same two-week span, headlines asking if the selloff is 'finally exhausted'",
-    "Mark Cuban warns of AI power overbuild turning data centers into 'pickleball courts'; nuclear CEO admits 'capital can easily rotate out of a theme in a day or in a week'",
-    "Despite the rout, consensus analyst targets still imply ~100-150% upside for Oklo/NuScale and Goldman Sachs remains constructive on SMRs for hyperscaler demand"
+    "NuScale shares have collapsed more than 80% from 2026 highs with BofA slashing targets to $4, while Oklo (-62%) and Nano Nuclear (-48%) show capitulation-grade price action in the speculative nuclear sub-theme",
+    "GE Vernova still holds a 21-of-29 analyst 'Strong Buy' consensus and touts a $176B order backlog, but Baird/Citi downgrades cite 'oversupply concerns' and valuation stretch (30-40x forward earnings)",
+    "Violent single-month swings in flagship names (GEV $699\u2192$841\u2192$785; Vertiv $166\u2192$205\u2192$191) signal distribution/indecision rather than euphoric grinding higher",
+    "Political backlash is now mainstream: Democratic midterm wins spooked AI/data-center stocks, and voters rejected data centers in 40 of 41 tracked local referenda in early November 2026"
    ]
   },
   "robotics": {
    "theme": "robotics",
    "extremity": 4,
    "kol_unanimity": "split",
-   "direction_2wk": "hotter",
+   "direction_2wk": "cooler",
    "evidence": [
-    "China's humanoid stocks swung from a 23.6% seven-session drawdown to a 150-stock limit-up rally within the same week (Nov 16-23, 2026)",
-    "Unitree, Dobot, and Geekplus fell 60-80% from 2026 highs even as a separate Chinese humanoid IPO was 8000x oversubscribed",
-    "NDRC officials and VCs are openly warning of a 'robot bubble' bursting while Musk predicts 20,000 Optimus/week production and chores-capable robots within 18 months",
-    "Korean brokerage forecast of 7.87M humanoid units by 2040 sent multiple stocks to daily limit-up on Nov 27, 2026"
+    "46 China A-share humanoid stocks hit limit-up in one session on Tesla Optimus Gen-3 summit/shareholder-meeting catalysts (futunn.com, Dec 2026)",
+    "Korean robot stocks (Rainbow Robotics, Robotis) surged 72% in a month then plunged 10-12% in a single day as AI sentiment reversed (Seoul Economic Daily, Dec 4 2026)",
+    "SoftBank, ARK, and 72-to-22 ETF fund-holder growth in KOID/HUMN show institutional FOMO even as Goldman pegs humanoid TAM at $138B (keyt.com, Dec 2026)",
+    "Bank of England flagged AI-related investment concentration risk to global markets same week China imposed robot export controls, triggering a 1.9% HSTECH opening drop (Longbridge Weekly Recap, Dec 5 2026)"
    ]
   },
   "defense": {
    "theme": "defense",
-   "extremity": 3,
+   "extremity": 4,
    "kol_unanimity": "split",
    "direction_2wk": "hotter",
    "evidence": [
-    "Indian defense stocks up 135% in 6 months with analysts projecting 200% more, BEML hitting 52-week highs on 17% single-day gains (Nov 27)",
-    "Mizuho calls US defense primes 'underappreciated' (Nov 24) while simultaneously rating Rocket Lab 'Underperform' and space peers 'Outperform' - split coverage",
-    "SpaceX stock fell 11-13% over the past month and sits below its IPO price despite 161% revenue growth and historic FCC million-satellite approval - sell-the-news pattern",
-    "CNBC and Deutsche Bank explicitly flag 'bubble' concerns and 'peak valuation' even as PE money floods defense tech"
+    "Mizuho called the defense industry 'underappreciated,' driving a 7.4% median weekly gain for A&D stocks with BofA targets implying up to 41% upside (Seeking Alpha, Investorideas, Nov 24-30)",
+    "FCC approval for up to one million SpaceX satellites and a new 2x leveraged 'Triple Threat Long Space' ETF launch signal retail/speculative froth (Stocktwits, Nov 2026)",
+    "Anduril CEO Brian Schimpf publicly admitted 'I do think there's a bit of a bubble' in defense tech even as PE capital keeps pouring in (CNBC/Fortune, Oct 2026)",
+    "Rheinmetall crashed ~25% in November on a second guidance cut, then saw analysts call the selloff 'excessive' and buyers return within days (Reuters Breakingviews, MarketScreener, Nov 2026)"
    ]
   },
   "health": {
    "theme": "health",
-   "extremity": 2,
+   "extremity": 3,
    "kol_unanimity": "split",
    "direction_2wk": "hotter",
    "evidence": [
-    "Hedge funds rotated out of crowded AI positions into healthcare after the AI-stock selloff (The Edge Malaysia, Nov 2026)",
-    "Healthcare/biotech captured 'safe-haven' fund flows amid AI volatility, citing mRNA cancer vaccine breakthroughs (Refinitiv Lipper Alpha, Nov 22 2026)",
-    "Pharma/biotech led 52-week highs (23 stocks) even as broader market breadth was weak (229 stocks hit lows) (MarketsMojo, Nov 27 2026)",
-    "GLP-1 leaders face fresh caution: Novo/Lilly label warnings, GoodRx downgrade -20%, and Lilly bulls flagging 'priced for perfection' valuation risk (Finimize; Motley Fool, Nov 2026)"
+    "BMO: money leaving AI stocks is flowing into biotech, Sanofi's $41B Insmed deal fueling 'who's next' speculation",
+    "Novo Nordisk sentiment near capitulation \u2014 Reddit 'uniformly bearish,' stock >50% below 52-week high, unusual sell ratings",
+    "GE Healthcare AI-imaging RSNA showcase sparked 'decidedly bullish' Wall Street sentiment and insider buying surge",
+    "Morningstar ranks healthcare third-most overvalued US sector even as genomics/AI-health narratives call the theme 'booming'",
+    "Tempus AI facing heightened short-selling and Burry-style AI-bubble skepticism despite genomics-AI bull case"
    ]
   },
   "outlier": {
    "theme": "outlier",
-   "extremity": -3,
+   "extremity": -1,
    "kol_unanimity": "split",
    "direction_2wk": "cooler",
    "evidence": [
-    "GE Vernova down 37% from its June peak and described as 'deep in bear-market territory' despite beat-and-raise earnings (JournalArta, Nov 28)",
-    "Coinbase down ~64% from 52-week high amid 'crypto winter' narrative, revenue down 29% YoY (Motley Fool, Nov 22)",
-    "Palantir down ~25% from October record with 'bubble deflate' framing despite 96% revenue growth; Wall Street split with targets from $80 (Jefferies) to $229 average (GuruFocus, Nov 11)",
-    "SpaceX/SPCX trading below its $135 IPO price; Tesla retail sentiment on Stocktwits flipped to 'extremely bearish' even as Cathie Wood/ARK maintains a $4,400 2031 price target"
+    "Coinbase hit a 3-year low, down >70% from ATH amid 'Extreme Fear' crypto sentiment and $818M in liquidations (Investing.com/KuCoin, Dec 3-4)",
+    "Palantir described as having bears 'winning' despite raised guidance, called a 'bear raid on tech stocks' (Yahoo Finance, Dec 1)",
+    "GE Vernova downgraded to Neutral with price target cut from $807 to $590 on oversupply fears, even as GEV's monthly sentiment index had been at 'Greed' (CNBC/CFGI, Dec 4)",
+    "Tesla shares up ~14-15% purely on SpaceX merger speculation while GLJ Research's Gordon Johnson and Gary Black publicly warn SPCX investors would be diluted ~50% with 'NO say' (Benzinga, Dec 3-4)"
    ]
   }
  }

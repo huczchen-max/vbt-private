@@ -79,31 +79,13 @@
   }
  ],
  "snapshot": {
-  "date": "2026-11-28",
-  "account_equity": 78622.47,
-  "vbt2_budget": 31448.99,
-  "stock_sleeve": 25159.19,
-  "options_sleeve": 6289.8,
-  "options_committed": 6179.0,
+  "date": "2026-12-05",
+  "account_equity": 83736.37,
+  "vbt2_budget": 33494.55,
+  "stock_sleeve": 26795.64,
+  "options_sleeve": 6698.91,
+  "options_committed": 5812.0,
   "options_sizing": [
-   {
-    "ticker": "PWR",
-    "strategy": "BULL_PUT_SPREAD",
-    "contracts": 1,
-    "max_loss_total": 2280.0
-   },
-   {
-    "ticker": "NET",
-    "strategy": "BULL_PUT_SPREAD",
-    "contracts": 1,
-    "max_loss_total": 1055.0
-   },
-   {
-    "ticker": "ZBRA",
-    "strategy": "BULL_PUT_SPREAD",
-    "contracts": 1,
-    "max_loss_total": 845.0
-   },
    {
     "ticker": "EMR",
     "strategy": "BULL_PUT_SPREAD",
@@ -111,16 +93,22 @@
     "max_loss_total": 884.0
    },
    {
-    "ticker": "PLTR",
-    "strategy": "BULL_PUT_SPREAD",
-    "contracts": 1,
-    "max_loss_total": 765.0
-   },
-   {
     "ticker": "P",
     "strategy": "BULL_PUT_SPREAD",
+    "contracts": 4,
+    "max_loss_total": 1400.0
+   },
+   {
+    "ticker": "DE",
+    "strategy": "BULL_PUT_SPREAD",
     "contracts": 1,
-    "max_loss_total": 350.0
+    "max_loss_total": 2635.0
+   },
+   {
+    "ticker": "RTX",
+    "strategy": "BULL_PUT_SPREAD",
+    "contracts": 1,
+    "max_loss_total": 893.0
    }
   ],
   "book": {
@@ -131,7 +119,7 @@
     "door_at_entry": "IN-TREND",
     "target_weight": 0.27,
     "notional_at_entry": 8627.31,
-    "current_close": 646.95,
+    "current_close": 727.08,
     "door_now": "IN-TREND"
    },
    "GH": {
@@ -141,7 +129,7 @@
     "door_at_entry": "IN-TREND",
     "target_weight": 0.253,
     "notional_at_entry": 8087.93,
-    "current_close": 156.04,
+    "current_close": 164.36,
     "door_now": "IN-TREND"
    },
    "LLY": {
@@ -151,7 +139,7 @@
     "door_at_entry": "IN-TREND",
     "target_weight": 0.241,
     "notional_at_entry": 7718.8,
-    "current_close": 1392.38,
+    "current_close": 1424.07,
     "door_now": "IN-TREND"
    },
    "BE": {
@@ -161,7 +149,7 @@
     "door_at_entry": "IN-TREND",
     "target_weight": 0.236,
     "notional_at_entry": 7565.96,
-    "current_close": 163.02,
+    "current_close": 215.51,
     "door_now": "IN-TREND"
    }
   }

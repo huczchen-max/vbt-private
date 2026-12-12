@@ -1,34 +1,33 @@
 prices 100/196
 prices 196/196
-tracked 194 names; doors {'BROKEN': 114, 'IN-TREND': 73, 'ENTRY-BOTTOM': 4, 'ENTRY-MACROSS': 3}; events this run 5
-  ai        etf=IN-TREND/Mixed breadth intact 55.7% uptrend 34.4%
-  grid      etf=BROKEN/Mixed breadth intact 12.5% uptrend 9.4%
-  robotics  etf=BROKEN/Mixed breadth intact 38.5% uptrend 23.1%
-  defense   etf=BROKEN/Mixed breadth intact 19.4% uptrend 25.8%
-  health    etf=IN-TREND/Uptrend breadth intact 61.3% uptrend 41.9%
-  outlier   etf=IN-TREND/Uptrend breadth intact 28.6% uptrend 14.3%
+tracked 194 names; doors {'BROKEN': 115, 'IN-TREND': 68, 'ENTRY-BOTTOM': 6, 'ENTRY-MACROSS': 5}; events this run 10
+  ai        etf=IN-TREND/Mixed breadth intact 50.8% uptrend 36.1%
+  grid      etf=BROKEN/Mixed breadth intact 12.5% uptrend 6.2%
+  robotics  etf=BROKEN/Mixed breadth intact 30.8% uptrend 23.1%
+  defense   etf=BROKEN/Mixed breadth intact 22.6% uptrend 22.6%
+  health    etf=IN-TREND/Uptrend breadth intact 61.3% uptrend 51.6%
+  outlier   etf=IN-TREND/Uptrend breadth intact 14.3% uptrend 14.3%
 status=ok
 exhaustion: 37 symbols, 1 flagged (score>=2)
   CACI   TOP-exhaustion 2/5: bear_divergence, extended_top_decile
-ai        extremity -4 (bearish, cooler)
-grid      extremity 2 (split, cooler)
-robotics  extremity 4 (split, cooler)
-defense   extremity 4 (split, hotter)
+ai        extremity -4 (split, hotter)
+grid      extremity -3 (split, cooler)
+robotics  extremity 3 (split, cooler)
+defense   extremity -2 (split, cooler)
 health    extremity 3 (split, hotter)
-outlier   extremity -1 (split, cooler)
-skip MU: vol gate (IV-RV -0.5353)
-skip MPWR: vol gate (IV-RV -0.5858)
-skip HPE: vol gate (IV-RV -0.4529)
-skip PWR: vol gate (IV-RV -0.1967)
-skip BE: vol gate (IV-RV -0.6209)
-skip SDGR: vol gate (IV-RV -0.1791)
-skip PLTR: vol gate (IV-RV -0.1557)
-skip HOOD: no usable chain for BULL_PUT_SPREAD
+outlier   extremity -4 (split, cooler)
+skip ITRI: no usable chain for BULL_PUT_SPREAD
+skip DUK: no usable chain for BULL_PUT_SPREAD
+skip PWR: vol gate (IV-RV -0.1753)
+skip SAIC: vol gate (IV-RV -0.1184)
+skip PLTR: vol gate (IV-RV -0.1294)
+skip HPE: vol gate (IV-RV -0.4275)
 skip MDB: vol gate (IV-RV -0.3175)
 skip TER: vol gate (IV-RV -0.3546)
-options engine: 4 new proposals, 10 open, 15 journal events
-  BULL_PUT_SPREAD   ZBRA   [BULL-NORMAL] exp 2027-01-15 short 300.0 credit 3.38 max_loss 16.62
-  BULL_PUT_SPREAD   LMT    [BULL-NORMAL] exp 2027-01-15 short 565.0 credit 1.63 max_loss 28.37
-  CALL_DEBIT_SPREAD CACI   [BULL-PARABOLIC] exp 2027-01-15 short 770.0 debit 23.25 max_loss 23.25  (EXPERIMENTAL)
-  BULL_PUT_SPREAD   REGN   [BULL-NORMAL] exp 2027-01-15 short 920.0 credit 5.87 max_loss 44.13
-thesis-paper: equity $83,736, budget $33,495, book ['MU', 'GH', 'LLY', 'BE'], options sized 4 ($5,812/6,699)
+options engine: 5 new proposals, 15 open, 15 journal events
+  BULL_PUT_SPREAD   DUOL   [BULL-NORMAL] exp 2027-01-22 short 149.0 credit 2.25 max_loss 6.75
+  BULL_PUT_SPREAD   META   [BULL-NORMAL] exp 2027-01-22 short 620.0 credit 6.2 max_loss 28.8
+  BULL_PUT_SPREAD   EW     [BULL-NORMAL] exp 2027-01-15 short 95.0 credit 0.28 max_loss 4.72
+  BULL_PUT_SPREAD   ABBV   [BULL-NORMAL] exp 2027-01-22 short 260.0 credit 0.65 max_loss 9.35
+  CASH_SECURED_PUT  ISRG   [RANGE] exp 2027-01-22 short 350.0 credit 5.33 max_loss 344.67
+thesis-paper: equity $80,236, budget $32,094, book ['MU', 'GH', 'LLY', 'BE'], options sized 5 ($6,284/6,419)

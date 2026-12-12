@@ -79,12 +79,12 @@
   }
  ],
  "snapshot": {
-  "date": "2026-12-05",
-  "account_equity": 83736.37,
-  "vbt2_budget": 33494.55,
-  "stock_sleeve": 26795.64,
-  "options_sleeve": 6698.91,
-  "options_committed": 5812.0,
+  "date": "2026-12-12",
+  "account_equity": 80236.07,
+  "vbt2_budget": 32094.43,
+  "stock_sleeve": 25675.54,
+  "options_sleeve": 6418.89,
+  "options_committed": 6284.0,
   "options_sizing": [
    {
     "ticker": "EMR",
@@ -109,6 +109,12 @@
     "strategy": "BULL_PUT_SPREAD",
     "contracts": 1,
     "max_loss_total": 893.0
+   },
+   {
+    "ticker": "EW",
+    "strategy": "BULL_PUT_SPREAD",
+    "contracts": 1,
+    "max_loss_total": 472.0
    }
   ],
   "book": {
@@ -119,7 +125,7 @@
     "door_at_entry": "IN-TREND",
     "target_weight": 0.27,
     "notional_at_entry": 8627.31,
-    "current_close": 727.08,
+    "current_close": 756.75,
     "door_now": "IN-TREND"
    },
    "GH": {
@@ -129,7 +135,7 @@
     "door_at_entry": "IN-TREND",
     "target_weight": 0.253,
     "notional_at_entry": 8087.93,
-    "current_close": 164.36,
+    "current_close": 162.03,
     "door_now": "IN-TREND"
    },
    "LLY": {
@@ -139,7 +145,7 @@
     "door_at_entry": "IN-TREND",
     "target_weight": 0.241,
     "notional_at_entry": 7718.8,
-    "current_close": 1424.07,
+    "current_close": 1374.86,
     "door_now": "IN-TREND"
    },
    "BE": {
@@ -149,7 +155,7 @@
     "door_at_entry": "IN-TREND",
     "target_weight": 0.236,
     "notional_at_entry": 7565.96,
-    "current_close": 215.51,
+    "current_close": 175.94,
     "door_now": "IN-TREND"
    }
   }

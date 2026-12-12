@@ -653,3 +653,44 @@ date,signal,ticker,name,tag,close,dd_pct,max_dd_26w_pct,to_high_pct,prior_52w_hi
 2026-12-05,BOTTOM,VRDN,"Viridian Therapeutics, Inc.",SPEC,38.55,-0.7,-50.8,0.7,38.82,4.4,Healthcare,Biotechnology,,-18.653467,-63.5,0.0,-0.22
 2026-12-05,BOTTOM,WS,"Worthington Steel, Inc.",SPEC,39.85,-15.3,-32.3,18.1,47.06,2.0,Basic Materials,Steel,,8.569892,212.4,-0.7,-1.47
 2026-12-05,BOTTOM,YMM,Full Truck Alliance Co. Ltd.,QUALITY,9.09,-20.4,-42.7,25.6,11.42,9.5,Technology,Software - Application,15.947369,10.412418,6.8,35.9,6.32
+2026-12-12,DROP,VCYT,,,29.8,-50.7,-60.1,103.0,60.49,,,,,,,,
+2026-12-12,DROP,CPRI,,,16.61,-36.4,-50.1,57.3,26.12,,,,,,,,
+2026-12-12,DROP,STVN,,,14.5,-35.8,-41.7,55.9,22.6,,,,,,,,
+2026-12-12,GRADUATED,GRND,,,17.13,-1.2,-40.7,1.2,17.34,,,,,,,,
+2026-12-12,DROP,BV,,,9.5,-35.1,-44.6,54.0,14.63,,,,,,,,
+2026-12-12,DROP,OMCL,,,32.25,-36.4,-36.5,57.3,50.74,,,,,,,,
+2026-12-12,DROP,RIOT,,,16.47,-42.4,-56.1,73.5,28.57,,,,,,,,
+2026-12-12,DROP,TRIP,,,7.94,-46.4,-54.3,91.1,15.17,,,,,,,,
+2026-12-12,DROP,DFH,,,8.84,-58.0,-62.1,138.1,21.05,,,,,,,,
+2026-12-12,DROP,NVO,,,40.67,-31.5,-37.1,46.0,59.37,,,,,,,,
+2026-12-12,DROP,SANM,,,159.02,-38.8,-48.1,63.3,259.73,,,,,,,,
+2026-12-12,DROP,STAA,,,24.34,-25.0,-36.8,33.4,32.47,,,,,,,,
+2026-12-12,DROP,AS,,,30.43,-27.5,-36.3,37.9,41.96,,,,,,,,
+2026-12-12,DROP,DORM,,,133.76,-5.8,-23.8,6.1,141.97,,,,,,,,
+2026-12-12,DROP,BX,,,113.25,-27.9,-36.6,38.7,157.02,,,,,,,,
+2026-12-12,DROP,KKR,,,90.1,-32.6,-40.4,50.4,135.54,,,,,,,,
+2026-12-12,DROP,CXM,,,6.01,-26.3,-45.3,35.8,8.16,,,,,,,,
+2026-12-12,DROP,HUT,,,55.92,-55.2,-63.2,123.2,124.83,,,,,,,,
+2026-12-12,GRADUATED,ARQT,,,32.15,0.0,-23.8,-0.2,32.07,,,,,,,,
+2026-12-12,GRADUATED,QNST,,,21.61,0.0,-31.6,-2.5,21.08,,,,,,,,
+2026-12-12,GRADUATED,BRZE,,,46.55,-0.2,-43.4,0.2,46.64,,,,,,,,
+2026-12-12,GRADUATED,RYTM,,,125.67,0.0,-25.5,-3.6,121.15,,,,,,,,
+2026-12-12,GRADUATED,SPOT,,,633.95,0.0,-39.4,-0.5,630.52,,,,,,,,
+2026-12-12,GRADUATED,SWIM,,,9.37,0.0,-35.0,-4.7,8.93,,,,,,,,
+2026-12-12,BOTTOM,ABT,Abbott Laboratories,QUALITY,104.1,-15.3,-34.0,18.0,122.87,180.3,Healthcare,Medical Devices,38.84328,17.553917,14.5,9.7,6.07
+2026-12-12,BOTTOM,BBNX,"Beta Bionics, Inc.",SPEC,20.72,-35.0,-59.7,53.8,31.86,1.1,Healthcare,Medical Devices,,-9.333333,30.3,-65.3,-0.04
+2026-12-12,BREAKOUT,BEKE,KE Holdings Inc,SPEC,19.16,0.0,-27.6,-1.5,18.87,21.0,Real Estate,Real Estate Services,23.949999,14.214139,-8.9,7.1,6.3
+2026-12-12,BOTTOM,BL,"BlackLine, Inc.",QUALITY,24.7,-57.3,-57.8,137.5,58.67,1.4,Technology,Software - Application,38.007694,9.044745,8.5,5.4,0.14
+2026-12-12,BOTTOM,BLKB,"Blackbaud, Inc.",QUALITY,49.14,-23.5,-61.1,30.7,64.21,1.8,Technology,Software - Application,15.12,8.19,4.1,12.9,0.22
+2026-12-12,BOTTOM,BRZE,"Braze, Inc.",QUALITY,46.55,-0.2,-43.4,0.2,46.64,5.3,Technology,Software - Application,,47.5063,24.0,-11.9,0.21
+2026-12-12,BOTTOM,CLF,Cleveland-Cliffs Inc.,QUALITY,10.42,-30.9,-38.5,44.8,15.09,5.9,Basic Materials,Steel,,4.729098,18.5,-2.4,0.22
+2026-12-12,BOTTOM,EXTR,"Extreme Networks, Inc.",QUALITY,28.56,-15.3,-36.2,18.0,33.71,3.7,Technology,Communication Equipment,66.4186,18.087053,9.9,4.0,0.14
+2026-12-12,BOTTOM,HLI,"Houlihan Lokey, Inc.",QUALITY,131.72,-29.3,-39.2,41.4,186.31,9.1,Financial Services,Capital Markets,21.593443,15.175448,4.8,15.8,
+2026-12-12,BREAKOUT,HTHT,H World Group Limited,QUALITY,53.87,0.0,-25.4,-1.2,53.22,17.0,Consumer Cyclical,Lodging,35.913334,16.781614,11.3,19.6,6.84
+2026-12-12,BOTTOM,ISRG,"Intuitive Surgical, Inc.",QUALITY,402.67,-31.3,-42.4,45.6,586.24,139.6,Healthcare,Medical Instruments & Supplies,48.690445,32.292316,21.7,25.5,3.43
+2026-12-12,BOTTOM,JKHY,"Jack Henry & Associates, Inc.",QUALITY,153.46,-18.1,-33.1,22.1,187.39,10.7,Technology,Information Technology Services,21.07967,19.187634,8.8,20.0,0.4
+2026-12-12,BOTTOM,QNST,"QuinStreet, Inc.",QUALITY,21.61,0.0,-31.6,-2.5,21.08,1.2,Communication Services,Advertising Agencies,13.339506,11.187212,45.8,6.6,0.13
+2026-12-12,BOTTOM,SPOT,Spotify Technology S.A.,QUALITY,633.95,0.0,-39.4,-0.5,630.52,130.3,Communication Services,Internet Content & Information,38.63193,36.900875,16.3,15.7,1.42
+2026-12-12,BOTTOM,SWIM,"Latham Group, Inc.",QUALITY,9.37,0.0,-35.0,-4.7,8.93,1.1,Industrials,Building Products & Equipment,117.125,35.11994,12.5,1.6,0.05
+2026-12-12,BOTTOM,TM,Toyota Motor Corporation,QUALITY,209.44,-15.6,-30.9,18.5,248.29,245.7,Consumer Cyclical,Auto Manufacturers,9.550387,13.272497,8.6,8.1,-3042.25
+2026-12-12,BOTTOM,WAY,Waystar Holding Corp.,QUALITY,26.64,-22.8,-53.5,29.5,34.5,5.1,Healthcare,Health Information Services,38.057144,14.108674,21.2,10.7,0.35

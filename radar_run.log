@@ -1,40 +1,38 @@
-
-1 Failed download:
-['ACP']: OperationalError('database is locked')
-symbol directory: 6154 common-stock symbols
-scanned 200/6154
-scanned 1200/6154
-scanned 2200/6154
-scanned 3200/6154
+symbol directory: 6150 common-stock symbols
+scanned 200/6150
+scanned 1200/6150
+scanned 2200/6150
+scanned 3200/6150
 
 1 Failed download:
 ['MFICL']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2026-12-01 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
-scanned 4200/6154
-scanned 5200/6154
+
+1 Failed download:
+['OGN']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2026-11-09 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
+scanned 4200/6150
+
+1 Failed download:
+['SNTI']: YFException("The following 'Stock Splits' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2026-11-19 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
+scanned 5200/6150
 
 1 Failed download:
 ['YFOR']: YFException("The following 'Stock Splits' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2026-11-19 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
-scanned 6154/6154
-analyzed: 2641 symbols past liquidity floors
-BOTTOM: 20, BREAKOUT: 3, watchlist: 224
-  BOTTOM QUALITY BRZE   Braze, Inc.                dd -0.1%  cap 5.3B  0.1% to 52w high
-  BOTTOM QUALITY CAI    Caris Life Sciences, Inc.  dd -48.4%  cap 5.1B  93.8% to 52w high
-  BOTTOM QUALITY CBRL   Cracker Barrel Old Country dd -2.0%  cap 1.7B  2.1% to 52w high
-  BOTTOM QUALITY DOW    Dow Inc.                   dd -26.5%  cap 21.3B  36.0% to 52w high
-  BOTTOM QUALITY DVA    DaVita Inc.                dd -31.1%  cap 10.4B  45.1% to 52w high
-  BOTTOM QUALITY EL     Estee Lauder Companies, In dd -1.8%  cap 41.3B  1.8% to 52w high
-  BOTTOM QUALITY HALO   Halozyme Therapeutics, Inc dd -24.3%  cap 11.3B  32.2% to 52w high
-  BOTTOM SPEC    NOG    Northern Oil and Gas, Inc. dd -23.6%  cap 2.4B  30.9% to 52w high
-  BOTTOM SPEC    PRGS   Progress Software Corporat dd -18.2%  cap 1.6B  22.2% to 52w high
-  BOTTOM QUALITY PTRN   Pattern Group Inc. - Serie dd -21.5%  cap 4.0B  27.4% to 52w high
-  BOTTOM QUALITY RES    RPC, Inc.                  dd -30.6%  cap 1.2B  44.1% to 52w high
-  BOTTOM SPEC    RYTM   Rhythm Pharmaceuticals, In dd 0.0%  cap 8.4B  -0.8% to 52w high
-  BOTTOM QUALITY SG     Sweetgreen, Inc.           dd 0.0%  cap 1.6B  -11.3% to 52w high
-  BOTTOM QUALITY SPOT   Spotify Technology S.A.    dd 0.0%  cap 129.6B  -1.6% to 52w high
-  BOTTOM QUALITY SWIM   Latham Group, Inc.         dd 0.0%  cap 1.1B  -6.0% to 52w high
-  BOTTOM QUALITY TREX   Trex Company, Inc.         dd -1.0%  cap 5.4B  1.0% to 52w high
-  BOTTOM QUALITY TRUP   Trupanion, Inc.            dd -1.6%  cap 1.7B  1.6% to 52w high
-  BOTTOM SPEC    VRDN   Viridian Therapeutics, Inc dd -0.7%  cap 4.4B  0.7% to 52w high
-  BOTTOM SPEC    WS     Worthington Steel, Inc.    dd -15.3%  cap 2.0B  18.1% to 52w high
-  BOTTOM QUALITY YMM    Full Truck Alliance Co. Lt dd -20.4%  cap 9.5B  25.6% to 52w high
+scanned 6150/6150
+analyzed: 2644 symbols past liquidity floors
+BOTTOM: 15, BREAKOUT: 2, watchlist: 215
+  BOTTOM QUALITY ABT    Abbott Laboratories        dd -15.3%  cap 180.3B  18.0% to 52w high
+  BOTTOM SPEC    BBNX   Beta Bionics, Inc.         dd -35.0%  cap 1.1B  53.8% to 52w high
+  BOTTOM QUALITY BL     BlackLine, Inc.            dd -57.3%  cap 1.4B  137.5% to 52w high
+  BOTTOM QUALITY BLKB   Blackbaud, Inc.            dd -23.5%  cap 1.8B  30.7% to 52w high
+  BOTTOM QUALITY BRZE   Braze, Inc.                dd -0.2%  cap 5.3B  0.2% to 52w high
+  BOTTOM QUALITY CLF    Cleveland-Cliffs Inc.      dd -30.9%  cap 5.9B  44.8% to 52w high
+  BOTTOM QUALITY EXTR   Extreme Networks, Inc.     dd -15.3%  cap 3.7B  18.0% to 52w high
+  BOTTOM QUALITY HLI    Houlihan Lokey, Inc.       dd -29.3%  cap 9.1B  41.4% to 52w high
+  BOTTOM QUALITY ISRG   Intuitive Surgical, Inc.   dd -31.3%  cap 139.6B  45.6% to 52w high
+  BOTTOM QUALITY JKHY   Jack Henry & Associates, I dd -18.1%  cap 10.7B  22.1% to 52w high
+  BOTTOM QUALITY QNST   QuinStreet, Inc.           dd 0.0%  cap 1.2B  -2.5% to 52w high
+  BOTTOM QUALITY SPOT   Spotify Technology S.A.    dd 0.0%  cap 130.3B  -0.5% to 52w high
+  BOTTOM QUALITY SWIM   Latham Group, Inc.         dd 0.0%  cap 1.1B  -4.7% to 52w high
+  BOTTOM QUALITY TM     Toyota Motor Corporation   dd -15.6%  cap 245.7B  18.5% to 52w high
+  BOTTOM QUALITY WAY    Waystar Holding Corp.      dd -22.8%  cap 5.1B  29.5% to 52w high
 status=ok

@@ -1,33 +1,70 @@
 prices 100/196
+
+1 Failed download:
+['IRDM']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2026-09-15 00:00:00-04:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
 prices 196/196
-tracked 194 names; doors {'BROKEN': 115, 'IN-TREND': 68, 'ENTRY-BOTTOM': 6, 'ENTRY-MACROSS': 5}; events this run 10
-  ai        etf=IN-TREND/Mixed breadth intact 50.8% uptrend 36.1%
+tracked 193 names; doors {'BROKEN': 122, 'IN-TREND': 59, 'ENTRY-MACROSS': 7, 'ENTRY-BOTTOM': 5}; events this run 11
+  ai        etf=IN-TREND/Mixed breadth intact 39.3% uptrend 36.1%
   grid      etf=BROKEN/Mixed breadth intact 12.5% uptrend 6.2%
   robotics  etf=BROKEN/Mixed breadth intact 30.8% uptrend 23.1%
-  defense   etf=BROKEN/Mixed breadth intact 22.6% uptrend 22.6%
+  defense   etf=BROKEN/Mixed breadth intact 23.3% uptrend 23.3%
   health    etf=IN-TREND/Uptrend breadth intact 61.3% uptrend 51.6%
   outlier   etf=IN-TREND/Uptrend breadth intact 14.3% uptrend 14.3%
 status=ok
 exhaustion: 37 symbols, 1 flagged (score>=2)
-  CACI   TOP-exhaustion 2/5: bear_divergence, extended_top_decile
+  EW     TOP-exhaustion 2/5: bear_divergence, extended_top_decile
 ai        extremity -4 (split, hotter)
-grid      extremity -3 (split, cooler)
-robotics  extremity 3 (split, cooler)
-defense   extremity -2 (split, cooler)
+grid      extremity None (None, None)
+robotics  extremity 4 (split, hotter)
+defense   extremity 2 (split, hotter)
 health    extremity 3 (split, hotter)
-outlier   extremity -4 (split, cooler)
-skip ITRI: no usable chain for BULL_PUT_SPREAD
-skip DUK: no usable chain for BULL_PUT_SPREAD
-skip PWR: vol gate (IV-RV -0.1753)
-skip SAIC: vol gate (IV-RV -0.1184)
-skip PLTR: vol gate (IV-RV -0.1294)
+outlier   extremity 2 (split, hotter)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
 skip HPE: vol gate (IV-RV -0.4275)
-skip MDB: vol gate (IV-RV -0.3175)
-skip TER: vol gate (IV-RV -0.3546)
-options engine: 5 new proposals, 15 open, 15 journal events
-  BULL_PUT_SPREAD   DUOL   [BULL-NORMAL] exp 2027-01-22 short 149.0 credit 2.25 max_loss 6.75
-  BULL_PUT_SPREAD   META   [BULL-NORMAL] exp 2027-01-22 short 620.0 credit 6.2 max_loss 28.8
-  BULL_PUT_SPREAD   EW     [BULL-NORMAL] exp 2027-01-15 short 95.0 credit 0.28 max_loss 4.72
-  BULL_PUT_SPREAD   ABBV   [BULL-NORMAL] exp 2027-01-22 short 260.0 credit 0.65 max_loss 9.35
-  CASH_SECURED_PUT  ISRG   [RANGE] exp 2027-01-22 short 350.0 credit 5.33 max_loss 344.67
-thesis-paper: equity $80,236, budget $32,094, book ['MU', 'GH', 'LLY', 'BE'], options sized 5 ($6,284/6,419)
+skip MPWR: vol gate (IV-RV -0.4226)
+options engine: 5 new proposals, 17 open, 20 journal events
+  BULL_PUT_SPREAD   P      [BULL-NORMAL] exp 2027-01-15 short 120.0 credit 1.25 max_loss 3.75
+  BULL_PUT_SPREAD   ITRI   [BULL-NORMAL] exp 2027-01-15 short 95.0 credit 0.58 max_loss 9.42
+  BULL_PUT_SPREAD   PWR    [BULL-NORMAL] exp 2027-01-15 short 590.0 credit 3.25 max_loss 26.75
+  BULL_PUT_SPREAD   EMR    [BULL-NORMAL] exp 2027-01-29 short 150.0 credit 0.88 max_loss 9.12
+  BULL_PUT_SPREAD   HEI    [BULL-NORMAL] exp 2027-01-15 short 310.0 credit 2.12 max_loss 7.88
+thesis-paper: equity $88,123, budget $35,249, book ['MU', 'GH', 'LLY', 'BE'], options sized 5 ($7,012/7,050)

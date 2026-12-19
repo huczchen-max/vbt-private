@@ -1,420 +1,440 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-19",
  "top_n": 3,
- "generated_utc": "2026-12-12T19:58:22+00:00",
+ "generated_utc": "2026-12-19T10:16:00+00:00",
  "judgments": {
-  "DUOL": {
-   "ticker": "DUOL",
-   "llm_score": 58,
-   "conviction": "MEDIUM",
-   "thesis": "Duolingo deliberately sacrificed 2026 monetization for user growth and DAU/bookings are now reaccelerating for two straight quarters, but litigation overhang, a CFO exit, and thin pricing power keep this a recovery story rather than a clean breakout.",
-   "product_cycle": "mid",
-   "estimate_momentum": "up",
-   "moat": "some",
-   "red_flags": [
-    "Securities class-action lawsuit over DAU growth disclosures",
-    "CFO resignation disclosed with weak preliminary Q4'25 metrics",
-    "Stock down ~80% from all-time high, eroding investor trust",
-    "Gross margin pressure from rising generative AI/hosting costs",
-    "Forced de-monetization shows limited pricing power"
-   ],
-   "catalysts": [
-    "Continued DAU reacceleration toward Q4'26 25%+ growth target (bonus-linked)",
-    "2027 guidance signaling 'more balanced' growth/monetization approach",
-    "$400M buyback program execution",
-    "New AI features (Video Call, expanded course content) driving engagement",
-    "Potential re-rating as bookings growth climbs back toward double digits"
-   ],
-   "quant_score": 69.6,
-   "theme": "ai"
-  },
   "P": {
    "ticker": "P",
-   "llm_score": 74,
+   "llm_score": 64,
    "conviction": "MEDIUM",
-   "thesis": "Everpure is riding an early-innings AI/hyperscaler storage product cycle with accelerating guidance and share gains, but concentrated hyperscaler exposure and a rich valuation temper conviction.",
+   "thesis": "Everpure is riding an early-stage hyperscaler/AI data-infrastructure design-win cycle with accelerating revenue and RPO growth, but negative free cash flow, thin product margins, and unconfirmed hyperscaler revenue timing keep conviction capped at medium.",
    "product_cycle": "starting",
    "estimate_momentum": "up",
    "moat": "some",
    "red_flags": [
-    "hyperscaler customer concentration (two customers)",
-    "NAND flash purchase commitment exposure if demand slows",
-    "rich valuation (100x+ P/E) vulnerable to any guidance miss",
-    "lumpy, non-linear hyperscaler revenue recognition"
+    "Recent insider selling by CEO, CPO, and directors",
+    "Negative operating and free cash flow in recent quarters",
+    "Product gross margin at low end of guidance range amid NAND cost pressure",
+    "Hyperscaler revenue contribution not yet visible/datable, growth partly pricing/supply-tailwind driven",
+    "High valuation sensitivity causing sharp post-earnings swings despite beats"
    ],
    "catalysts": [
-    "additional hyperscaler design wins",
-    "FY28 hyperscale revenue acceleration",
-    "Modern Data Software monetization",
-    "Q4 FY27 earnings print"
+    "Conversion of second top-five hyperscaler design win into booked revenue in FY28",
+    "NAND/component pricing stabilization aiding margin recovery starting Q4",
+    "New AI-era data management platform rollout (production AI at scale)",
+    "Nutanix partnership momentum and cross-sell",
+    "Q4 FY27 earnings as proof point for durable hyperscaler revenue visibility"
    ],
-   "quant_score": 69.3,
+   "quant_score": 69.9,
    "theme": "ai"
   },
-  "META": {
-   "ticker": "META",
-   "llm_score": 72,
+  "HPE": {
+   "ticker": "HPE",
+   "llm_score": 66,
    "conviction": "MEDIUM",
-   "thesis": "Meta is funding a massive, network-effect-reinforcing AI buildout that is pressuring free cash flow and triggering near-term estimate cuts, but ad-tool monetization and 26% revenue growth suggest the Street's 'peak burn in 2027' thesis has support.",
-   "product_cycle": "mid",
+   "thesis": "HPE's AI systems and Juniper networking backlog is compounding at triple-digit rates and gaining share, but near-term estimate cuts on margin dilution and supply constraints temper conviction despite a clearly early-stage product cycle.",
+   "product_cycle": "starting",
    "estimate_momentum": "down",
-   "moat": "strong",
+   "moat": "some",
    "red_flags": [
-    "negative free cash flow and capex exceeding operating cash flow",
-    "$37.5B stock sale plus new non-voting Class C share dilution",
-    "$9.89B legal charge from teen mental health settlement",
-    "founder super-voting control / key-person governance risk"
+    "Gross margin compression as AI systems mix rises faster than traditional servers",
+    "Memory/NAND supply constraints capping revenue conversion through 2H2028",
+    "Large Juniper acquisition integration risk",
+    "Operating cash flow declined YoY in Q4 despite record backlog"
    ],
    "catalysts": [
-    "Q4 2026 earnings (guided $73-76B revenue) and 2027 capex guidance clarity",
-    "Scaling of gen-AI ad tools beyond 10M advertisers",
-    "Muse AI app user growth and monetization",
-    "Resolution of capex-vs-FCF narrative seen as 2027 'peak burn' inflection"
+    "$10.5B AI backlog conversion into FY27 revenue",
+    "Juniper Networks-for-AI ramp (orders up 300%+ YoY)",
+    "Supply availability improving through FY27 easing backlog-to-revenue conversion",
+    "$5B buyback authorization plus raised dividend supporting capital returns",
+    "Sovereign AI and enterprise private-cloud-AI order growth"
    ],
-   "quant_score": 67.6,
+   "quant_score": 68.9,
+   "theme": "ai"
+  },
+  "MPWR": {
+   "ticker": "MPWR",
+   "llm_score": 78,
+   "conviction": "HIGH",
+   "thesis": "MPWR is riding an accelerating AI data-center power-content cycle with raised guidance and broad estimate upgrades, but heavy insider selling and customer/competitive concentration risks temper otherwise strong momentum.",
+   "product_cycle": "mid",
+   "estimate_momentum": "up",
+   "moat": "some",
+   "red_flags": [
+    "Heavy insider selling with no offsetting purchases (CEO and EVP)",
+    "High customer concentration (>40% from a handful of data-center customers, ~22-26% indirect NVIDIA exposure)",
+    "Live restatement-related investigation and Nvidia order-cancellation allegations",
+    "Rich valuation (~75x trailing P/E) vulnerable to any AI capex slowdown",
+    "Emerging IVR competition from Analog Devices/Empower and TI"
+   ],
+   "catalysts": [
+    "800V GaN data center architecture ramp in 2027",
+    "New large data converter design win ramping next year",
+    "Capacity expansion to $8B by H2 2027 supporting continued beats",
+    "Enterprise Data growth floor raised to 150% YoY for 2026",
+    "Expansion into desktop AI, automotive, robotics, building automation"
+   ],
+   "quant_score": 68.3,
    "theme": "ai"
   },
   "ITRI": {
    "ticker": "ITRI",
-   "llm_score": 73,
+   "llm_score": 70,
    "conviction": "MEDIUM",
-   "thesis": "Itron is mid-cycle in converting its grid hardware install base into a higher-margin, AI-enabled software/recurring-revenue platform, with accelerating ARR and raised guidance offsetting weak relative strength and customer-concentration risk.",
+   "thesis": "Itron's Grid Edge Intelligence platform is driving accelerating bookings, backlog, and ARR with consistent EPS beats and raised guidance, but top-line growth remains lumpy and leverage/key-person risk temper conviction.",
+   "product_cycle": "starting",
+   "estimate_momentum": "up",
+   "moat": "some",
+   "red_flags": [
+    "High leverage (~$1.3B debt, variable rate)",
+    "Utility customer concentration and lumpy project-timing driven revenue",
+    "Key-person/personnel retention risk disclosed in filings; recent officer departure 8-K",
+    "Resiliency Solutions (Urbint/Locusview) dilutive to EPS near-term"
+   ],
+   "catalysts": [
+    "FY2027 guidance to be issued in February",
+    "Continued AMI 2.0 / grid-edge replacement cycle",
+    "Expansion into substation/transmission-level AI analytics",
+    "PG&E and other utility wildfire-resiliency deployments scaling",
+    "Q4 bookings expected to be the highest of the year"
+   ],
+   "quant_score": 65.8,
+   "theme": "grid"
+  },
+  "TLN": {
+   "ticker": "TLN",
+   "llm_score": 74,
+   "conviction": "MEDIUM",
+   "thesis": "TLN is mid-cycle in monetizing scarce nuclear/gas baseload via hyperscaler PPAs with expanding TAM and rising estimates, but high leverage and insider selling temper conviction despite the screen's weak trend signal.",
    "product_cycle": "mid",
    "estimate_momentum": "up",
    "moat": "some",
    "red_flags": [
-    "customer concentration (~10.4% revenue from one customer)",
-    "insider selling ($15.4M over 12 months)",
-    "legacy hardware segments (Device/Networked Solutions) declining and project-timing dependent",
-    "director resignation (minor governance signal)"
+    "$9.5B debt load",
+    "repeated insider Form 144 sales",
+    "GAAP net losses obscure valuation",
+    "customer concentration on hyperscaler PPAs (AWS)",
+    "political/regulatory risk on data-center cost allocation"
    ],
    "catalysts": [
-    "Continued ARR/Outcomes segment acceleration (25%+ growth)",
-    "AI platform rollout with NVIDIA/Microsoft/Snowflake converting to bookings",
-    "Backlog conversion ($4.3B) and bookings growth (+27% YoY)",
-    "Further sell-side price target upgrades following Q3 beat-and-raise",
-    "Resiliency Solutions/Locusview/Urbint cross-sell into existing utility base"
+    "New hyperscaler PPA on remaining 300MW uncontracted nuclear capacity",
+    "Accelerated AWS contract ramp boosting FCF/share",
+    "Next PJM capacity auction pricing",
+    "Q4/FY2026 earnings and 2027 guidance update",
+    "Potential Cornerstone/other M&A integration progress"
    ],
-   "quant_score": 70.2,
-   "theme": "grid"
-  },
-  "DUK": {
-   "ticker": "DUK",
-   "llm_score": 66,
-   "conviction": "MEDIUM",
-   "thesis": "Duke is a regulated-monopoly grid compounder riding a multi-year, contractually-protected data-center demand wave, but heavy capex-driven leverage and ongoing equity dilution cap upside relative to pure-play grid plays.",
-   "product_cycle": "starting",
-   "estimate_momentum": "up",
-   "moat": "strong",
-   "red_flags": [
-    "ongoing equity dilution via ATM/convertibles to fund $10B 2027-2030 equity plan",
-    "high leverage: ~$91B debt, debt/equity 1.71",
-    "recent sell-side downgrade (Wall Street Zen) and a Q4 EPS estimate cut (KeyCorp)",
-    "regulatory/political pushback risk on data-center rate allocation in key states"
-   ],
-   "catalysts": [
-    "Q4/FY2026 earnings and updated 5-year plan (Feb 2027)",
-    "conversion of 15.4GW late-stage data-center pipeline into signed ESAs",
-    "data-center load coming online H2 2027 driving volume growth",
-    "pending rate cases in Indiana, Florida, Carolinas",
-    "additional DOE grid modernization grants"
-   ],
-   "quant_score": 63.3,
+   "quant_score": 65.3,
    "theme": "grid"
   },
   "PWR": {
    "ticker": "PWR",
    "llm_score": 82,
    "conviction": "HIGH",
-   "thesis": "Quanta is compounding backlog and EPS estimates at an accelerating rate as grid modernization and AI-driven load growth create a multi-year, non-peaking demand supercycle, though valuation and insider selling warrant discipline.",
+   "thesis": "Quanta is the picks-and-shovels compounder of the grid/AI-power buildout, with backlog and estimates accelerating every quarter even as valuation and insider selling warrant a trim on strength.",
    "product_cycle": "starting",
    "estimate_momentum": "up",
    "moat": "some",
    "red_flags": [
-    "stretched valuation (~79x P/E vs ~34x sector)",
-    "heavy insider selling (>$137.5M)",
-    "transformer/pole supply chain constraints",
-    "margin cap in core utility segment (10-12%)",
-    "rising hyperscaler/data-center customer concentration"
+    "Sustained one-directional insider selling ($120M+) with zero buying",
+    "Stretched valuation (~32x forward P/E, above 5yr average and peers)",
+    "Supply chain constraints on transformers/poles could delay backlog conversion",
+    "Active M&A integration/dilution risk"
    ],
    "catalysts": [
-    "Q4 2026 earnings and FY2027 initial guidance",
-    "continued backlog conversion from record $63.7B backlog",
-    "further hyperscaler/data-center infrastructure contract wins",
-    "additional accretive M&A in grid/data-center power"
+    "Q4 2026/FY2026 earnings and initial 2027 guidance",
+    "Further backlog growth disclosures (4th straight quarter of sequential growth)",
+    "Additional sell-side upgrades/price target revisions",
+    "Data center/hyperscaler capex announcements tied to grid interconnection"
    ],
-   "quant_score": 56.7,
+   "quant_score": 65.3,
    "theme": "grid"
-  },
-  "ZBRA": {
-   "quant_score": 66.8,
-   "theme": "robotics"
   },
   "EMR": {
    "ticker": "EMR",
-   "llm_score": 68,
+   "llm_score": 71,
    "conviction": "MEDIUM",
-   "thesis": "Emerson's AI-enabled automation and software/systems segment is reaccelerating with record backlog and rising estimates, but it's an automation-adjacent (not pure robotics) play trading at a full valuation.",
-   "product_cycle": "mid",
+   "thesis": "Emerson's AI-enabled automation platform cycle is just starting with accelerating orders/backlog and above-consensus FY27 guidance, but China/Europe softness and stretched valuation cap near-term upside.",
+   "product_cycle": "starting",
    "estimate_momentum": "up",
    "moat": "some",
    "red_flags": [
-    "Persistent Europe/China demand softness",
-    "Intelligent Devices growth reliant on lumpy Middle East project shipments",
-    "Rich valuation (~35x trailing P/E) with some analyst targets below market price"
+    "China orders down high-single-digits, management bearish outlook",
+    "Europe weakness in chemicals/automotive",
+    "Tariff/FX cost exposure (~$130-185M historically)",
+    "Valuation elevated/screens overvalued per some models",
+    "AI revenue monetization still ahead of proof points"
    ],
    "catalysts": [
-    "FY27 guidance ramp to $7.25 adjusted EPS and 29% EBITA margin",
-    "Software & Systems segment momentum (AspenTech, AI-enabled control) outpacing core",
-    "21% YoY growth in secular verticals (data center, LNG, power, life sciences)",
-    "Book-to-bill >1 and backlog up 11% signaling order strength into FY27"
+    "Continued AI/data-center automation order conversion (backlog up 11% to $8.2B)",
+    "Large project wins (13-year Equinor deal, hydrogen automation contract)",
+    "Rollout of DeltaV for Data Centers, Ovation AI Agents, AspenTech AVA AI driving software mix/margin",
+    "Hyperscaler capex tailwind feeding process automation demand",
+    "Potential re-rating if China/Europe stabilize"
    ],
-   "quant_score": 66.0,
+   "quant_score": 65.6,
+   "theme": "robotics"
+  },
+  "ZBRA": {
+   "ticker": "ZBRA",
+   "llm_score": 64,
+   "conviction": "MEDIUM",
+   "thesis": "Zebra is a credible 'physical AI' compounder riding a genuine automation/refresh upcycle with raised guidance and a $35B TAM, but memory-cost margin pressure into 2027 and cooling analyst sentiment temper near-term conviction.",
+   "product_cycle": "starting",
+   "estimate_momentum": "flat",
+   "moat": "some",
+   "red_flags": [
+    "Memory/DRAM cost headwind (~$145M FY26) persisting into H1 2027, pressuring gross margin",
+    "AI/software monetization still low-single-digit % of revenue - thesis largely unproven financially",
+    "No formal 2027 guidance yet, leaving visibility gaps",
+    "Analyst sentiment and price targets trimmed in December despite beat-and-raise quarter"
+   ],
+   "catalysts": [
+    "Multi-year transportation & logistics device refresh cycle accelerating into 2027",
+    "Frontline AI Suite / AI Companion scaling beyond early pilot deployments",
+    "Memory supply stabilization and pricing actions restoring gross margin in H2 2027",
+    "Continued large enterprise win momentum in mobile computing/RFID/machine vision"
+   ],
+   "quant_score": 62.5,
    "theme": "robotics"
   },
   "DE": {
    "ticker": "DE",
-   "llm_score": 58,
+   "llm_score": 54,
    "conviction": "MEDIUM",
-   "thesis": "Deere is the scale leader in a genuine early-stage ag-autonomy product cycle, but a weak large-ag cycle, FTC-mandated moat erosion, and softer-than-expected FY27 profit guidance cap near-term conviction despite long-duration TAM expansion.",
+   "thesis": "Deere has the clearest autonomy-in-ag platform and a cycle-bottom setup for FY2027, but near-term estimate cuts, margin pressure, and encroaching retrofit competitors keep this a patient compounding story rather than an imminent breakout.",
    "product_cycle": "starting",
    "estimate_momentum": "down",
    "moat": "some",
    "red_flags": [
-    "FTC antitrust settlement forces open repair access, eroding parts/service moat",
-    "Large-ag segment still cyclically weak with FY27 recovery unconfirmed",
-    "~$300M tariff headwind in FY27",
-    "Patent/IP litigation around autonomy tech (Caterpillar ITC case, Gramm revived suit)",
-    "One-time pension charge ($250-400M) distorts FY27 net income guide",
-    "Growing retrofit-kit competition (AGCO/PTx Trimble, ASI, Carbon Robotics, Monarch) undercutting exclusivity"
+    "FY2027 net income guidance ~18% below consensus, including a $250-400M pension settlement charge",
+    "Precision Ag segment operating profit fell 33% in Q4 on lower shipment volumes",
+    "Core ag equipment cycle still contracting in South America/Brazil; NA recovery only nascent",
+    "Retrofit rivals (AGCO/PTx Trimble, ASI) now cover older tractor vintages than Deere's own kit, eroding exclusivity",
+    "Institutional 13F flows showed net reductions last quarter with no funds adding meaningfully"
    ],
    "catalysts": [
-    "FY2027 nationwide full-scale autonomy kit launch and adoption data",
-    "North American large-ag order book recovery materializing into FY27 margin expansion (12.5-14.5% target)",
-    "Q1 FY27 earnings print testing whether large-ag demand inflection is real",
-    "Resolution/outcome of Caterpillar and other autonomy-related patent litigation",
-    "Compliance rollout details from FTC settlement and dealer/repair ecosystem impact"
+    "FY2027 North American large-ag order books confirming the 5-15% growth guide",
+    "Broader autonomy kit expansion beyond tillage into planting/spraying",
+    "Dealer inventory normalization and replacement-cycle demand as fleet ages",
+    "Any upside surprise vs. the conservative FY27 guide flagged by sell-side as a low bar"
    ],
-   "quant_score": 60.8,
+   "quant_score": 47.7,
    "theme": "robotics"
   },
-  "SAIC": {
-   "ticker": "SAIC",
-   "llm_score": 68,
-   "conviction": "MEDIUM",
-   "thesis": "SAIC is inflecting from a soft FY26 into renewed organic growth and margin expansion on the back of large intel/space/civilian contract wins, with guidance and Street estimates being raised sharply, but stretched valuation, book-to-bill volatility and government-shutdown exposure cap near-term upside.",
-   "product_cycle": "starting",
-   "estimate_momentum": "up",
-   "moat": "some",
-   "red_flags": [
-    "Increased leverage from $500M senior notes and debt-funded M&A (SilverEdge)",
-    "Heavy U.S. federal government customer concentration and shutdown sensitivity",
-    "Trailing twelve-month book-to-bill of only 0.8, signaling inconsistent backlog growth",
-    "Stock trading well above most GF Value / intrinsic value estimates after a 16%+ post-earnings pop, with net insider selling"
-   ],
-   "catalysts": [
-    "Continued recompete/new-business wins in Intel Space and civilian IT (already >$1.6B in H1 FY27)",
-    "Margin expansion roadmap toward 11% EBITDA margin by FY2030 via mix shift to higher-margin technology work",
-    "SilverEdge acquisition accretion to FY27 EPS/margins",
-    "Resolution of government shutdown risk removing near-term revenue overhang",
-    "Potential further sell-side upgrades as FY27 guidance (~$11.50 adjusted EPS) is digested"
-   ],
-   "quant_score": 70.2,
-   "theme": "defense"
-  },
-  "CACI": {
-   "ticker": "CACI",
-   "llm_score": 79,
-   "conviction": "HIGH",
-   "thesis": "CACI is compounding via incumbent, high-switching-cost IC/DoD programs plus expanding space, counter-drone and missile-defense franchises, backed by record awards, raised guidance, and broad analyst estimate upgrades.",
-   "product_cycle": "starting",
-   "estimate_momentum": "up",
-   "moat": "some",
-   "red_flags": [
-    "Near-total U.S. government customer concentration",
-    "Historical high beta to DOGE/budget-cut headlines despite limited actual impact",
-    "Shift toward fixed-price contracts increasing execution risk",
-    "Senior executive retirement/transition disclosed in SEC filing",
-    "Elevated valuation near 52-week highs"
-   ],
-   "catalysts": [
-    "SHIELD missile-defense IDIQ ($151B ceiling) ramp",
-    "ARKA space-sensing integration and new program starts",
-    "Calendar fiscal year transition guidance update in February",
-    "Continued double-digit funded backlog growth",
-    "Additional large recompete/new-business awards (CENTCOM, GCSS-MC, VA)"
-   ],
-   "quant_score": 68.3,
-   "theme": "defense"
-  },
-  "LMT": {
-   "ticker": "LMT",
+  "HEI": {
+   "ticker": "HEI",
    "llm_score": 74,
-   "conviction": "HIGH",
-   "thesis": "LMT is riding a record $292B backlog and a new Golden Dome/THAAD missile-defense supercycle on top of a still-growing F-35 franchise, with estimates being revised up, though recurring classified-program charges and softer free cash flow margins warrant monitoring.",
-   "product_cycle": "starting",
-   "estimate_momentum": "up",
-   "moat": "strong",
-   "red_flags": [
-    "History of large classified/program charges (~$3.6B over 18 months)",
-    "Lost NGAD (F-47) and F/A-XX next-gen fighter competitions to Boeing",
-    "FCF margin declined to 14.5% from 18% YoY",
-    "IRS tax dispute overhang (~$4.6B)",
-    "Golden Dome appropriations can lag contract headlines"
-   ],
-   "catalysts": [
-    "Decade-long F-35 multiyear procurement framework finalization",
-    "THAAD $35.5B production ramp",
-    "Golden Dome Space-Based Interceptor 2028 prototype demonstrations",
-    "Record backlog conversion into FY27 revenue"
-   ],
-   "quant_score": 67.3,
-   "theme": "defense"
-  },
-  "REGN": {
-   "ticker": "REGN",
-   "llm_score": 80,
-   "conviction": "HIGH",
-   "thesis": "Regeneron's Dupixent/EYLEA HD/Libtayo franchises are hitting record sales with broad upward estimate revisions, while a deepening pipeline (obesity, Factor XI, PNH, MASH) and expanded Sanofi antibody alliance open a new growth leg even as legacy EYLEA fades.",
-   "product_cycle": "starting",
-   "estimate_momentum": "up",
-   "moat": "strong",
-   "red_flags": [
-    "Legacy EYLEA US sales down ~41% YoY on biosimilar competition",
-    "Heavy profit dependence on Sanofi partnership for Dupixent/Kevzara",
-    "Rising R&D spend pressuring near-term margins",
-    "History of pipeline setbacks (e.g., LAG-3/oncology) causing prior estimate cuts",
-    "Founder/key-person concentration (Schleifer, Yancopoulos)"
-   ],
-   "catalysts": [
-    "Phase 3 fianlimab melanoma readout",
-    "Geographic atrophy and PNH complement-inhibitor data",
-    "Expanded Sanofi antibody collaboration (4 new long-acting assets)",
-    "Obesity and Factor XI pipeline readouts",
-    "Continued Dupixent indication expansion across 9 diseases"
-   ],
-   "quant_score": 70.5,
-   "theme": "health"
-  },
-  "EW": {
-   "ticker": "EW",
-   "llm_score": 80,
-   "conviction": "HIGH",
-   "thesis": "TMTT is emerging as a second high-growth platform cycle layered on a still-expanding TAVR franchise, with three straight quarters of guidance raises and broad post-Investor-Day price-target upgrades confirming upward estimate momentum.",
-   "product_cycle": "starting",
-   "estimate_momentum": "up",
-   "moat": "strong",
-   "red_flags": [
-    "Large GAAP/non-GAAP EPS gap from $220M IPR&D impairment",
-    "IRS transfer pricing dispute (2015-2020) with potential hundreds of millions in liability",
-    "California tax law raising effective tax rate",
-    "TAVR growth shifting from share gains (plateaued) to slower procedure-volume growth",
-    "Shareholder derivative litigation following securities class action"
-   ],
-   "catalysts": [
-    "TMTT scaling to $990M-$1.05B in 2027 (28-38% growth)",
-    "NCD/moderate aortic stenosis indication expansion starting late 2027",
-    "New product launches (PASCAL, EVOQUE, SAPIEN M3) broadening TMTT TAM",
-    "Continued beat-and-raise quarterly cadence post Dec 2026 Analyst Day"
-   ],
-   "quant_score": 65.0,
-   "theme": "health"
-  },
-  "ABBV": {
-   "ticker": "ABBV",
-   "llm_score": 62,
    "conviction": "MEDIUM",
-   "thesis": "AbbVie has successfully replaced Humira with Skyrizi/Rinvoq and continues beat-and-raise execution, but growth is decelerating and IRA pricing risk looms in 2028-2030.",
+   "thesis": "HEICO's defense/space electronics backlog is at a record high and demand is durable into FY27, but the stock already prices in near-flawless execution, leaving upside contingent on margin/estimate upgrades rather than multiple expansion.",
    "product_cycle": "mid",
    "estimate_momentum": "up",
    "moat": "some",
    "red_flags": [
-    "IRA price negotiation risk for Skyrizi/Rinvoq starting 2028-2030",
-    "Heavy revenue concentration in two immunology drugs (~91% of immunology segment)",
-    "Guided incremental growth decelerating from $8B (2025) to $6B (2026)",
-    "Apogee acquisition integration and recurring acquired IPR&D charges",
-    "TrenibotE FDA Complete Response Letter delaying launch"
+    "Stretched valuation (DCF/P/E screens 13-20% overvalued across multiple models)",
+    "Heavy goodwill/M&A reliance raises impairment risk",
+    "Possible demand pull-forward between Q3/Q4 FY26",
+    "Defense continuing-resolution funding uncertainty through March 2027",
+    "Stock sold off 7% despite beat-and-raise, signaling priced-in perfection"
    ],
    "catalysts": [
-    "Rinvoq label expansions in vitiligo and alopecia areata (2026/2027)",
-    "Rinvoq phase III readouts in hidradenitis suppurativa and lupus",
-    "Skyrizi subcutaneous induction approval in Crohn's disease",
-    "Oncology pipeline ramp (etentamig, EPKINLY) raised to $6.6B guidance",
-    "Apogee pipeline integration deepening immunology bench"
+    "Q1 FY2027 earnings (~March 1, 2027)",
+    "Backlog conversion in Electronic Technologies Group (defense/space)",
+    "Continued bolt-on M&A (7 deals in FY26, 2 more in December)",
+    "Resolution of defense budget/continuing resolution uncertainty",
+    "FY2027 margin guidance delivery (24-26%)"
    ],
-   "quant_score": 64.1,
+   "quant_score": 68.0,
+   "theme": "defense"
+  },
+  "RTX": {
+   "ticker": "RTX",
+   "llm_score": 76,
+   "conviction": "HIGH",
+   "thesis": "RTX is riding a genuine double product cycle\u2014accelerating munitions production and the GTF Advantage engine ramp\u2014backed by a record, highly-funded $340B backlog and broad analyst upgrades, despite legacy GTF liabilities and a valuation that has partly caught up.",
+   "product_cycle": "starting",
+   "estimate_momentum": "up",
+   "moat": "strong",
+   "red_flags": [
+    "GTF powder-metal legacy costs and related securities litigation",
+    "Large portion of recent backlog growth from unfinalized/undefinitized framework contracts (Tomahawk/AMRAAM)",
+    "Electronic component supply constraints competing with AI infrastructure demand",
+    "Stock trading near analyst fair value after large run-up, limiting margin of safety",
+    "High dependency on U.S. and allied government defense budgets"
+   ],
+   "catalysts": [
+    "Continued munitions production rate ramps (2-4x) converting backlog to revenue",
+    "GTF Advantage entry into service resolving durability/AOG issues",
+    "Further international defense bookings (NATO/allied rearmament)",
+    "Additional sell-side price target/estimate upgrades into 2027 guidance"
+   ],
+   "quant_score": 63.0,
+   "theme": "defense"
+  },
+  "CACI": {
+   "ticker": "CACI",
+   "llm_score": 74,
+   "conviction": "MEDIUM",
+   "thesis": "CACI is compounding via accelerating EW/space/AI defense-tech backlog and share gains, but near-term upside is partly priced in after a strong run to 1-year highs and near-total government customer concentration.",
+   "product_cycle": "starting",
+   "estimate_momentum": "up",
+   "moat": "some",
+   "red_flags": [
+    "95%+ revenue concentrated in U.S. federal government/DoD",
+    "appropriations/shutdown and continuing-resolution timing risk",
+    "fixed-price contract cost-overrun exposure",
+    "elevated leverage (~3.7x) post-ARKA acquisition"
+   ],
+   "catalysts": [
+    "Continued funded-backlog growth (14.8% YoY in Q1 FY27)",
+    "ARKA space integration scaling AI/EO-IR offerings",
+    "New large awards in EW (NSWC Crane), space (SDN/EST), and counter-UAS",
+    "FY2027 guidance raises reinforcing estimate upgrades"
+   ],
+   "quant_score": 62.4,
+   "theme": "defense"
+  },
+  "REGN": {
+   "ticker": "REGN",
+   "llm_score": 81,
+   "conviction": "HIGH",
+   "thesis": "Dupixent's still-accelerating global franchise plus a resurgent EYLEA HD and a maturing Factor XI/bispecific pipeline are offsetting legacy Eylea biosimilar erosion, driving broad-based upward estimate revisions.",
+   "product_cycle": "mid",
+   "estimate_momentum": "up",
+   "moat": "strong",
+   "red_flags": [
+    "Legacy Eylea biosimilar erosion (US sales -41% YoY) as Celltrion/Sandoz/Samsung biosimilars launch 2026-2027",
+    "Ongoing Amgen patent litigation over Eylea biosimilars",
+    "Mid-teens R&D spend increase in 2027 pressuring margins",
+    "US government MFN pricing agreement caps future pricing power",
+    "Key-person/succession risk around co-founder leadership"
+   ],
+   "catalysts": [
+    "Factor XI Phase 3 VTE/AFib data starting 2027",
+    "Linvoseltamab (Lynozyfic) pivotal multiple myeloma readouts early 2027",
+    "Itepekimab Phase 3 CRSwNP data in 2027",
+    "Expanded 4-antibody Sanofi I&I collaboration ramp",
+    "Continued EYLEA HD share gains vs Vabysmo"
+   ],
+   "quant_score": 82.9,
+   "theme": "health"
+  },
+  "GH": {
+   "ticker": "GH",
+   "llm_score": 80,
+   "conviction": "HIGH",
+   "thesis": "Guardant is riding an early-innings Shield/MCD product cycle with accelerating volumes, raised guidance, and broad analyst upgrades, though Abbott-backed Freenome competition and persistent losses temper the moat.",
+   "product_cycle": "starting",
+   "estimate_momentum": "up",
+   "moat": "some",
+   "red_flags": [
+    "Still GAAP unprofitable (~$124M quarterly net loss)",
+    "CFO insider stock sale in December 2026",
+    "New Abbott/Freenome SimpleScreen CRC competitor entering blood-test screening market",
+    "Shield has limited early-stage/precancerous lesion detection vs. colonoscopy"
+   ],
+   "catalysts": [
+    "Continued Shield payer coverage expansion (post-UnitedHealth, Carelon/BCBS)",
+    "Guardant360 Liquid CDx ADLT status raising Medicare reimbursement toward $8,455",
+    "MCD clinical data releases expanding Shield beyond CRC",
+    "Further cost-per-test reductions sustaining gross margin inflection",
+    "Additional companion diagnostic approvals (31 cumulative and rising)"
+   ],
+   "quant_score": 70.1,
+   "theme": "health"
+  },
+  "LLY": {
+   "ticker": "LLY",
+   "llm_score": 86,
+   "conviction": "HIGH",
+   "thesis": "Lilly's incretin franchise is still accelerating (39% revenue growth) while a second oral GLP-1 growth leg (Foundayo) is just beginning global rollout, backed by broad-based share gains across oncology/immunology and rising analyst estimates.",
+   "product_cycle": "starting",
+   "estimate_momentum": "up",
+   "moat": "some",
+   "red_flags": [
+    "66% of revenue concentrated in three incretin products",
+    "MFN/TrumpRx pricing pressure compressing realized prices",
+    "Elevated acquired IPR&D charges distorting EPS",
+    "Oral GLP-1 launch trajectory lagging Novo Nordisk's Wegovy pill"
+   ],
+   "catalysts": [
+    "Foundayo global rollout (EU, China, Japan) through 2027",
+    "Oral GLP-1 diabetes indication approval (Dec 2026)",
+    "Dec 7 Investment Community Meeting / $30B buyback",
+    "Further MFN/TrumpRx policy resolution",
+    "Retatrutide and next-gen obesity pipeline data"
+   ],
+   "quant_score": 69.6,
    "theme": "health"
   },
   "PLTR": {
    "ticker": "PLTR",
    "llm_score": 80,
    "conviction": "HIGH",
-   "thesis": "Palantir's AIP/Sovereign AI platform is driving accelerating, broad-based enterprise and government adoption with rising estimates, but stretched valuation and rate sensitivity cap near-term upside.",
+   "thesis": "Sovereign AI/AIP is driving an accelerating, broad-based commercial and government product cycle with rising estimates and a deepening switching-cost moat, though extreme valuation and persistent insider selling/dilution cap near-term margin of safety.",
    "product_cycle": "mid",
    "estimate_momentum": "up",
    "moat": "strong",
    "red_flags": [
-    "127x trailing P/E highly rate-sensitive",
-    "CTO and ARK insider/fund selling in December",
-    "Stock stalled despite guidance raise, signaling valuation skepticism",
-    "Bearish analysts (RBC Underperform) question bookings/demand durability"
+    "Heavy stock-based compensation and insider selling diluting shareholders",
+    "Customer concentration in top 20 accounts (~42-54% of revenue, govt-heavy)",
+    "Extreme valuation (~260x P/E) vulnerable to multiple compression",
+    "Political/oversight risk on select government contracts (e.g., ICE, UK NHS review)"
    ],
    "catalysts": [
-    "AIPCon 12 customer wins and new partnerships (Thinking Machines Lab)",
-    "Continued Sovereign AI international expansion",
-    "Q4 2026 earnings (Feb 2027) with guided $2.65B revenue",
-    "U.S. commercial growth re-acceleration (148% YoY in Q3)"
+    "Q4 2026 earnings (early Feb 2027) testing commercial vs government mix durability",
+    "Continued Sovereign AI international government deal wins",
+    "Further U.S. commercial logo additions and expansion of existing accounts",
+    "Potential margin/FCF-per-share proof points offsetting dilution concerns"
    ],
-   "quant_score": 62.9,
+   "quant_score": 72.4,
    "theme": "outlier"
   },
-  "UBER": {
-   "ticker": "UBER",
+  "GEV": {
+   "ticker": "GEV",
+   "llm_score": 61,
+   "conviction": "MEDIUM",
+   "thesis": "GE Vernova's gas-turbine/grid backlog and pricing power keep compounding even as the stock's sharp post-July selloff and insider selling reflect a real debate over whether 2027 orders and free cash flow have peaked.",
+   "product_cycle": "mid",
+   "estimate_momentum": "up",
+   "moat": "strong",
+   "red_flags": [
+    "Stock down ~35-40% from July highs despite raised guidance, confirming negative relative strength/trend break",
+    "C-suite insider selling cluster with zero offsetting buys over past year",
+    "Two sell-side downgrades (Redburn, JPMorgan) citing peaking Power orders and FCF, gas-turbine oversupply risk into 2030s",
+    "Rising customer concentration in hyperscaler/data-center-linked orders versus traditional utilities",
+    "Wind segment remains loss-making drag on consolidated margins"
+   ],
+   "catalysts": [
+    "Q4 2026 earnings (backlog targeted to exceed $200B, gas equipment under contract to reach 130GW)",
+    "Progress toward 2027 backlog target of $250B",
+    "Closing of Trench and Prolec GE acquisitions",
+    "New gas turbine contract wins (e.g., Japan, Canada) validating demand durability",
+    "Capacity ramp to 24GW annual turbine output by 2028"
+   ],
+   "quant_score": 52.7,
+   "theme": "outlier"
+  },
+  "HOOD": {
+   "ticker": "HOOD",
    "llm_score": 38,
    "conviction": "LOW",
-   "thesis": "Uber's core business is healthy but its AV optionality narrative is being actively de-rated by Wall Street on Tesla/Waymo share-loss fears, driving a sharp negative estimate-momentum break with no near-term catalyst to reverse it.",
-   "product_cycle": "mid",
+   "thesis": "Robinhood has real new-product optionality (prediction markets, tokenization, Gold flywheel) but core crypto revenue is collapsing, estimates are being cut across the Street, and insider selling plus weak relative strength argue against calling this the next big winner yet.",
+   "product_cycle": "starting",
    "estimate_momentum": "down",
    "moat": "some",
    "red_flags": [
-    "Analyst downgrade wave (MoffettNathanson, Wells Fargo, Arete) in past week, stock at 52-week low",
-    "Structural dependence on third-party AV/OEM partners (Rivian, Lucid, Waymo) with no owned vehicle manufacturing",
-    "Wells Fargo projects Uber/Lyft combined US rideshare share falling from 98% to 87% by 2028",
-    "Capital-intensive AV investments (e.g., $300M+ commitments) pressuring balance sheet before monetization",
-    "Strategic reversals (exited Serve Robotics stake, lost Instacart deal to DoorDash)"
+    "Crypto revenue down 55% YoY for third straight quarter of worsening decline",
+    "Heavy insider selling (~$291M over 90 days)",
+    "Convertible notes and heavy SBC create dilution overhang",
+    "GAAP EPS falling even as adjusted EPS beats, raising earnings-quality questions"
    ],
    "catalysts": [
-    "Rivian D2 robotaxi launch on Uber network (2028) and scaling to 25 cities by 2031",
-    "Expansion of AV partner network (20+ partnerships) converting to commercial deployments in 2026-2027",
-    "Potential stabilization/reversal of estimate cuts if Q4 2026 results show resilient core margins",
-    "Grocery & Retail and Uber One cross-platform monetization scaling past $12B annualized bookings"
+    "US tokenized stock trading launch pending SEC qualifying-venue approval",
+    "Prediction markets fee ramp starting Jan 2027 (new monetization)",
+    "Robinhood Chain scaling (RWA tokenization, stablecoin volume)",
+    "Gold subscriber growth (+30% YoY) deepening engagement/ARPU"
    ],
    "quant_score": 47.1,
-   "theme": "outlier"
-  },
-  "TSLA": {
-   "ticker": "TSLA",
-   "llm_score": 42,
-   "conviction": "LOW",
-   "thesis": "Core auto franchise is losing share and margin while the autonomy/robotics upside remains speculative and overshadowed by estimate downgrades and SpaceX-merger dilution risk.",
-   "product_cycle": "mixed",
-   "estimate_momentum": "down",
-   "moat": "some",
-   "red_flags": [
-    "Potential SpaceX-Tesla merger could dilute existing shareholders and enriches Musk via pay-package milestone waivers",
-    "Falling China NEV market share amid BYD/domestic EV competition",
-    "Net income down 29% YoY and free cash flow down 62% YoY in Q3",
-    "Capex guidance cut, signaling capital discipline pressure",
-    "Key-person risk: Musk's divided attention across Tesla/SpaceX/xAI"
-   ],
-   "catalysts": [
-    "FSD v15 wide release in December 2026 Holiday Update",
-    "EU bloc-wide FSD approval vote expected mid-December 2026",
-    "Robotaxi geographic expansion (Miami Cybercab launch) and mileage scaling",
-    "Optimus transition to mass manufacturing",
-    "Resolution of SpaceX-Tesla merger talks"
-   ],
-   "quant_score": 45.7,
    "theme": "outlier"
   }
  }

@@ -1,118 +1,49 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-19",
  "criteria": {
   "bottom": "stage-3: Uptrend confirm, dd<=-15%, 26w max dd<=-30%",
   "breakout": "close > 52w high x1.01, base >= 26w",
   "min_cap_B": 1.0
  },
  "stats": {
-  "symbols_in_directory": 6150,
-  "past_liquidity_floors": 2644,
-  "new_bottoms": 15,
+  "symbols_in_directory": 6142,
+  "past_liquidity_floors": 2664,
+  "new_bottoms": 9,
   "new_breakouts": 2,
-  "watchlist_size": 215
+  "watchlist_size": 209
  },
  "new_bottoms": [
   {
-   "ticker": "ABT",
-   "close": 104.1,
+   "ticker": "BB",
+   "close": 12.72,
    "state": "Uptrend",
-   "dd_pct": -15.3,
-   "max_dd_26w_pct": -34.0,
-   "prior_52w_high": 122.87,
-   "to_high_pct": 18.0,
+   "dd_pct": 0.0,
+   "max_dd_26w_pct": -33.4,
+   "prior_52w_high": 11.51,
+   "to_high_pct": -9.5,
    "bottom": true,
-   "bottom_date": "2026-12-07",
+   "bottom_date": "2026-10-19",
    "breakout": false,
    "cap_verified": true,
-   "name": "Abbott Laboratories",
-   "sector": "Healthcare",
-   "industry": "Medical Devices",
-   "mkt_cap_B": 180.3,
-   "pe": 38.84328,
-   "fwd_pe": 17.553917,
-   "rev_growth_pct": 14.5,
-   "profit_margin_pct": 9.7,
-   "fcf_B": 6.07,
-   "tag": "QUALITY"
-  },
-  {
-   "ticker": "BBNX",
-   "close": 20.72,
-   "state": "Uptrend",
-   "dd_pct": -35.0,
-   "max_dd_26w_pct": -59.7,
-   "prior_52w_high": 31.86,
-   "to_high_pct": 53.8,
-   "bottom": true,
-   "bottom_date": "2026-10-26",
-   "breakout": false,
-   "cap_verified": true,
-   "name": "Beta Bionics, Inc.",
-   "sector": "Healthcare",
-   "industry": "Medical Devices",
-   "mkt_cap_B": 1.1,
-   "pe": null,
-   "fwd_pe": -9.333333,
-   "rev_growth_pct": 30.3,
-   "profit_margin_pct": -65.3,
-   "fcf_B": -0.04,
-   "tag": "SPEC"
-  },
-  {
-   "ticker": "BL",
-   "close": 24.7,
-   "state": "Uptrend",
-   "dd_pct": -57.3,
-   "max_dd_26w_pct": -57.8,
-   "prior_52w_high": 58.67,
-   "to_high_pct": 137.5,
-   "bottom": true,
-   "bottom_date": "2026-12-07",
-   "breakout": false,
-   "cap_verified": true,
-   "name": "BlackLine, Inc.",
+   "name": "BlackBerry Limited",
    "sector": "Technology",
-   "industry": "Software - Application",
-   "mkt_cap_B": 1.4,
-   "pe": 38.007694,
-   "fwd_pe": 9.044745,
-   "rev_growth_pct": 8.5,
-   "profit_margin_pct": 5.4,
-   "fcf_B": 0.14,
-   "tag": "QUALITY"
-  },
-  {
-   "ticker": "BLKB",
-   "close": 49.14,
-   "state": "Uptrend",
-   "dd_pct": -23.5,
-   "max_dd_26w_pct": -61.1,
-   "prior_52w_high": 64.21,
-   "to_high_pct": 30.7,
-   "bottom": true,
-   "bottom_date": "2026-12-07",
-   "breakout": false,
-   "cap_verified": true,
-   "name": "Blackbaud, Inc.",
-   "sector": "Technology",
-   "industry": "Software - Application",
-   "mkt_cap_B": 1.8,
-   "pe": 15.12,
-   "fwd_pe": 8.19,
-   "rev_growth_pct": 4.1,
-   "profit_margin_pct": 12.9,
-   "fcf_B": 0.22,
+   "industry": "Software - Infrastructure",
+   "mkt_cap_B": 7.5,
+   "pe": 97.84616,
+   "fwd_pe": 53.96462,
+   "rev_growth_pct": 15.4,
+   "profit_margin_pct": 13.5,
+   "fcf_B": 0.21,
    "tag": "QUALITY"
   },
   {
    "ticker": "BRZE",
-   "close": 46.55,
+   "close": 46.65,
    "state": "Uptrend",
-   "dd_pct": -0.2,
-   "max_dd_26w_pct": -43.4,
+   "dd_pct": 0.0,
+   "max_dd_26w_pct": -40.7,
    "prior_52w_high": 46.64,
-   "to_high_pct": 0.2,
+   "to_high_pct": -0.0,
    "bottom": true,
    "bottom_date": "2026-09-28",
    "breakout": false,
@@ -120,45 +51,22 @@
    "name": "Braze, Inc.",
    "sector": "Technology",
    "industry": "Software - Application",
-   "mkt_cap_B": 5.3,
+   "mkt_cap_B": 5.4,
    "pe": null,
-   "fwd_pe": 47.5063,
+   "fwd_pe": 47.511383,
    "rev_growth_pct": 24.0,
    "profit_margin_pct": -11.9,
    "fcf_B": 0.21,
    "tag": "QUALITY"
   },
   {
-   "ticker": "CLF",
-   "close": 10.42,
-   "state": "Uptrend",
-   "dd_pct": -30.9,
-   "max_dd_26w_pct": -38.5,
-   "prior_52w_high": 15.09,
-   "to_high_pct": 44.8,
-   "bottom": true,
-   "bottom_date": "2026-12-07",
-   "breakout": false,
-   "cap_verified": true,
-   "name": "Cleveland-Cliffs Inc.",
-   "sector": "Basic Materials",
-   "industry": "Steel",
-   "mkt_cap_B": 5.9,
-   "pe": null,
-   "fwd_pe": 4.729098,
-   "rev_growth_pct": 18.5,
-   "profit_margin_pct": -2.4,
-   "fcf_B": 0.22,
-   "tag": "QUALITY"
-  },
-  {
    "ticker": "EXTR",
-   "close": 28.56,
+   "close": 33.48,
    "state": "Uptrend",
-   "dd_pct": -15.3,
+   "dd_pct": -0.7,
    "max_dd_26w_pct": -36.2,
    "prior_52w_high": 33.71,
-   "to_high_pct": 18.0,
+   "to_high_pct": 0.7,
    "bottom": true,
    "bottom_date": "2026-12-07",
    "breakout": false,
@@ -166,244 +74,198 @@
    "name": "Extreme Networks, Inc.",
    "sector": "Technology",
    "industry": "Communication Equipment",
-   "mkt_cap_B": 3.7,
-   "pe": 66.4186,
-   "fwd_pe": 18.087053,
+   "mkt_cap_B": 4.4,
+   "pe": 77.860466,
+   "fwd_pe": 21.20289,
    "rev_growth_pct": 9.9,
    "profit_margin_pct": 4.0,
    "fcf_B": 0.14,
    "tag": "QUALITY"
   },
   {
-   "ticker": "HLI",
-   "close": 131.72,
+   "ticker": "GRFS",
+   "close": 6.54,
    "state": "Uptrend",
-   "dd_pct": -29.3,
-   "max_dd_26w_pct": -39.2,
-   "prior_52w_high": 186.31,
-   "to_high_pct": 41.4,
+   "dd_pct": -27.8,
+   "max_dd_26w_pct": -32.3,
+   "prior_52w_high": 9.06,
+   "to_high_pct": 38.5,
    "bottom": true,
-   "bottom_date": "2026-12-07",
+   "bottom_date": "2026-12-14",
    "breakout": false,
    "cap_verified": true,
-   "name": "Houlihan Lokey, Inc.",
-   "sector": "Financial Services",
-   "industry": "Capital Markets",
-   "mkt_cap_B": 9.1,
-   "pe": 21.593443,
-   "fwd_pe": 15.175448,
-   "rev_growth_pct": 4.8,
-   "profit_margin_pct": 15.8,
-   "fcf_B": null,
-   "tag": "QUALITY"
-  },
-  {
-   "ticker": "ISRG",
-   "close": 402.67,
-   "state": "Uptrend",
-   "dd_pct": -31.3,
-   "max_dd_26w_pct": -42.4,
-   "prior_52w_high": 586.24,
-   "to_high_pct": 45.6,
-   "bottom": true,
-   "bottom_date": "2026-12-07",
-   "breakout": false,
-   "cap_verified": true,
-   "name": "Intuitive Surgical, Inc.",
+   "name": "Grifols, S.A.",
    "sector": "Healthcare",
-   "industry": "Medical Instruments & Supplies",
-   "mkt_cap_B": 139.6,
-   "pe": 48.690445,
-   "fwd_pe": 32.292316,
-   "rev_growth_pct": 21.7,
-   "profit_margin_pct": 25.5,
-   "fcf_B": 3.43,
+   "industry": "Drug Manufacturers - General",
+   "mkt_cap_B": 4.5,
+   "pe": 7.879518,
+   "fwd_pe": 5.8128166,
+   "rev_growth_pct": 9.4,
+   "profit_margin_pct": 6.4,
+   "fcf_B": 0.19,
    "tag": "QUALITY"
   },
   {
-   "ticker": "JKHY",
-   "close": 153.46,
+   "ticker": "HRI",
+   "close": 146.29,
    "state": "Uptrend",
-   "dd_pct": -18.1,
-   "max_dd_26w_pct": -33.1,
-   "prior_52w_high": 187.39,
-   "to_high_pct": 22.1,
-   "bottom": true,
-   "bottom_date": "2026-12-07",
-   "breakout": false,
-   "cap_verified": true,
-   "name": "Jack Henry & Associates, Inc.",
-   "sector": "Technology",
-   "industry": "Information Technology Services",
-   "mkt_cap_B": 10.7,
-   "pe": 21.07967,
-   "fwd_pe": 19.187634,
-   "rev_growth_pct": 8.8,
-   "profit_margin_pct": 20.0,
-   "fcf_B": 0.4,
-   "tag": "QUALITY"
-  },
-  {
-   "ticker": "QNST",
-   "close": 21.61,
-   "state": "Uptrend",
-   "dd_pct": 0.0,
+   "dd_pct": -17.3,
    "max_dd_26w_pct": -31.6,
-   "prior_52w_high": 21.08,
-   "to_high_pct": -2.5,
+   "prior_52w_high": 176.81,
+   "to_high_pct": 20.9,
    "bottom": true,
-   "bottom_date": "2026-09-14",
+   "bottom_date": "2026-12-14",
    "breakout": false,
    "cap_verified": true,
-   "name": "QuinStreet, Inc.",
-   "sector": "Communication Services",
-   "industry": "Advertising Agencies",
-   "mkt_cap_B": 1.2,
-   "pe": 13.339506,
-   "fwd_pe": 11.187212,
-   "rev_growth_pct": 45.8,
-   "profit_margin_pct": 6.6,
-   "fcf_B": 0.13,
-   "tag": "QUALITY"
-  },
-  {
-   "ticker": "SPOT",
-   "close": 633.95,
-   "state": "Uptrend",
-   "dd_pct": 0.0,
-   "max_dd_26w_pct": -39.4,
-   "prior_52w_high": 630.52,
-   "to_high_pct": -0.5,
-   "bottom": true,
-   "bottom_date": "2026-10-05",
-   "breakout": false,
-   "cap_verified": true,
-   "name": "Spotify Technology S.A.",
-   "sector": "Communication Services",
-   "industry": "Internet Content & Information",
-   "mkt_cap_B": 130.3,
-   "pe": 38.63193,
-   "fwd_pe": 36.900875,
-   "rev_growth_pct": 16.3,
-   "profit_margin_pct": 15.7,
-   "fcf_B": 1.42,
-   "tag": "QUALITY"
-  },
-  {
-   "ticker": "SWIM",
-   "close": 9.37,
-   "state": "Uptrend",
-   "dd_pct": 0.0,
-   "max_dd_26w_pct": -35.0,
-   "prior_52w_high": 8.93,
-   "to_high_pct": -4.7,
-   "bottom": true,
-   "bottom_date": "2026-09-14",
-   "breakout": false,
-   "cap_verified": true,
-   "name": "Latham Group, Inc.",
+   "name": "Herc Holdings Inc.",
    "sector": "Industrials",
-   "industry": "Building Products & Equipment",
-   "mkt_cap_B": 1.1,
-   "pe": 117.125,
-   "fwd_pe": 35.11994,
-   "rev_growth_pct": 12.5,
-   "profit_margin_pct": 1.6,
-   "fcf_B": 0.05,
+   "industry": "Rental & Leasing Services",
+   "mkt_cap_B": 4.9,
+   "pe": 36.848866,
+   "fwd_pe": 12.51025,
+   "rev_growth_pct": 4.6,
+   "profit_margin_pct": 2.5,
+   "fcf_B": 0.52,
    "tag": "QUALITY"
   },
   {
-   "ticker": "TM",
-   "close": 209.44,
-   "state": "Uptrend",
-   "dd_pct": -15.6,
-   "max_dd_26w_pct": -30.9,
-   "prior_52w_high": 248.29,
-   "to_high_pct": 18.5,
-   "bottom": true,
-   "bottom_date": "2026-12-07",
-   "breakout": false,
-   "cap_verified": true,
-   "name": "Toyota Motor Corporation",
-   "sector": "Consumer Cyclical",
-   "industry": "Auto Manufacturers",
-   "mkt_cap_B": 245.7,
-   "pe": 9.550387,
-   "fwd_pe": 13.272497,
-   "rev_growth_pct": 8.6,
-   "profit_margin_pct": 8.1,
-   "fcf_B": -3042.25,
-   "tag": "QUALITY"
-  },
-  {
-   "ticker": "WAY",
-   "close": 26.64,
+   "ticker": "MH",
+   "close": 13.11,
    "state": "Uptrend",
    "dd_pct": -22.8,
-   "max_dd_26w_pct": -53.5,
-   "prior_52w_high": 34.5,
-   "to_high_pct": 29.5,
+   "max_dd_26w_pct": -45.9,
+   "prior_52w_high": 17.12,
+   "to_high_pct": 30.6,
    "bottom": true,
-   "bottom_date": "2026-12-07",
+   "bottom_date": "2026-12-14",
    "breakout": false,
    "cap_verified": true,
-   "name": "Waystar Holding Corp.",
-   "sector": "Healthcare",
-   "industry": "Health Information Services",
-   "mkt_cap_B": 5.1,
-   "pe": 38.057144,
-   "fwd_pe": 14.108674,
-   "rev_growth_pct": 21.2,
-   "profit_margin_pct": 10.7,
-   "fcf_B": 0.35,
+   "name": "McGraw Hill, Inc.",
+   "sector": "Consumer Defensive",
+   "industry": "Education & Training Services",
+   "mkt_cap_B": 2.5,
+   "pe": 37.45714,
+   "fwd_pe": 6.584697,
+   "rev_growth_pct": -5.5,
+   "profit_margin_pct": 3.5,
+   "fcf_B": 0.47,
+   "tag": "SPEC"
+  },
+  {
+   "ticker": "TRUP",
+   "close": 38.61,
+   "state": "Uptrend",
+   "dd_pct": -0.4,
+   "max_dd_26w_pct": -52.0,
+   "prior_52w_high": 38.77,
+   "to_high_pct": 0.4,
+   "bottom": true,
+   "bottom_date": "2026-10-26",
+   "breakout": false,
+   "cap_verified": true,
+   "name": "Trupanion, Inc.",
+   "sector": "Financial Services",
+   "industry": "Insurance - Property & Casualty",
+   "mkt_cap_B": 1.7,
+   "pe": 61.285717,
+   "fwd_pe": 8.83524,
+   "rev_growth_pct": 10.5,
+   "profit_margin_pct": 1.7,
+   "fcf_B": 0.04,
    "tag": "QUALITY"
+  },
+  {
+   "ticker": "VIR",
+   "close": 9.33,
+   "state": "Uptrend",
+   "dd_pct": -23.6,
+   "max_dd_26w_pct": -31.3,
+   "prior_52w_high": 12.21,
+   "to_high_pct": 30.9,
+   "bottom": true,
+   "bottom_date": "2026-12-14",
+   "breakout": false,
+   "cap_verified": true,
+   "name": "Vir Biotechnology, Inc.",
+   "sector": "Healthcare",
+   "industry": "Biotechnology",
+   "mkt_cap_B": 1.7,
+   "pe": null,
+   "fwd_pe": -3.931964,
+   "rev_growth_pct": null,
+   "profit_margin_pct": -61.0,
+   "fcf_B": -0.08,
+   "tag": "SPEC"
+  },
+  {
+   "ticker": "VRDN",
+   "close": 39.88,
+   "state": "Uptrend",
+   "dd_pct": 0.0,
+   "max_dd_26w_pct": -46.2,
+   "prior_52w_high": 38.82,
+   "to_high_pct": -2.7,
+   "bottom": true,
+   "bottom_date": "2026-09-21",
+   "breakout": false,
+   "cap_verified": true,
+   "name": "Viridian Therapeutics, Inc.",
+   "sector": "Healthcare",
+   "industry": "Biotechnology",
+   "mkt_cap_B": 4.5,
+   "pe": null,
+   "fwd_pe": -19.363924,
+   "rev_growth_pct": -63.5,
+   "profit_margin_pct": 0.0,
+   "fcf_B": -0.22,
+   "tag": "SPEC"
   }
  ],
  "new_breakouts": [
   {
-   "ticker": "BEKE",
-   "close": 19.16,
+   "ticker": "EE",
+   "close": 42.22,
    "state": "Mixed",
    "dd_pct": 0.0,
-   "max_dd_26w_pct": -27.6,
-   "prior_52w_high": 18.87,
-   "to_high_pct": -1.5,
+   "max_dd_26w_pct": -22.6,
+   "prior_52w_high": 41.76,
+   "to_high_pct": -1.1,
    "bottom": false,
    "bottom_date": null,
    "breakout": true,
    "cap_verified": true,
-   "name": "KE Holdings Inc",
-   "sector": "Real Estate",
-   "industry": "Real Estate Services",
-   "mkt_cap_B": 21.0,
-   "pe": 23.949999,
-   "fwd_pe": 14.214139,
-   "rev_growth_pct": -8.9,
-   "profit_margin_pct": 7.1,
-   "fcf_B": 6.3,
+   "name": "Excelerate Energy, Inc.",
+   "sector": "Energy",
+   "industry": "Oil & Gas Midstream",
+   "mkt_cap_B": 4.8,
+   "pe": 27.960266,
+   "fwd_pe": 18.729483,
+   "rev_growth_pct": -24.0,
+   "profit_margin_pct": 3.5,
+   "fcf_B": -0.04,
    "tag": "SPEC"
   },
   {
-   "ticker": "HTHT",
-   "close": 53.87,
-   "state": "Mixed",
+   "ticker": "PI",
+   "close": 214.73,
+   "state": "Uptrend",
    "dd_pct": 0.0,
-   "max_dd_26w_pct": -25.4,
-   "prior_52w_high": 53.22,
-   "to_high_pct": -1.2,
+   "max_dd_26w_pct": -45.9,
+   "prior_52w_high": 209.16,
+   "to_high_pct": -2.6,
    "bottom": false,
    "bottom_date": null,
    "breakout": true,
    "cap_verified": true,
-   "name": "H World Group Limited",
-   "sector": "Consumer Cyclical",
-   "industry": "Lodging",
-   "mkt_cap_B": 17.0,
-   "pe": 35.913334,
-   "fwd_pe": 16.781614,
-   "rev_growth_pct": 11.3,
-   "profit_margin_pct": 19.6,
-   "fcf_B": 6.84,
+   "name": "Impinj, Inc.",
+   "sector": "Technology",
+   "industry": "Semiconductors",
+   "mkt_cap_B": 6.6,
+   "pe": null,
+   "fwd_pe": 75.15978,
+   "rev_growth_pct": 16.7,
+   "profit_margin_pct": -2.5,
+   "fcf_B": 0.01,
    "tag": "QUALITY"
   }
  ],
@@ -416,11 +278,11 @@
    "name": "Navitas Semiconductor Corporati",
    "sector": "Technology",
    "mkt_cap_B": 2.8,
-   "close": 6.96,
+   "close": 8.09,
    "state": "Mixed",
-   "dd_pct": -76.2,
-   "to_high_pct": 320.3,
-   "last_seen": "2026-12-12"
+   "dd_pct": -72.3,
+   "to_high_pct": 261.6,
+   "last_seen": "2026-12-19"
   },
   "SFM": {
    "added": "2026-07-19",
@@ -430,11 +292,11 @@
    "name": "Sprouts Farmers Market, Inc.",
    "sector": "Consumer Defensive",
    "mkt_cap_B": 7.1,
-   "close": 49.04,
+   "close": 47.43,
    "state": "Mixed",
-   "dd_pct": -45.5,
-   "to_high_pct": 83.4,
-   "last_seen": "2026-12-12"
+   "dd_pct": -47.3,
+   "to_high_pct": 89.6,
+   "last_seen": "2026-12-19"
   },
   "ZLAB": {
    "added": "2026-07-19",
@@ -444,11 +306,11 @@
    "name": "Zai Lab Limited",
    "sector": "Healthcare",
    "mkt_cap_B": 2.3,
-   "close": 24.14,
-   "state": "Mixed",
-   "dd_pct": -8.0,
-   "to_high_pct": 8.7,
-   "last_seen": "2026-12-12"
+   "close": 25.0,
+   "state": "Uptrend",
+   "dd_pct": -4.7,
+   "to_high_pct": 4.9,
+   "last_seen": "2026-12-19"
   },
   "ADMA": {
    "added": "2026-07-19",
@@ -458,11 +320,11 @@
    "name": "",
    "sector": "",
    "mkt_cap_B": 2.0,
-   "close": 12.61,
+   "close": 12.78,
    "state": "Mixed",
-   "dd_pct": -35.6,
-   "to_high_pct": 56.9,
-   "last_seen": "2026-12-12"
+   "dd_pct": -33.7,
+   "to_high_pct": 53.2,
+   "last_seen": "2026-12-19"
   },
   "APP": {
    "added": "2026-07-19",
@@ -472,11 +334,11 @@
    "name": "Applovin Corporation",
    "sector": "Communication Services",
    "mkt_cap_B": 142.6,
-   "close": 448.53,
+   "close": 491.71,
    "state": "Mixed",
-   "dd_pct": -37.8,
-   "to_high_pct": 60.8,
-   "last_seen": "2026-12-12"
+   "dd_pct": -31.2,
+   "to_high_pct": 46.7,
+   "last_seen": "2026-12-19"
   },
   "AUR": {
    "added": "2026-07-19",
@@ -501,11 +363,11 @@
    "name": "BioCryst Pharmaceuticals, Inc.",
    "sector": "Healthcare",
    "mkt_cap_B": 2.4,
-   "close": 7.22,
+   "close": 7.18,
    "state": "Mixed",
-   "dd_pct": -31.0,
-   "to_high_pct": 44.8,
-   "last_seen": "2026-12-12"
+   "dd_pct": -31.3,
+   "to_high_pct": 45.5,
+   "last_seen": "2026-12-19"
   },
   "BMA": {
    "added": "2026-07-19",
@@ -515,11 +377,11 @@
    "name": "Banco Macro S.A.",
    "sector": "Financial Services",
    "mkt_cap_B": 5.8,
-   "close": 54.67,
+   "close": 60.51,
    "state": "Uptrend",
-   "dd_pct": -45.9,
-   "to_high_pct": 84.9,
-   "last_seen": "2026-12-12"
+   "dd_pct": -40.1,
+   "to_high_pct": 67.1,
+   "last_seen": "2026-12-19"
   },
   "CORZ": {
    "added": "2026-07-19",
@@ -529,11 +391,11 @@
    "name": "Core Scientific, Inc.",
    "sector": "Technology",
    "mkt_cap_B": 6.7,
-   "close": 10.79,
+   "close": 11.96,
    "state": "Uptrend",
-   "dd_pct": -63.0,
-   "to_high_pct": 170.3,
-   "last_seen": "2026-12-12"
+   "dd_pct": -59.0,
+   "to_high_pct": 143.8,
+   "last_seen": "2026-12-19"
   },
   "DG": {
    "added": "2026-07-19",
@@ -543,11 +405,11 @@
    "name": "Dollar General Corporation",
    "sector": "Consumer Defensive",
    "mkt_cap_B": 27.7,
-   "close": 138.26,
+   "close": 141.21,
    "state": "Uptrend",
-   "dd_pct": -10.2,
-   "to_high_pct": 11.3,
-   "last_seen": "2026-12-12"
+   "dd_pct": -8.3,
+   "to_high_pct": 9.0,
+   "last_seen": "2026-12-19"
   },
   "ENPH": {
    "added": "2026-07-19",
@@ -557,11 +419,11 @@
    "name": "Enphase Energy, Inc.",
    "sector": "Technology",
    "mkt_cap_B": 5.5,
-   "close": 20.28,
+   "close": 21.95,
    "state": "Mixed",
-   "dd_pct": -70.3,
-   "to_high_pct": 237.1,
-   "last_seen": "2026-12-12"
+   "dd_pct": -67.9,
+   "to_high_pct": 211.4,
+   "last_seen": "2026-12-19"
   },
   "ETOR": {
    "added": "2026-07-19",
@@ -571,11 +433,11 @@
    "name": "eToro Group Ltd.",
    "sector": "Financial Services",
    "mkt_cap_B": 2.9,
-   "close": 17.73,
+   "close": 17.66,
    "state": "Uptrend",
-   "dd_pct": -57.8,
-   "to_high_pct": 136.8,
-   "last_seen": "2026-12-12"
+   "dd_pct": -57.9,
+   "to_high_pct": 137.7,
+   "last_seen": "2026-12-19"
   },
   "LUMN": {
    "added": "2026-07-19",
@@ -585,26 +447,12 @@
    "name": "Lumen Technologies, Inc.",
    "sector": "Communication Services",
    "mkt_cap_B": 6.5,
-   "close": 5.62,
-   "state": "Uptrend",
-   "dd_pct": -48.9,
-   "to_high_pct": 95.6,
-   "last_seen": "2026-10-10",
-   "status": "no-data"
-  },
-  "PRG": {
-   "added": "2026-07-19",
-   "signal_date": "2026-05-11",
-   "signal": "BOTTOM",
-   "tag": "QUALITY",
-   "name": "PROG Holdings, Inc.",
-   "sector": "Industrials",
-   "mkt_cap_B": 1.9,
-   "close": 44.76,
+   "close": 5.3,
    "state": "Mixed",
-   "dd_pct": -2.9,
-   "to_high_pct": 3.0,
-   "last_seen": "2026-12-12"
+   "dd_pct": -51.8,
+   "to_high_pct": 107.4,
+   "last_seen": "2026-12-19",
+   "status": "no-data"
   },
   "FUN": {
    "added": "2026-07-25",
@@ -614,25 +462,11 @@
    "name": "Six Flags Entertainment Corpora",
    "sector": "Consumer Cyclical",
    "mkt_cap_B": 1.8,
-   "close": 10.23,
+   "close": 9.32,
    "state": "Mixed",
-   "dd_pct": -59.0,
-   "to_high_pct": 143.8,
-   "last_seen": "2026-12-12"
-  },
-  "NAMS": {
-   "added": "2026-07-25",
-   "signal_date": "2026-07-20",
-   "signal": "BOTTOM",
-   "tag": "SPEC",
-   "name": "NewAmsterdam Pharma Company N.V",
-   "sector": "Healthcare",
-   "mkt_cap_B": 3.5,
-   "close": 23.0,
-   "state": "Mixed",
-   "dd_pct": -40.6,
-   "to_high_pct": 68.4,
-   "last_seen": "2026-12-12"
+   "dd_pct": -62.6,
+   "to_high_pct": 167.6,
+   "last_seen": "2026-12-19"
   },
   "VOR": {
    "added": "2026-07-25",
@@ -642,11 +476,11 @@
    "name": "Vor Biopharma Inc.",
    "sector": "Healthcare",
    "mkt_cap_B": 1.0,
-   "close": 23.96,
+   "close": 22.1,
    "state": "Uptrend",
-   "dd_pct": -4.4,
-   "to_high_pct": 4.5,
-   "last_seen": "2026-12-12"
+   "dd_pct": -11.8,
+   "to_high_pct": 13.3,
+   "last_seen": "2026-12-19"
   },
   "WDC": {
    "added": "2026-07-25",
@@ -656,11 +490,11 @@
    "name": "Western Digital Corporation",
    "sector": "Technology",
    "mkt_cap_B": 179.2,
-   "close": 303.89,
+   "close": 365.1,
    "state": "Uptrend",
-   "dd_pct": -59.2,
-   "to_high_pct": 145.4,
-   "last_seen": "2026-12-12"
+   "dd_pct": -51.0,
+   "to_high_pct": 104.2,
+   "last_seen": "2026-12-19"
   },
   "LUV": {
    "added": "2026-08-01",
@@ -670,11 +504,11 @@
    "name": "Southwest Airlines Company",
    "sector": "Industrials",
    "mkt_cap_B": 22.0,
-   "close": 43.74,
+   "close": 42.18,
    "state": "Uptrend",
-   "dd_pct": -18.3,
-   "to_high_pct": 22.4,
-   "last_seen": "2026-12-12"
+   "dd_pct": -20.9,
+   "to_high_pct": 26.4,
+   "last_seen": "2026-12-19"
   },
   "NOW": {
    "added": "2026-08-01",
@@ -684,25 +518,11 @@
    "name": "ServiceNow, Inc.",
    "sector": "Technology",
    "mkt_cap_B": 115.0,
-   "close": 75.55,
+   "close": 79.49,
    "state": "Uptrend",
-   "dd_pct": -52.5,
-   "to_high_pct": 129.0,
-   "last_seen": "2026-12-12"
-  },
-  "SVV": {
-   "added": "2026-08-01",
-   "signal_date": "2026-07-27",
-   "signal": "BOTTOM",
-   "tag": "QUALITY",
-   "name": "Savers Value Village, Inc.",
-   "sector": "Consumer Cyclical",
-   "mkt_cap_B": 1.6,
-   "close": 9.5,
-   "state": "Mixed",
-   "dd_pct": -22.3,
-   "to_high_pct": 28.6,
-   "last_seen": "2026-12-12"
+   "dd_pct": -50.0,
+   "to_high_pct": 100.0,
+   "last_seen": "2026-12-19"
   },
   "VOYG": {
    "added": "2026-08-01",
@@ -712,11 +532,11 @@
    "name": "Voyager Technologies, Inc.",
    "sector": "Industrials",
    "mkt_cap_B": 1.5,
-   "close": 21.35,
+   "close": 22.92,
    "state": "Mixed",
-   "dd_pct": -56.9,
-   "to_high_pct": 132.0,
-   "last_seen": "2026-12-12"
+   "dd_pct": -53.7,
+   "to_high_pct": 116.1,
+   "last_seen": "2026-12-19"
   },
   "WK": {
    "added": "2026-08-01",
@@ -726,11 +546,11 @@
    "name": "Workiva Inc.",
    "sector": "Technology",
    "mkt_cap_B": 3.4,
-   "close": 62.96,
+   "close": 61.66,
    "state": "Uptrend",
-   "dd_pct": -29.7,
-   "to_high_pct": 42.2,
-   "last_seen": "2026-12-12"
+   "dd_pct": -31.1,
+   "to_high_pct": 45.2,
+   "last_seen": "2026-12-19"
   },
   "BKSY": {
    "added": "2026-08-08",
@@ -740,11 +560,11 @@
    "name": "",
    "sector": "",
    "mkt_cap_B": 1.2,
-   "close": 16.5,
+   "close": 18.51,
    "state": "Mixed",
-   "dd_pct": -66.0,
-   "to_high_pct": 193.8,
-   "last_seen": "2026-12-12"
+   "dd_pct": -61.8,
+   "to_high_pct": 161.9,
+   "last_seen": "2026-12-19"
   },
   "BROS": {
    "added": "2026-08-08",
@@ -754,11 +574,11 @@
    "name": "",
    "sector": "",
    "mkt_cap_B": 9.3,
-   "close": 33.83,
+   "close": 33.29,
    "state": "Mixed",
-   "dd_pct": -53.1,
-   "to_high_pct": 113.3,
-   "last_seen": "2026-12-12"
+   "dd_pct": -53.9,
+   "to_high_pct": 116.8,
+   "last_seen": "2026-12-19"
   },
   "GLUE": {
    "added": "2026-08-08",
@@ -768,11 +588,11 @@
    "name": "Monte Rosa Therapeutics, Inc.",
    "sector": "Healthcare",
    "mkt_cap_B": 1.4,
-   "close": 10.59,
+   "close": 10.1,
    "state": "Uptrend",
-   "dd_pct": -56.9,
-   "to_high_pct": 131.9,
-   "last_seen": "2026-12-12"
+   "dd_pct": -58.9,
+   "to_high_pct": 143.2,
+   "last_seen": "2026-12-19"
   },
   "LWLG": {
    "added": "2026-08-08",
@@ -797,11 +617,11 @@
    "name": "LyondellBasell Industries NV",
    "sector": "Basic Materials",
    "mkt_cap_B": 19.2,
-   "close": 47.41,
+   "close": 46.99,
    "state": "Uptrend",
-   "dd_pct": -39.1,
-   "to_high_pct": 64.2,
-   "last_seen": "2026-12-12"
+   "dd_pct": -39.6,
+   "to_high_pct": 65.7,
+   "last_seen": "2026-12-19"
   },
   "UAMY": {
    "added": "2026-08-08",
@@ -826,11 +646,11 @@
    "name": "Walker & Dunlop, Inc",
    "sector": "Financial Services",
    "mkt_cap_B": 1.5,
-   "close": 45.82,
+   "close": 47.52,
    "state": "Mixed",
-   "dd_pct": -25.4,
-   "to_high_pct": 34.0,
-   "last_seen": "2026-12-12"
+   "dd_pct": -22.6,
+   "to_high_pct": 29.2,
+   "last_seen": "2026-12-19"
   },
   "HHH": {
    "added": "2026-08-15",
@@ -840,11 +660,11 @@
    "name": "Howard Hughes Holdings Inc.",
    "sector": "Real Estate",
    "mkt_cap_B": 4.0,
-   "close": 71.67,
+   "close": 72.09,
    "state": "Mixed",
-   "dd_pct": -14.3,
-   "to_high_pct": 18.0,
-   "last_seen": "2026-12-12"
+   "dd_pct": -13.8,
+   "to_high_pct": 16.0,
+   "last_seen": "2026-12-19"
   },
   "ICL": {
    "added": "2026-08-15",
@@ -869,11 +689,11 @@
    "name": "Lemonade, Inc.",
    "sector": "Financial Services",
    "mkt_cap_B": 4.1,
-   "close": 35.72,
+   "close": 43.38,
    "state": "Mixed",
-   "dd_pct": -61.7,
-   "to_high_pct": 161.1,
-   "last_seen": "2026-12-12"
+   "dd_pct": -53.5,
+   "to_high_pct": 115.0,
+   "last_seen": "2026-12-19"
   },
   "OCUL": {
    "added": "2026-08-15",
@@ -883,11 +703,11 @@
    "name": "Ocular Therapeutix, Inc.",
    "sector": "Healthcare",
    "mkt_cap_B": 2.2,
-   "close": 5.36,
+   "close": 5.96,
    "state": "Uptrend",
-   "dd_pct": -57.3,
-   "to_high_pct": 171.6,
-   "last_seen": "2026-12-12"
+   "dd_pct": -52.5,
+   "to_high_pct": 110.7,
+   "last_seen": "2026-12-19"
   },
   "RARE": {
    "added": "2026-08-15",
@@ -897,11 +717,11 @@
    "name": "Ultragenyx Pharmaceutical Inc.",
    "sector": "Healthcare",
    "mkt_cap_B": 2.6,
-   "close": 18.96,
+   "close": 20.0,
    "state": "Mixed",
-   "dd_pct": -44.5,
-   "to_high_pct": 91.1,
-   "last_seen": "2026-12-12"
+   "dd_pct": -41.5,
+   "to_high_pct": 70.9,
+   "last_seen": "2026-12-19"
   },
   "AMBA": {
    "added": "2026-08-22",
@@ -911,11 +731,11 @@
    "name": "Ambarella, Inc.",
    "sector": "Technology",
    "mkt_cap_B": 3.2,
-   "close": 30.98,
+   "close": 34.71,
    "state": "Mixed",
-   "dd_pct": -64.6,
-   "to_high_pct": 182.6,
-   "last_seen": "2026-12-12"
+   "dd_pct": -60.4,
+   "to_high_pct": 152.2,
+   "last_seen": "2026-12-19"
   },
   "CSTL": {
    "added": "2026-08-22",
@@ -925,25 +745,11 @@
    "name": "Castle Biosciences, Inc.",
    "sector": "Healthcare",
    "mkt_cap_B": 1.0,
-   "close": 35.66,
+   "close": 36.25,
    "state": "Mixed",
-   "dd_pct": -15.6,
-   "to_high_pct": 18.5,
-   "last_seen": "2026-12-12"
-  },
-  "FG": {
-   "added": "2026-08-22",
-   "signal_date": "2026-08-17",
-   "signal": "BOTTOM",
-   "tag": "QUALITY",
-   "name": "F&G Annuities & Life, Inc.",
-   "sector": "Financial Services",
-   "mkt_cap_B": 3.0,
-   "close": 19.51,
-   "state": "Mixed",
-   "dd_pct": -38.6,
-   "to_high_pct": 70.0,
-   "last_seen": "2026-12-12"
+   "dd_pct": -14.2,
+   "to_high_pct": 16.5,
+   "last_seen": "2026-12-19"
   },
   "JANX": {
    "added": "2026-08-22",
@@ -953,11 +759,11 @@
    "name": "Janux Therapeutics, Inc.",
    "sector": "Healthcare",
    "mkt_cap_B": 1.1,
-   "close": 10.21,
+   "close": 10.16,
    "state": "Uptrend",
-   "dd_pct": -49.6,
-   "to_high_pct": 98.2,
-   "last_seen": "2026-12-12"
+   "dd_pct": -49.8,
+   "to_high_pct": 99.2,
+   "last_seen": "2026-12-19"
   },
   "SMCI": {
    "added": "2026-08-22",
@@ -967,11 +773,11 @@
    "name": "Super Micro Computer, Inc.",
    "sector": "Technology",
    "mkt_cap_B": 24.1,
-   "close": 21.58,
+   "close": 26.06,
    "state": "Uptrend",
-   "dd_pct": -53.2,
-   "to_high_pct": 113.6,
-   "last_seen": "2026-12-12"
+   "dd_pct": -43.5,
+   "to_high_pct": 76.9,
+   "last_seen": "2026-12-19"
   },
   "UMAC": {
    "added": "2026-08-22",
@@ -981,25 +787,11 @@
    "name": "Unusual Machines, Inc.",
    "sector": "Technology",
    "mkt_cap_B": 1.4,
-   "close": 10.67,
+   "close": 11.57,
    "state": "Uptrend",
-   "dd_pct": -68.7,
-   "to_high_pct": 219.2,
-   "last_seen": "2026-12-12"
-  },
-  "AAL": {
-   "added": "2026-08-29",
-   "signal_date": "2026-08-24",
-   "signal": "BOTTOM",
-   "tag": "SPEC",
-   "name": "",
-   "sector": "",
-   "mkt_cap_B": 9.0,
-   "close": 12.92,
-   "state": "Mixed",
-   "dd_pct": -27.9,
-   "to_high_pct": 38.7,
-   "last_seen": "2026-12-12"
+   "dd_pct": -66.0,
+   "to_high_pct": 194.4,
+   "last_seen": "2026-12-19"
   },
   "AI": {
    "added": "2026-08-29",
@@ -1024,11 +816,11 @@
    "name": "Alphatec Holdings, Inc.",
    "sector": "Healthcare",
    "mkt_cap_B": 1.5,
-   "close": 6.93,
+   "close": 7.81,
    "state": "Mixed",
-   "dd_pct": -69.4,
-   "to_high_pct": 226.8,
-   "last_seen": "2026-12-12"
+   "dd_pct": -65.5,
+   "to_high_pct": 190.0,
+   "last_seen": "2026-12-19"
   },
   "DMRA": {
    "added": "2026-08-29",
@@ -1038,11 +830,11 @@
    "name": "Damora Therapeutics, Inc.",
    "sector": "Healthcare",
    "mkt_cap_B": 1.8,
-   "close": 26.04,
+   "close": 33.27,
    "state": "Mixed",
-   "dd_pct": -23.7,
-   "to_high_pct": 31.1,
-   "last_seen": "2026-12-12"
+   "dd_pct": -2.5,
+   "to_high_pct": 2.6,
+   "last_seen": "2026-12-19"
   },
   "VG": {
    "added": "2026-08-29",
@@ -1052,11 +844,11 @@
    "name": "Venture Global, Inc.",
    "sector": "Energy",
    "mkt_cap_B": 35.5,
-   "close": 10.65,
+   "close": 11.22,
    "state": "Mixed",
-   "dd_pct": -39.0,
-   "to_high_pct": 63.9,
-   "last_seen": "2026-12-12"
+   "dd_pct": -35.5,
+   "to_high_pct": 55.0,
+   "last_seen": "2026-12-19"
   },
   "AAOI": {
    "added": "2026-09-05",
@@ -1066,11 +858,11 @@
    "name": "",
    "sector": "",
    "mkt_cap_B": 9.0,
-   "close": 34.99,
+   "close": 35.4,
    "state": "Mixed",
-   "dd_pct": -81.6,
-   "to_high_pct": 444.0,
-   "last_seen": "2026-12-12"
+   "dd_pct": -81.4,
+   "to_high_pct": 437.7,
+   "last_seen": "2026-12-19"
   },
   "ABSI": {
    "added": "2026-09-05",
@@ -1080,11 +872,11 @@
    "name": "",
    "sector": "",
    "mkt_cap_B": 1.5,
-   "close": 10.53,
+   "close": 8.94,
    "state": "Uptrend",
-   "dd_pct": -9.4,
-   "to_high_pct": 10.4,
-   "last_seen": "2026-12-12"
+   "dd_pct": -23.1,
+   "to_high_pct": 30.0,
+   "last_seen": "2026-12-19"
   },
   "AGIO": {
    "added": "2026-09-05",
@@ -1094,11 +886,11 @@
    "name": "Agios Pharmaceuticals, Inc.",
    "sector": "",
    "mkt_cap_B": 2.0,
-   "close": 33.88,
+   "close": 30.04,
    "state": "Mixed",
-   "dd_pct": -17.8,
-   "to_high_pct": 21.7,
-   "last_seen": "2026-12-12"
+   "dd_pct": -27.1,
+   "to_high_pct": 37.3,
+   "last_seen": "2026-12-19"
   },
   "AIN": {
    "added": "2026-09-05",
@@ -1108,11 +900,11 @@
    "name": "Albany International Corporatio",
    "sector": "Consumer Cyclical",
    "mkt_cap_B": 1.8,
-   "close": 64.98,
+   "close": 61.62,
    "state": "Mixed",
-   "dd_pct": -14.4,
-   "to_high_pct": 16.8,
-   "last_seen": "2026-12-12"
+   "dd_pct": -18.8,
+   "to_high_pct": 23.2,
+   "last_seen": "2026-12-19"
   },
   "ALAB": {
    "added": "2026-09-05",
@@ -1122,11 +914,11 @@
    "name": "Astera Labs, Inc.",
    "sector": "Technology",
    "mkt_cap_B": 53.8,
-   "close": 187.07,
+   "close": 240.62,
    "state": "Mixed",
-   "dd_pct": -55.1,
-   "to_high_pct": 122.9,
-   "last_seen": "2026-12-12"
+   "dd_pct": -42.3,
+   "to_high_pct": 73.3,
+   "last_seen": "2026-12-19"
   },
   "AMSC": {
    "added": "2026-09-05",
@@ -1136,11 +928,11 @@
    "name": "American Superconductor Corpora",
    "sector": "Industrials",
    "mkt_cap_B": 1.4,
-   "close": 23.98,
+   "close": 26.61,
    "state": "Uptrend",
-   "dd_pct": -56.6,
-   "to_high_pct": 130.2,
-   "last_seen": "2026-12-12"
+   "dd_pct": -51.8,
+   "to_high_pct": 107.4,
+   "last_seen": "2026-12-19"
   },
   "AXTI": {
    "added": "2026-09-05",
@@ -1150,11 +942,11 @@
    "name": "AXT Inc",
    "sector": "Technology",
    "mkt_cap_B": 4.0,
-   "close": 33.66,
+   "close": 41.22,
    "state": "Mixed",
-   "dd_pct": -76.1,
-   "to_high_pct": 318.4,
-   "last_seen": "2026-12-12"
+   "dd_pct": -70.7,
+   "to_high_pct": 241.7,
+   "last_seen": "2026-12-19"
   },
   "BAND": {
    "added": "2026-09-05",
@@ -1164,11 +956,11 @@
    "name": "Bandwidth Inc.",
    "sector": "Technology",
    "mkt_cap_B": 1.4,
-   "close": 37.58,
+   "close": 41.82,
    "state": "Mixed",
-   "dd_pct": -50.2,
-   "to_high_pct": 100.9,
-   "last_seen": "2026-12-12"
+   "dd_pct": -44.6,
+   "to_high_pct": 80.5,
+   "last_seen": "2026-12-19"
   },
   "CALM": {
    "added": "2026-09-05",
@@ -1178,11 +970,11 @@
    "name": "Cal-Maine Foods, Inc.",
    "sector": "Consumer Defensive",
    "mkt_cap_B": 3.5,
-   "close": 65.01,
+   "close": 64.65,
    "state": "Mixed",
-   "dd_pct": -28.0,
-   "to_high_pct": 38.9,
-   "last_seen": "2026-12-12"
+   "dd_pct": -28.4,
+   "to_high_pct": 39.7,
+   "last_seen": "2026-12-19"
   },
   "DIOD": {
    "added": "2026-09-05",
@@ -1192,11 +984,11 @@
    "name": "Diodes Incorporated",
    "sector": "Technology",
    "mkt_cap_B": 4.2,
-   "close": 77.87,
+   "close": 85.18,
    "state": "Uptrend",
-   "dd_pct": -34.8,
-   "to_high_pct": 53.4,
-   "last_seen": "2026-12-12"
+   "dd_pct": -28.7,
+   "to_high_pct": 40.2,
+   "last_seen": "2026-12-19"
   },
   "FICO": {
    "added": "2026-09-05",
@@ -1206,11 +998,11 @@
    "name": "Fair Isaac Corporation",
    "sector": "Technology",
    "mkt_cap_B": 20.1,
-   "close": 611.59,
+   "close": 633.16,
    "state": "Mixed",
-   "dd_pct": -65.1,
-   "to_high_pct": 201.7,
-   "last_seen": "2026-12-12"
+   "dd_pct": -63.9,
+   "to_high_pct": 176.9,
+   "last_seen": "2026-12-19"
   },
   "GDDY": {
    "added": "2026-09-05",
@@ -1220,11 +1012,11 @@
    "name": "GoDaddy Inc.",
    "sector": "Technology",
    "mkt_cap_B": 12.8,
-   "close": 102.85,
+   "close": 101.95,
    "state": "Uptrend",
-   "dd_pct": -19.2,
-   "to_high_pct": 23.7,
-   "last_seen": "2026-12-12"
+   "dd_pct": -19.8,
+   "to_high_pct": 24.8,
+   "last_seen": "2026-12-19"
   },
   "GLXY": {
    "added": "2026-09-05",
@@ -1234,11 +1026,11 @@
    "name": "Galaxy Digital Inc.",
    "sector": "Financial Services",
    "mkt_cap_B": 15.5,
-   "close": 9.15,
+   "close": 10.88,
    "state": "Mixed",
-   "dd_pct": -73.3,
-   "to_high_pct": 275.0,
-   "last_seen": "2026-12-12"
+   "dd_pct": -68.3,
+   "to_high_pct": 215.3,
+   "last_seen": "2026-12-19"
   },
   "HIMS": {
    "added": "2026-09-05",
@@ -1248,11 +1040,11 @@
    "name": "Hims & Hers Health, Inc.",
    "sector": "Healthcare",
    "mkt_cap_B": 6.5,
-   "close": 12.91,
+   "close": 13.31,
    "state": "Uptrend",
-   "dd_pct": -64.9,
-   "to_high_pct": 188.2,
-   "last_seen": "2026-12-12"
+   "dd_pct": -63.8,
+   "to_high_pct": 176.5,
+   "last_seen": "2026-12-19"
   },
   "HOOD": {
    "added": "2026-09-05",
@@ -1262,11 +1054,11 @@
    "name": "Robinhood Markets, Inc.",
    "sector": "Financial Services",
    "mkt_cap_B": 109.8,
-   "close": 67.13,
+   "close": 73.14,
    "state": "Uptrend",
-   "dd_pct": -45.0,
-   "to_high_pct": 81.9,
-   "last_seen": "2026-12-12"
+   "dd_pct": -40.1,
+   "to_high_pct": 67.0,
+   "last_seen": "2026-12-19"
   },
   "HROW": {
    "added": "2026-09-05",
@@ -1276,11 +1068,11 @@
    "name": "Harrow, Inc.",
    "sector": "Healthcare",
    "mkt_cap_B": 1.4,
-   "close": 35.6,
+   "close": 37.49,
    "state": "Mixed",
-   "dd_pct": -34.3,
-   "to_high_pct": 52.2,
-   "last_seen": "2026-12-12"
+   "dd_pct": -30.8,
+   "to_high_pct": 44.5,
+   "last_seen": "2026-12-19"
   },
   "IART": {
    "added": "2026-09-05",
@@ -1290,25 +1082,11 @@
    "name": "Integra LifeSciences Holdings C",
    "sector": "Healthcare",
    "mkt_cap_B": 1.3,
-   "close": 13.15,
+   "close": 13.54,
    "state": "Mixed",
-   "dd_pct": -33.5,
-   "to_high_pct": 50.4,
-   "last_seen": "2026-12-12"
-  },
-  "LOAR": {
-   "added": "2026-09-05",
-   "signal_date": "2026-08-31",
-   "signal": "BOTTOM",
-   "tag": "QUALITY",
-   "name": "Loar Holdings Inc.",
-   "sector": "Industrials",
-   "mkt_cap_B": 6.4,
-   "close": 75.89,
-   "state": "Mixed",
-   "dd_pct": -6.2,
-   "to_high_pct": 6.6,
-   "last_seen": "2026-12-12"
+   "dd_pct": -31.6,
+   "to_high_pct": 46.2,
+   "last_seen": "2026-12-19"
   },
   "MRVL": {
    "added": "2026-09-05",
@@ -1318,11 +1096,11 @@
    "name": "Marvell Technology, Inc.",
    "sector": "Technology",
    "mkt_cap_B": 200.9,
-   "close": 148.86,
+   "close": 175.2,
    "state": "Mixed",
-   "dd_pct": -52.0,
-   "to_high_pct": 108.5,
-   "last_seen": "2026-12-12"
+   "dd_pct": -43.6,
+   "to_high_pct": 77.2,
+   "last_seen": "2026-12-19"
   },
   "NBIS": {
    "added": "2026-09-05",
@@ -1332,11 +1110,11 @@
    "name": "Nebius Group N.V.",
    "sector": "Communication Services",
    "mkt_cap_B": 61.5,
-   "close": 84.29,
+   "close": 106.17,
    "state": "Mixed",
-   "dd_pct": -70.6,
-   "to_high_pct": 240.1,
-   "last_seen": "2026-12-12"
+   "dd_pct": -63.0,
+   "to_high_pct": 170.0,
+   "last_seen": "2026-12-19"
   },
   "NEXT": {
    "added": "2026-09-05",
@@ -1346,11 +1124,11 @@
    "name": "NextDecade Corporation",
    "sector": "Energy",
    "mkt_cap_B": 2.0,
-   "close": 5.72,
+   "close": 6.15,
    "state": "Mixed",
-   "dd_pct": -37.3,
-   "to_high_pct": 59.4,
-   "last_seen": "2026-12-12"
+   "dd_pct": -32.6,
+   "to_high_pct": 48.3,
+   "last_seen": "2026-12-19"
   },
   "OUST": {
    "added": "2026-09-05",
@@ -1360,11 +1138,11 @@
    "name": "Ouster, Inc.",
    "sector": "Technology",
    "mkt_cap_B": 2.6,
-   "close": 27.84,
+   "close": 30.15,
    "state": "Mixed",
-   "dd_pct": -44.1,
-   "to_high_pct": 79.0,
-   "last_seen": "2026-12-12"
+   "dd_pct": -39.5,
+   "to_high_pct": 65.3,
+   "last_seen": "2026-12-19"
   },
   "PCT": {
    "added": "2026-09-05",
@@ -1389,11 +1167,11 @@
    "name": "Penguin Solutions, Inc.",
    "sector": "Technology",
    "mkt_cap_B": 2.7,
-   "close": 35.86,
+   "close": 43.42,
    "state": "Mixed",
-   "dd_pct": -54.2,
-   "to_high_pct": 118.5,
-   "last_seen": "2026-12-12"
+   "dd_pct": -44.6,
+   "to_high_pct": 80.4,
+   "last_seen": "2026-12-19"
   },
   "POET": {
    "added": "2026-09-05",
@@ -1418,11 +1196,11 @@
    "name": "uniQure N.V.",
    "sector": "Healthcare",
    "mkt_cap_B": 3.1,
-   "close": 20.95,
+   "close": 20.19,
    "state": "Uptrend",
-   "dd_pct": -57.0,
-   "to_high_pct": 132.6,
-   "last_seen": "2026-12-12"
+   "dd_pct": -58.6,
+   "to_high_pct": 141.3,
+   "last_seen": "2026-12-19"
   },
   "RDW": {
    "added": "2026-09-05",
@@ -1432,11 +1210,11 @@
    "name": "Redwire Corporation",
    "sector": "Industrials",
    "mkt_cap_B": 2.6,
-   "close": 6.69,
+   "close": 6.66,
    "state": "Mixed",
-   "dd_pct": -72.8,
-   "to_high_pct": 267.3,
-   "last_seen": "2026-12-12"
+   "dd_pct": -72.9,
+   "to_high_pct": 268.9,
+   "last_seen": "2026-12-19"
   },
   "RKLB": {
    "added": "2026-09-05",
@@ -1446,11 +1224,11 @@
    "name": "Rocket Lab Corporation",
    "sector": "Industrials",
    "mkt_cap_B": 41.1,
-   "close": 55.84,
+   "close": 59.93,
    "state": "Mixed",
-   "dd_pct": -61.1,
-   "to_high_pct": 156.9,
-   "last_seen": "2026-12-12"
+   "dd_pct": -58.2,
+   "to_high_pct": 139.4,
+   "last_seen": "2026-12-19"
   },
   "SGML": {
    "added": "2026-09-05",
@@ -1475,11 +1253,11 @@
    "name": "Upstart Holdings, Inc.",
    "sector": "Financial Services",
    "mkt_cap_B": 2.7,
-   "close": 16.49,
+   "close": 17.97,
    "state": "Uptrend",
-   "dd_pct": -66.4,
-   "to_high_pct": 199.3,
-   "last_seen": "2026-12-12"
+   "dd_pct": -63.4,
+   "to_high_pct": 173.3,
+   "last_seen": "2026-12-19"
   },
   "APPS": {
    "added": "2026-09-12",
@@ -1489,11 +1267,11 @@
    "name": "",
    "sector": "",
    "mkt_cap_B": 1.4,
-   "close": 7.57,
-   "state": "Uptrend",
-   "dd_pct": -47.2,
-   "to_high_pct": 89.4,
-   "last_seen": "2026-12-12"
+   "close": 8.2,
+   "state": "Mixed",
+   "dd_pct": -42.8,
+   "to_high_pct": 74.9,
+   "last_seen": "2026-12-19"
   },
   "ARM": {
    "added": "2026-09-12",
@@ -1503,11 +1281,11 @@
    "name": "Arm Holdings plc",
    "sector": "",
    "mkt_cap_B": 282.8,
-   "close": 156.95,
+   "close": 195.25,
    "state": "Mixed",
-   "dd_pct": -64.3,
-   "to_high_pct": 180.0,
-   "last_seen": "2026-12-12"
+   "dd_pct": -55.6,
+   "to_high_pct": 125.1,
+   "last_seen": "2026-12-19"
   },
   "CE": {
    "added": "2026-09-12",
@@ -1517,11 +1295,11 @@
    "name": "Celanese Corporation",
    "sector": "Basic Materials",
    "mkt_cap_B": 5.1,
-   "close": 41.63,
-   "state": "Mixed",
-   "dd_pct": -39.8,
-   "to_high_pct": 66.1,
-   "last_seen": "2026-12-12"
+   "close": 43.2,
+   "state": "Uptrend",
+   "dd_pct": -37.5,
+   "to_high_pct": 60.1,
+   "last_seen": "2026-12-19"
   },
   "CRCL": {
    "added": "2026-09-12",
@@ -1531,11 +1309,11 @@
    "name": "Circle Internet Group, Inc.",
    "sector": "Financial Services",
    "mkt_cap_B": 24.7,
-   "close": 44.08,
+   "close": 45.58,
    "state": "Mixed",
-   "dd_pct": -65.0,
-   "to_high_pct": 185.9,
-   "last_seen": "2026-12-12"
+   "dd_pct": -63.8,
+   "to_high_pct": 176.5,
+   "last_seen": "2026-12-19"
   },
   "DOCS": {
    "added": "2026-09-12",
@@ -1545,11 +1323,11 @@
    "name": "Doximity, Inc.",
    "sector": "Healthcare",
    "mkt_cap_B": 4.6,
-   "close": 30.37,
+   "close": 29.42,
    "state": "Mixed",
-   "dd_pct": -30.6,
-   "to_high_pct": 44.4,
-   "last_seen": "2026-12-12"
+   "dd_pct": -32.8,
+   "to_high_pct": 48.8,
+   "last_seen": "2026-12-19"
   },
   "GPK": {
    "added": "2026-09-12",
@@ -1559,11 +1337,11 @@
    "name": "Graphic Packaging Holding Compa",
    "sector": "Consumer Cyclical",
    "mkt_cap_B": 2.8,
-   "close": 10.85,
+   "close": 9.97,
    "state": "Mixed",
-   "dd_pct": -29.8,
-   "to_high_pct": 42.4,
-   "last_seen": "2026-12-12"
+   "dd_pct": -34.8,
+   "to_high_pct": 53.4,
+   "last_seen": "2026-12-19"
   },
   "MLYS": {
    "added": "2026-09-12",
@@ -1573,11 +1351,11 @@
    "name": "Mineralys Therapeutics, Inc.",
    "sector": "Healthcare",
    "mkt_cap_B": 2.5,
-   "close": 13.25,
+   "close": 12.64,
    "state": "Mixed",
-   "dd_pct": -64.3,
-   "to_high_pct": 180.3,
-   "last_seen": "2026-12-12"
+   "dd_pct": -66.0,
+   "to_high_pct": 193.8,
+   "last_seen": "2026-12-19"
   },
   "MMYT": {
    "added": "2026-09-12",
@@ -1587,11 +1365,11 @@
    "name": "MakeMyTrip Limited",
    "sector": "Consumer Cyclical",
    "mkt_cap_B": 4.7,
-   "close": 60.2,
+   "close": 56.45,
    "state": "Uptrend",
-   "dd_pct": -30.3,
-   "to_high_pct": 43.5,
-   "last_seen": "2026-12-12"
+   "dd_pct": -32.2,
+   "to_high_pct": 53.0,
+   "last_seen": "2026-12-19"
   },
   "MQ": {
    "added": "2026-09-12",
@@ -1601,11 +1379,11 @@
    "name": "Marqeta, Inc.",
    "sector": "Technology",
    "mkt_cap_B": 1.7,
-   "close": 16.34,
+   "close": 16.45,
    "state": "Uptrend",
-   "dd_pct": -19.4,
-   "to_high_pct": 24.1,
-   "last_seen": "2026-12-12"
+   "dd_pct": -15.4,
+   "to_high_pct": 23.3,
+   "last_seen": "2026-12-19"
   },
   "OTEX": {
    "added": "2026-09-12",
@@ -1615,11 +1393,11 @@
    "name": "Open Text Corporation",
    "sector": "Technology",
    "mkt_cap_B": 5.6,
-   "close": 20.96,
+   "close": 21.27,
    "state": "Uptrend",
-   "dd_pct": -34.5,
-   "to_high_pct": 52.6,
-   "last_seen": "2026-12-12"
+   "dd_pct": -33.5,
+   "to_high_pct": 50.4,
+   "last_seen": "2026-12-19"
   },
   "PINS": {
    "added": "2026-09-12",
@@ -1629,11 +1407,11 @@
    "name": "Pinterest, Inc.",
    "sector": "Communication Services",
    "mkt_cap_B": 10.7,
-   "close": 20.5,
+   "close": 19.77,
    "state": "Mixed",
-   "dd_pct": -24.5,
-   "to_high_pct": 32.4,
-   "last_seen": "2026-12-12"
+   "dd_pct": -27.2,
+   "to_high_pct": 37.3,
+   "last_seen": "2026-12-19"
   },
   "QCOM": {
    "added": "2026-09-12",
@@ -1643,11 +1421,11 @@
    "name": "QUALCOMM Incorporated",
    "sector": "Technology",
    "mkt_cap_B": 194.4,
-   "close": 155.65,
+   "close": 168.85,
    "state": "Mixed",
-   "dd_pct": -37.1,
-   "to_high_pct": 58.9,
-   "last_seen": "2026-12-12"
+   "dd_pct": -31.7,
+   "to_high_pct": 46.5,
+   "last_seen": "2026-12-19"
   },
   "REAL": {
    "added": "2026-09-12",
@@ -1657,11 +1435,11 @@
    "name": "The RealReal, Inc.",
    "sector": "Consumer Cyclical",
    "mkt_cap_B": 1.2,
-   "close": 12.33,
+   "close": 13.88,
    "state": "Mixed",
-   "dd_pct": -25.7,
-   "to_high_pct": 34.5,
-   "last_seen": "2026-12-12"
+   "dd_pct": -16.3,
+   "to_high_pct": 19.5,
+   "last_seen": "2026-12-19"
   },
   "TBBK": {
    "added": "2026-09-12",
@@ -1671,11 +1449,11 @@
    "name": "The Bancorp, Inc.",
    "sector": "Financial Services",
    "mkt_cap_B": 2.1,
-   "close": 46.45,
+   "close": 45.26,
    "state": "Mixed",
-   "dd_pct": -33.5,
-   "to_high_pct": 50.4,
-   "last_seen": "2026-12-12"
+   "dd_pct": -35.2,
+   "to_high_pct": 54.3,
+   "last_seen": "2026-12-19"
   },
   "VYX": {
    "added": "2026-09-12",
@@ -1685,11 +1463,11 @@
    "name": "NCR Voyix Corporation",
    "sector": "Technology",
    "mkt_cap_B": 1.2,
-   "close": 9.07,
+   "close": 8.42,
    "state": "Uptrend",
-   "dd_pct": -17.8,
-   "to_high_pct": 21.7,
-   "last_seen": "2026-12-12"
+   "dd_pct": -23.7,
+   "to_high_pct": 31.1,
+   "last_seen": "2026-12-19"
   },
   "AMBQ": {
    "added": "2026-09-19",
@@ -1699,11 +1477,11 @@
    "name": "Ambiq Micro, Inc.",
    "sector": "Technology",
    "mkt_cap_B": 1.6,
-   "close": 41.81,
+   "close": 52.31,
    "state": "Mixed",
-   "dd_pct": -53.8,
-   "to_high_pct": 116.4,
-   "last_seen": "2026-12-12"
+   "dd_pct": -42.2,
+   "to_high_pct": 73.0,
+   "last_seen": "2026-12-19"
   },
   "ARES": {
    "added": "2026-09-19",
@@ -1713,11 +1491,11 @@
    "name": "Ares Management Corporation",
    "sector": "Financial Services",
    "mkt_cap_B": 41.1,
-   "close": 129.74,
-   "state": "Uptrend",
+   "close": 128.29,
+   "state": "Mixed",
    "dd_pct": -23.7,
-   "to_high_pct": 31.0,
-   "last_seen": "2026-12-12"
+   "to_high_pct": 31.1,
+   "last_seen": "2026-12-19"
   },
   "BTDR": {
    "added": "2026-09-19",
@@ -1742,11 +1520,11 @@
    "name": "Dave Inc.",
    "sector": "Technology",
    "mkt_cap_B": 4.3,
-   "close": 238.34,
+   "close": 241.12,
    "state": "Uptrend",
-   "dd_pct": -45.9,
-   "to_high_pct": 84.8,
-   "last_seen": "2026-12-12"
+   "dd_pct": -45.3,
+   "to_high_pct": 82.7,
+   "last_seen": "2026-12-19"
   },
   "DYN": {
    "added": "2026-09-19",
@@ -1756,11 +1534,11 @@
    "name": "Dyne Therapeutics, Inc.",
    "sector": "Healthcare",
    "mkt_cap_B": 3.2,
-   "close": 18.78,
+   "close": 18.81,
    "state": "Mixed",
-   "dd_pct": -28.5,
-   "to_high_pct": 39.8,
-   "last_seen": "2026-12-12"
+   "dd_pct": -28.3,
+   "to_high_pct": 39.6,
+   "last_seen": "2026-12-19"
   },
   "ENVA": {
    "added": "2026-09-19",
@@ -1770,11 +1548,11 @@
    "name": "Enova International, Inc.",
    "sector": "Financial Services",
    "mkt_cap_B": 4.4,
-   "close": 165.61,
+   "close": 168.96,
    "state": "Mixed",
-   "dd_pct": -37.6,
-   "to_high_pct": 60.3,
-   "last_seen": "2026-12-12"
+   "dd_pct": -36.3,
+   "to_high_pct": 57.1,
+   "last_seen": "2026-12-19"
   },
   "FSK": {
    "added": "2026-09-19",
@@ -1784,11 +1562,11 @@
    "name": "FS KKR Capital Corp.",
    "sector": "Financial Services",
    "mkt_cap_B": 3.1,
-   "close": 10.82,
+   "close": 10.45,
    "state": "Uptrend",
-   "dd_pct": -16.4,
-   "to_high_pct": 23.4,
-   "last_seen": "2026-12-12"
+   "dd_pct": -15.8,
+   "to_high_pct": 18.8,
+   "last_seen": "2026-12-19"
   },
   "LIF": {
    "added": "2026-09-19",
@@ -1798,11 +1576,11 @@
    "name": "Life360, Inc.",
    "sector": "Technology",
    "mkt_cap_B": 3.2,
-   "close": 37.17,
+   "close": 38.87,
    "state": "Mixed",
-   "dd_pct": -45.4,
-   "to_high_pct": 83.2,
-   "last_seen": "2026-12-12"
+   "dd_pct": -42.9,
+   "to_high_pct": 75.2,
+   "last_seen": "2026-12-19"
   },
   "LZ": {
    "added": "2026-09-19",
@@ -1827,11 +1605,11 @@
    "name": "MongoDB, Inc.",
    "sector": "Technology",
    "mkt_cap_B": 30.9,
-   "close": 252.28,
+   "close": 270.38,
    "state": "Uptrend",
-   "dd_pct": -45.2,
-   "to_high_pct": 82.5,
-   "last_seen": "2026-12-12"
+   "dd_pct": -41.3,
+   "to_high_pct": 70.3,
+   "last_seen": "2026-12-19"
   },
   "OWL": {
    "added": "2026-09-19",
@@ -1841,25 +1619,11 @@
    "name": "Blue Owl Capital Inc.",
    "sector": "Financial Services",
    "mkt_cap_B": 15.4,
-   "close": 8.92,
+   "close": 9.17,
    "state": "Mixed",
-   "dd_pct": -39.1,
-   "to_high_pct": 64.1,
-   "last_seen": "2026-12-12"
-  },
-  "PI": {
-   "added": "2026-09-19",
-   "signal_date": "2026-09-14",
-   "signal": "BOTTOM",
-   "tag": "QUALITY",
-   "name": "Impinj, Inc.",
-   "sector": "Technology",
-   "mkt_cap_B": 5.5,
-   "close": 191.87,
-   "state": "Uptrend",
-   "dd_pct": -8.3,
-   "to_high_pct": 9.0,
-   "last_seen": "2026-12-12"
+   "dd_pct": -37.4,
+   "to_high_pct": 59.7,
+   "last_seen": "2026-12-19"
   },
   "SE": {
    "added": "2026-09-19",
@@ -1869,11 +1633,11 @@
    "name": "Sea Limited",
    "sector": "Consumer Cyclical",
    "mkt_cap_B": 62.3,
-   "close": 73.3,
+   "close": 74.94,
    "state": "Uptrend",
-   "dd_pct": -45.1,
-   "to_high_pct": 82.2,
-   "last_seen": "2026-12-12"
+   "dd_pct": -43.9,
+   "to_high_pct": 78.2,
+   "last_seen": "2026-12-19"
   },
   "SUZ": {
    "added": "2026-09-19",
@@ -1883,11 +1647,11 @@
    "name": "Suzano S.A.",
    "sector": "Basic Materials",
    "mkt_cap_B": 11.4,
-   "close": 8.78,
-   "state": "Mixed",
-   "dd_pct": -22.5,
-   "to_high_pct": 29.0,
-   "last_seen": "2026-12-12"
+   "close": 8.34,
+   "state": "Uptrend",
+   "dd_pct": -25.0,
+   "to_high_pct": 33.3,
+   "last_seen": "2026-12-19"
   },
   "TPG": {
    "added": "2026-09-19",
@@ -1897,11 +1661,11 @@
    "name": "TPG Inc.",
    "sector": "Financial Services",
    "mkt_cap_B": 18.1,
-   "close": 44.57,
+   "close": 45.95,
    "state": "Uptrend",
-   "dd_pct": -30.3,
-   "to_high_pct": 43.5,
-   "last_seen": "2026-12-12"
+   "dd_pct": -28.1,
+   "to_high_pct": 39.2,
+   "last_seen": "2026-12-19"
   },
   "WDAY": {
    "added": "2026-09-19",
@@ -1911,11 +1675,11 @@
    "name": "Workday, Inc.",
    "sector": "Technology",
    "mkt_cap_B": 46.7,
-   "close": 163.99,
+   "close": 164.01,
    "state": "Mixed",
    "dd_pct": -25.7,
-   "to_high_pct": 36.9,
-   "last_seen": "2026-12-12"
+   "to_high_pct": 34.6,
+   "last_seen": "2026-12-19"
   },
   "DOO": {
    "added": "2026-09-26",
@@ -1925,11 +1689,11 @@
    "name": "BRP Inc.",
    "sector": "Consumer Cyclical",
    "mkt_cap_B": 4.1,
-   "close": 59.45,
-   "state": "Uptrend",
-   "dd_pct": -26.6,
-   "to_high_pct": 36.2,
-   "last_seen": "2026-12-12"
+   "close": 57.67,
+   "state": "Mixed",
+   "dd_pct": -28.8,
+   "to_high_pct": 40.4,
+   "last_seen": "2026-12-19"
   },
   "KYIV": {
    "added": "2026-09-26",
@@ -1939,11 +1703,11 @@
    "name": "Kyivstar Group Ltd.",
    "sector": "Communication Services",
    "mkt_cap_B": 3.0,
-   "close": 11.5,
+   "close": 11.88,
    "state": "Mixed",
-   "dd_pct": -26.7,
-   "to_high_pct": 36.3,
-   "last_seen": "2026-12-12"
+   "dd_pct": -24.2,
+   "to_high_pct": 32.0,
+   "last_seen": "2026-12-19"
   },
   "NUVB": {
    "added": "2026-09-26",
@@ -1953,11 +1717,11 @@
    "name": "Nuvation Bio Inc.",
    "sector": "Healthcare",
    "mkt_cap_B": 2.0,
-   "close": 5.41,
+   "close": 5.37,
    "state": "Uptrend",
-   "dd_pct": -42.7,
-   "to_high_pct": 74.5,
-   "last_seen": "2026-12-12",
+   "dd_pct": -42.9,
+   "to_high_pct": 75.8,
+   "last_seen": "2026-12-19",
    "status": "no-data"
   },
   "PYPL": {
@@ -1968,11 +1732,11 @@
    "name": "PayPal Holdings, Inc.",
    "sector": "Financial Services",
    "mkt_cap_B": 47.4,
-   "close": 55.49,
+   "close": 55.37,
    "state": "Mixed",
-   "dd_pct": -9.6,
-   "to_high_pct": 10.6,
-   "last_seen": "2026-12-12"
+   "dd_pct": -9.8,
+   "to_high_pct": 10.8,
+   "last_seen": "2026-12-19"
   },
   "RACE": {
    "added": "2026-09-26",
@@ -1982,11 +1746,11 @@
    "name": "Ferrari N.V.",
    "sector": "Consumer Cyclical",
    "mkt_cap_B": 72.2,
-   "close": 409.04,
+   "close": 395.89,
    "state": "Mixed",
-   "dd_pct": -6.3,
-   "to_high_pct": 6.7,
-   "last_seen": "2026-12-12"
+   "dd_pct": -9.3,
+   "to_high_pct": 10.3,
+   "last_seen": "2026-12-19"
   },
   "RIVN": {
    "added": "2026-09-26",
@@ -1996,11 +1760,11 @@
    "name": "Rivian Automotive, Inc.",
    "sector": "Consumer Cyclical",
    "mkt_cap_B": 22.4,
-   "close": 11.98,
+   "close": 12.57,
    "state": "Uptrend",
-   "dd_pct": -46.6,
-   "to_high_pct": 87.4,
-   "last_seen": "2026-12-12"
+   "dd_pct": -39.9,
+   "to_high_pct": 78.6,
+   "last_seen": "2026-12-19"
   },
   "TMDX": {
    "added": "2026-09-26",
@@ -2010,11 +1774,11 @@
    "name": "TransMedics Group, Inc.",
    "sector": "Healthcare",
    "mkt_cap_B": 2.9,
-   "close": 90.25,
+   "close": 94.51,
    "state": "Mixed",
-   "dd_pct": -37.9,
-   "to_high_pct": 61.0,
-   "last_seen": "2026-12-12"
+   "dd_pct": -34.9,
+   "to_high_pct": 53.7,
+   "last_seen": "2026-12-19"
   },
   "DASH": {
    "added": "2026-10-03",
@@ -2024,11 +1788,11 @@
    "name": "DoorDash, Inc.",
    "sector": "Consumer Cyclical",
    "mkt_cap_B": 82.0,
-   "close": 172.37,
+   "close": 171.67,
    "state": "Mixed",
-   "dd_pct": -27.2,
-   "to_high_pct": 37.3,
-   "last_seen": "2026-12-12"
+   "dd_pct": -27.5,
+   "to_high_pct": 37.9,
+   "last_seen": "2026-12-19"
   },
   "EGO": {
    "added": "2026-10-03",
@@ -2038,11 +1802,11 @@
    "name": "Eldorado Gold Corporation",
    "sector": "Basic Materials",
    "mkt_cap_B": 9.9,
-   "close": 30.24,
+   "close": 29.0,
    "state": "Uptrend",
-   "dd_pct": -35.6,
-   "to_high_pct": 55.4,
-   "last_seen": "2026-12-12"
+   "dd_pct": -38.3,
+   "to_high_pct": 62.0,
+   "last_seen": "2026-12-19"
   },
   "FIG": {
    "added": "2026-10-03",
@@ -2052,11 +1816,11 @@
    "name": "Figma, Inc.",
    "sector": "Technology",
    "mkt_cap_B": 11.4,
-   "close": 15.58,
+   "close": 14.72,
    "state": "Mixed",
-   "dd_pct": -60.5,
-   "to_high_pct": 153.4,
-   "last_seen": "2026-12-12"
+   "dd_pct": -61.8,
+   "to_high_pct": 168.2,
+   "last_seen": "2026-12-19"
   },
   "HMY": {
    "added": "2026-10-03",
@@ -2066,11 +1830,11 @@
    "name": "Harmony Gold Mining Company Lim",
    "sector": "Basic Materials",
    "mkt_cap_B": 10.9,
-   "close": 14.38,
-   "state": "Uptrend",
-   "dd_pct": -37.2,
-   "to_high_pct": 59.2,
-   "last_seen": "2026-12-12"
+   "close": 14.26,
+   "state": "Mixed",
+   "dd_pct": -37.7,
+   "to_high_pct": 60.6,
+   "last_seen": "2026-12-19"
   },
   "LW": {
    "added": "2026-10-03",
@@ -2080,11 +1844,11 @@
    "name": "Lamb Weston Holdings, Inc.",
    "sector": "Consumer Defensive",
    "mkt_cap_B": 6.0,
-   "close": 50.68,
+   "close": 51.25,
    "state": "Uptrend",
-   "dd_pct": -9.6,
-   "to_high_pct": 14.1,
-   "last_seen": "2026-12-12"
+   "dd_pct": -8.6,
+   "to_high_pct": 9.4,
+   "last_seen": "2026-12-19"
   },
   "MNDY": {
    "added": "2026-10-03",
@@ -2094,11 +1858,11 @@
    "name": "monday.com Ltd.",
    "sector": "Technology",
    "mkt_cap_B": 3.3,
-   "close": 63.41,
+   "close": 65.01,
    "state": "Uptrend",
-   "dd_pct": -57.2,
-   "to_high_pct": 147.5,
-   "last_seen": "2026-12-12"
+   "dd_pct": -56.1,
+   "to_high_pct": 127.7,
+   "last_seen": "2026-12-19"
   },
   "NBTX": {
    "added": "2026-10-03",
@@ -2123,11 +1887,11 @@
    "name": "Omada Health, Inc.",
    "sector": "Healthcare",
    "mkt_cap_B": 1.2,
-   "close": 11.22,
+   "close": 11.8,
    "state": "Uptrend",
-   "dd_pct": -53.3,
-   "to_high_pct": 114.3,
-   "last_seen": "2026-12-12"
+   "dd_pct": -50.9,
+   "to_high_pct": 103.7,
+   "last_seen": "2026-12-19"
   },
   "PGEN": {
    "added": "2026-10-03",
@@ -2143,20 +1907,6 @@
    "to_high_pct": 23.1,
    "last_seen": "2026-10-31",
    "status": "no-data"
-  },
-  "ALGT": {
-   "added": "2026-10-10",
-   "signal_date": "2026-10-05",
-   "signal": "BOTTOM",
-   "tag": "SPEC",
-   "name": "",
-   "sector": "",
-   "mkt_cap_B": 2.1,
-   "close": 95.34,
-   "state": "Mixed",
-   "dd_pct": -19.7,
-   "to_high_pct": 24.5,
-   "last_seen": "2026-12-12"
   },
   "BULL": {
    "added": "2026-10-10",
@@ -2181,11 +1931,11 @@
    "name": "Ciena Corporation",
    "sector": "Technology",
    "mkt_cap_B": 63.8,
-   "close": 243.01,
+   "close": 293.31,
    "state": "Mixed",
-   "dd_pct": -58.4,
-   "to_high_pct": 140.2,
-   "last_seen": "2026-12-12"
+   "dd_pct": -49.8,
+   "to_high_pct": 99.0,
+   "last_seen": "2026-12-19"
   },
   "DOCN": {
    "added": "2026-10-10",
@@ -2195,11 +1945,11 @@
    "name": "DigitalOcean Holdings, Inc.",
    "sector": "Technology",
    "mkt_cap_B": 15.8,
-   "close": 74.01,
+   "close": 86.9,
    "state": "Mixed",
-   "dd_pct": -57.3,
-   "to_high_pct": 134.1,
-   "last_seen": "2026-12-12"
+   "dd_pct": -49.8,
+   "to_high_pct": 99.4,
+   "last_seen": "2026-12-19"
   },
   "FCEL": {
    "added": "2026-10-10",
@@ -2209,11 +1959,11 @@
    "name": "FuelCell Energy, Inc.",
    "sector": "Industrials",
    "mkt_cap_B": 1.4,
-   "close": 7.99,
+   "close": 7.01,
    "state": "Mixed",
-   "dd_pct": -71.6,
-   "to_high_pct": 251.8,
-   "last_seen": "2026-12-12"
+   "dd_pct": -75.1,
+   "to_high_pct": 301.3,
+   "last_seen": "2026-12-19"
   },
   "GO": {
    "added": "2026-10-10",
@@ -2223,11 +1973,11 @@
    "name": "Grocery Outlet Holding Corp.",
    "sector": "Consumer Defensive",
    "mkt_cap_B": 1.2,
-   "close": 11.17,
+   "close": 11.43,
    "state": "Uptrend",
-   "dd_pct": -16.0,
-   "to_high_pct": 19.1,
-   "last_seen": "2026-12-12"
+   "dd_pct": -14.1,
+   "to_high_pct": 16.4,
+   "last_seen": "2026-12-19"
   },
   "GOLD": {
    "added": "2026-10-10",
@@ -2237,11 +1987,11 @@
    "name": "Gold.com, Inc.",
    "sector": "Financial Services",
    "mkt_cap_B": 1.2,
-   "close": 40.2,
+   "close": 37.71,
    "state": "Mixed",
-   "dd_pct": -31.4,
-   "to_high_pct": 45.7,
-   "last_seen": "2026-12-12"
+   "dd_pct": -35.6,
+   "to_high_pct": 55.3,
+   "last_seen": "2026-12-19"
   },
   "LYFT": {
    "added": "2026-10-10",
@@ -2254,8 +2004,8 @@
    "close": 14.92,
    "state": "Uptrend",
    "dd_pct": -24.6,
-   "to_high_pct": 36.5,
-   "last_seen": "2026-12-12"
+   "to_high_pct": 32.6,
+   "last_seen": "2026-12-19"
   },
   "NCNO": {
    "added": "2026-10-10",
@@ -2265,11 +2015,11 @@
    "name": "nCino, Inc.",
    "sector": "Technology",
    "mkt_cap_B": 2.1,
-   "close": 17.37,
+   "close": 17.72,
    "state": "Mixed",
-   "dd_pct": -33.9,
-   "to_high_pct": 51.4,
-   "last_seen": "2026-12-12"
+   "dd_pct": -32.6,
+   "to_high_pct": 48.4,
+   "last_seen": "2026-12-19"
   },
   "PATH": {
    "added": "2026-10-10",
@@ -2279,11 +2029,11 @@
    "name": "UiPath, Inc.",
    "sector": "Technology",
    "mkt_cap_B": 7.0,
-   "close": 9.1,
+   "close": 9.12,
    "state": "Mixed",
-   "dd_pct": -49.9,
-   "to_high_pct": 99.5,
-   "last_seen": "2026-12-12"
+   "dd_pct": -49.8,
+   "to_high_pct": 99.0,
+   "last_seen": "2026-12-19"
   },
   "SRPT": {
    "added": "2026-10-10",
@@ -2293,11 +2043,11 @@
    "name": "Sarepta Therapeutics, Inc.",
    "sector": "Healthcare",
    "mkt_cap_B": 1.9,
-   "close": 14.02,
+   "close": 13.8,
    "state": "Uptrend",
-   "dd_pct": -41.2,
-   "to_high_pct": 70.0,
-   "last_seen": "2026-12-12"
+   "dd_pct": -42.1,
+   "to_high_pct": 72.7,
+   "last_seen": "2026-12-19"
   },
   "GWRE": {
    "added": "2026-10-17",
@@ -2307,11 +2057,11 @@
    "name": "Guidewire Software, Inc.",
    "sector": "Technology",
    "mkt_cap_B": 13.8,
-   "close": 129.96,
+   "close": 133.28,
    "state": "Mixed",
-   "dd_pct": -36.9,
-   "to_high_pct": 58.4,
-   "last_seen": "2026-12-12"
+   "dd_pct": -35.3,
+   "to_high_pct": 54.4,
+   "last_seen": "2026-12-19"
   },
   "NKTR": {
    "added": "2026-10-17",
@@ -2321,11 +2071,11 @@
    "name": "Nektar Therapeutics",
    "sector": "Healthcare",
    "mkt_cap_B": 1.2,
-   "close": 27.17,
+   "close": 28.65,
    "state": "Uptrend",
-   "dd_pct": -70.4,
-   "to_high_pct": 237.4,
-   "last_seen": "2026-12-12"
+   "dd_pct": -68.8,
+   "to_high_pct": 220.1,
+   "last_seen": "2026-12-19"
   },
   "ODD": {
    "added": "2026-10-17",
@@ -2335,11 +2085,11 @@
    "name": "ODDITY Tech Ltd.",
    "sector": "Consumer Defensive",
    "mkt_cap_B": 1.0,
-   "close": 12.0,
+   "close": 12.08,
    "state": "Uptrend",
-   "dd_pct": -71.4,
-   "to_high_pct": 265.2,
-   "last_seen": "2026-12-12"
+   "dd_pct": -71.2,
+   "to_high_pct": 247.0,
+   "last_seen": "2026-12-19"
   },
   "ARE": {
    "added": "2026-10-24",
@@ -2349,25 +2099,11 @@
    "name": "Alexandria Real Estate Equities",
    "sector": "Real Estate",
    "mkt_cap_B": 7.4,
-   "close": 37.63,
+   "close": 38.42,
    "state": "Mixed",
-   "dd_pct": -34.1,
-   "to_high_pct": 51.8,
-   "last_seen": "2026-12-12"
-  },
-  "BB": {
-   "added": "2026-10-24",
-   "signal_date": "2026-10-19",
-   "signal": "BOTTOM",
-   "tag": "QUALITY",
-   "name": "BlackBerry Limited",
-   "sector": "Technology",
-   "mkt_cap_B": 5.2,
-   "close": 10.55,
-   "state": "Uptrend",
-   "dd_pct": -8.3,
-   "to_high_pct": 9.1,
-   "last_seen": "2026-12-12"
+   "dd_pct": -32.8,
+   "to_high_pct": 48.7,
+   "last_seen": "2026-12-19"
   },
   "CAVA": {
    "added": "2026-10-24",
@@ -2377,11 +2113,11 @@
    "name": "CAVA Group, Inc.",
    "sector": "Consumer Cyclical",
    "mkt_cap_B": 6.2,
-   "close": 61.22,
+   "close": 56.45,
    "state": "Mixed",
-   "dd_pct": -36.0,
-   "to_high_pct": 56.3,
-   "last_seen": "2026-12-12"
+   "dd_pct": -41.0,
+   "to_high_pct": 69.5,
+   "last_seen": "2026-12-19"
   },
   "RMBS": {
    "added": "2026-10-24",
@@ -2391,11 +2127,11 @@
    "name": "Rambus, Inc.",
    "sector": "Technology",
    "mkt_cap_B": 9.3,
-   "close": 82.71,
+   "close": 97.47,
    "state": "Mixed",
-   "dd_pct": -47.8,
-   "to_high_pct": 91.5,
-   "last_seen": "2026-12-12"
+   "dd_pct": -38.5,
+   "to_high_pct": 62.5,
+   "last_seen": "2026-12-19"
   },
   "AGL": {
    "added": "2026-10-31",
@@ -2405,25 +2141,11 @@
    "name": "agilon health, inc.",
    "sector": "Healthcare",
    "mkt_cap_B": 1.4,
-   "close": 105.4,
+   "close": 101.81,
    "state": "Mixed",
-   "dd_pct": -18.8,
-   "to_high_pct": 23.2,
-   "last_seen": "2026-12-12"
-  },
-  "BZ": {
-   "added": "2026-10-31",
-   "signal_date": "2026-10-26",
-   "signal": "BOTTOM",
-   "tag": "QUALITY",
-   "name": "KANZHUN LIMITED - American Depo",
-   "sector": "Communication Services",
-   "mkt_cap_B": 7.2,
-   "close": 15.81,
-   "state": "Mixed",
-   "dd_pct": -22.1,
-   "to_high_pct": 28.3,
-   "last_seen": "2026-12-12"
+   "dd_pct": -21.6,
+   "to_high_pct": 27.5,
+   "last_seen": "2026-12-19"
   },
   "FSLY": {
    "added": "2026-10-31",
@@ -2433,11 +2155,11 @@
    "name": "Fastly, Inc.",
    "sector": "Technology",
    "mkt_cap_B": 3.7,
-   "close": 17.55,
+   "close": 21.17,
    "state": "Uptrend",
-   "dd_pct": -47.6,
-   "to_high_pct": 90.9,
-   "last_seen": "2026-12-12"
+   "dd_pct": -36.8,
+   "to_high_pct": 58.2,
+   "last_seen": "2026-12-19"
   },
   "PAY": {
    "added": "2026-10-31",
@@ -2447,11 +2169,11 @@
    "name": "Paymentus Holdings, Inc.",
    "sector": "Technology",
    "mkt_cap_B": 4.1,
-   "close": 34.23,
+   "close": 35.37,
    "state": "Uptrend",
-   "dd_pct": -18.2,
-   "to_high_pct": 22.3,
-   "last_seen": "2026-12-12"
+   "dd_pct": -15.5,
+   "to_high_pct": 18.3,
+   "last_seen": "2026-12-19"
   },
   "PTON": {
    "added": "2026-10-31",
@@ -2461,11 +2183,11 @@
    "name": "Peloton Interactive, Inc.",
    "sector": "Consumer Cyclical",
    "mkt_cap_B": 2.2,
-   "close": 5.46,
+   "close": 5.81,
    "state": "Uptrend",
-   "dd_pct": -20.1,
-   "to_high_pct": 25.2,
-   "last_seen": "2026-12-12",
+   "dd_pct": -15.1,
+   "to_high_pct": 17.7,
+   "last_seen": "2026-12-19",
    "status": "no-data"
   },
   "RYAN": {
@@ -2476,11 +2198,11 @@
    "name": "Ryan Specialty Holdings, Inc.",
    "sector": "Financial Services",
    "mkt_cap_B": 11.2,
-   "close": 47.23,
+   "close": 46.02,
    "state": "Uptrend",
-   "dd_pct": -9.5,
-   "to_high_pct": 13.3,
-   "last_seen": "2026-12-12"
+   "dd_pct": -10.0,
+   "to_high_pct": 13.4,
+   "last_seen": "2026-12-19"
   },
   "TNDM": {
    "added": "2026-10-31",
@@ -2490,11 +2212,11 @@
    "name": "Tandem Diabetes Care, Inc.",
    "sector": "Healthcare",
    "mkt_cap_B": 1.3,
-   "close": 15.72,
-   "state": "Uptrend",
-   "dd_pct": -37.9,
-   "to_high_pct": 60.9,
-   "last_seen": "2026-12-12"
+   "close": 15.67,
+   "state": "Mixed",
+   "dd_pct": -38.1,
+   "to_high_pct": 61.5,
+   "last_seen": "2026-12-19"
   },
   "ADBE": {
    "added": "2026-11-07",
@@ -2504,11 +2226,11 @@
    "name": "Adobe Inc.",
    "sector": "Technology",
    "mkt_cap_B": 93.1,
-   "close": 207.89,
+   "close": 205.09,
    "state": "Mixed",
-   "dd_pct": -41.6,
-   "to_high_pct": 71.5,
-   "last_seen": "2026-12-12"
+   "dd_pct": -42.0,
+   "to_high_pct": 73.5,
+   "last_seen": "2026-12-19"
   },
   "ASAN": {
    "added": "2026-11-07",
@@ -2518,11 +2240,11 @@
    "name": "Asana, Inc.",
    "sector": "Technology",
    "mkt_cap_B": 2.4,
-   "close": 7.66,
+   "close": 7.44,
    "state": "Uptrend",
-   "dd_pct": -47.1,
-   "to_high_pct": 89.0,
-   "last_seen": "2026-12-12"
+   "dd_pct": -46.1,
+   "to_high_pct": 94.6,
+   "last_seen": "2026-12-19"
   },
   "ASST": {
    "added": "2026-11-07",
@@ -2532,11 +2254,11 @@
    "name": "Strive, Inc.",
    "sector": "Financial Services",
    "mkt_cap_B": 2.7,
-   "close": 8.58,
+   "close": 9.4,
    "state": "Uptrend",
-   "dd_pct": -71.5,
-   "to_high_pct": 250.7,
-   "last_seen": "2026-12-12"
+   "dd_pct": -68.8,
+   "to_high_pct": 220.1,
+   "last_seen": "2026-12-19"
   },
   "CELH": {
    "added": "2026-11-07",
@@ -2546,11 +2268,11 @@
    "name": "Celsius Holdings, Inc.",
    "sector": "Consumer Defensive",
    "mkt_cap_B": 8.1,
-   "close": 35.4,
+   "close": 35.8,
    "state": "Uptrend",
-   "dd_pct": -36.7,
-   "to_high_pct": 58.0,
-   "last_seen": "2026-12-12"
+   "dd_pct": -36.0,
+   "to_high_pct": 56.3,
+   "last_seen": "2026-12-19"
   },
   "CNXC": {
    "added": "2026-11-07",
@@ -2560,11 +2282,11 @@
    "name": "Concentrix Corporation",
    "sector": "Technology",
    "mkt_cap_B": 1.9,
-   "close": 29.73,
+   "close": 29.16,
    "state": "Uptrend",
-   "dd_pct": -29.0,
-   "to_high_pct": 40.9,
-   "last_seen": "2026-12-12"
+   "dd_pct": -30.4,
+   "to_high_pct": 43.7,
+   "last_seen": "2026-12-19"
   },
   "CRK": {
    "added": "2026-11-07",
@@ -2574,11 +2296,11 @@
    "name": "Comstock Resources, Inc.",
    "sector": "Energy",
    "mkt_cap_B": 3.9,
-   "close": 10.5,
-   "state": "Uptrend",
-   "dd_pct": -56.9,
-   "to_high_pct": 131.9,
-   "last_seen": "2026-12-12"
+   "close": 10.66,
+   "state": "Mixed",
+   "dd_pct": -56.2,
+   "to_high_pct": 128.4,
+   "last_seen": "2026-12-19"
   },
   "EPAM": {
    "added": "2026-11-07",
@@ -2588,11 +2310,11 @@
    "name": "EPAM Systems, Inc.",
    "sector": "Technology",
    "mkt_cap_B": 8.2,
-   "close": 155.08,
+   "close": 153.62,
    "state": "Uptrend",
-   "dd_pct": -28.9,
-   "to_high_pct": 40.7,
-   "last_seen": "2026-12-12"
+   "dd_pct": -29.6,
+   "to_high_pct": 42.0,
+   "last_seen": "2026-12-19"
   },
   "FBIN": {
    "added": "2026-11-07",
@@ -2602,11 +2324,11 @@
    "name": "Fortune Brands Innovations, Inc",
    "sector": "Industrials",
    "mkt_cap_B": 5.7,
-   "close": 47.79,
-   "state": "Uptrend",
-   "dd_pct": -20.9,
-   "to_high_pct": 26.4,
-   "last_seen": "2026-12-12"
+   "close": 44.95,
+   "state": "Mixed",
+   "dd_pct": -25.6,
+   "to_high_pct": 34.4,
+   "last_seen": "2026-12-19"
   },
   "GENI": {
    "added": "2026-11-07",
@@ -2616,11 +2338,11 @@
    "name": "Genius Sports Limited",
    "sector": "Communication Services",
    "mkt_cap_B": 1.6,
-   "close": 5.63,
+   "close": 6.46,
    "state": "Mixed",
-   "dd_pct": -48.3,
-   "to_high_pct": 94.7,
-   "last_seen": "2026-12-12"
+   "dd_pct": -40.6,
+   "to_high_pct": 68.4,
+   "last_seen": "2026-12-19"
   },
   "HRB": {
    "added": "2026-11-07",
@@ -2630,11 +2352,11 @@
    "name": "H&R Block, Inc.",
    "sector": "Consumer Cyclical",
    "mkt_cap_B": 6.5,
-   "close": 48.62,
+   "close": 47.57,
    "state": "Mixed",
-   "dd_pct": -8.1,
-   "to_high_pct": 8.8,
-   "last_seen": "2026-12-12"
+   "dd_pct": -10.0,
+   "to_high_pct": 11.2,
+   "last_seen": "2026-12-19"
   },
   "PENN": {
    "added": "2026-11-07",
@@ -2644,11 +2366,11 @@
    "name": "PENN Entertainment, Inc.",
    "sector": "Consumer Cyclical",
    "mkt_cap_B": 2.3,
-   "close": 18.91,
+   "close": 18.29,
    "state": "Uptrend",
-   "dd_pct": -14.1,
-   "to_high_pct": 16.4,
-   "last_seen": "2026-12-12"
+   "dd_pct": -16.9,
+   "to_high_pct": 20.4,
+   "last_seen": "2026-12-19"
   },
   "PSN": {
    "added": "2026-11-07",
@@ -2658,11 +2380,11 @@
    "name": "Parsons Corporation",
    "sector": "Technology",
    "mkt_cap_B": 5.2,
-   "close": 60.37,
+   "close": 57.45,
    "state": "Uptrend",
-   "dd_pct": -17.0,
-   "to_high_pct": 20.5,
-   "last_seen": "2026-12-12"
+   "dd_pct": -21.0,
+   "to_high_pct": 26.6,
+   "last_seen": "2026-12-19"
   },
   "SAH": {
    "added": "2026-11-07",
@@ -2672,11 +2394,11 @@
    "name": "Sonic Automotive, Inc.",
    "sector": "Consumer Cyclical",
    "mkt_cap_B": 2.0,
-   "close": 57.72,
+   "close": 56.42,
    "state": "Uptrend",
-   "dd_pct": -42.2,
-   "to_high_pct": 73.0,
-   "last_seen": "2026-12-12"
+   "dd_pct": -43.1,
+   "to_high_pct": 75.7,
+   "last_seen": "2026-12-19"
   },
   "TER": {
    "added": "2026-11-07",
@@ -2686,11 +2408,11 @@
    "name": "Teradyne, Inc.",
    "sector": "Technology",
    "mkt_cap_B": 34.1,
-   "close": 225.77,
+   "close": 245.48,
    "state": "Uptrend",
-   "dd_pct": -49.7,
-   "to_high_pct": 98.8,
-   "last_seen": "2026-12-12"
+   "dd_pct": -45.3,
+   "to_high_pct": 82.8,
+   "last_seen": "2026-12-19"
   },
   "TRI": {
    "added": "2026-11-07",
@@ -2700,11 +2422,11 @@
    "name": "Thomson Reuters Corp",
    "sector": "Industrials",
    "mkt_cap_B": 48.8,
-   "close": 105.0,
+   "close": 100.23,
    "state": "Uptrend",
-   "dd_pct": -17.7,
-   "to_high_pct": 21.5,
-   "last_seen": "2026-12-12"
+   "dd_pct": -21.4,
+   "to_high_pct": 27.3,
+   "last_seen": "2026-12-19"
   },
   "VIAV": {
    "added": "2026-11-07",
@@ -2714,11 +2436,11 @@
    "name": "Viavi Solutions Inc.",
    "sector": "Technology",
    "mkt_cap_B": 7.0,
-   "close": 31.38,
+   "close": 36.18,
    "state": "Mixed",
-   "dd_pct": -43.3,
-   "to_high_pct": 76.3,
-   "last_seen": "2026-12-12"
+   "dd_pct": -34.6,
+   "to_high_pct": 52.9,
+   "last_seen": "2026-12-19"
   },
   "AMLX": {
    "added": "2026-11-14",
@@ -2728,11 +2450,11 @@
    "name": "Amylyx Pharmaceuticals, Inc.",
    "sector": "Healthcare",
    "mkt_cap_B": 3.9,
-   "close": 30.5,
+   "close": 34.03,
    "state": "Uptrend",
-   "dd_pct": -21.1,
-   "to_high_pct": 26.8,
-   "last_seen": "2026-12-12"
+   "dd_pct": -12.0,
+   "to_high_pct": 13.6,
+   "last_seen": "2026-12-19"
   },
   "AVO": {
    "added": "2026-11-14",
@@ -2742,11 +2464,11 @@
    "name": "Mission Produce, Inc.",
    "sector": "Consumer Defensive",
    "mkt_cap_B": 1.0,
-   "close": 11.06,
+   "close": 11.65,
    "state": "Uptrend",
-   "dd_pct": -25.3,
-   "to_high_pct": 33.9,
-   "last_seen": "2026-12-12"
+   "dd_pct": -21.3,
+   "to_high_pct": 27.1,
+   "last_seen": "2026-12-19"
   },
   "CTSH": {
    "added": "2026-11-14",
@@ -2756,11 +2478,11 @@
    "name": "Cognizant Technology Solutions",
    "sector": "Technology",
    "mkt_cap_B": 28.2,
-   "close": 61.42,
+   "close": 59.71,
    "state": "Uptrend",
-   "dd_pct": -26.5,
-   "to_high_pct": 36.1,
-   "last_seen": "2026-12-12"
+   "dd_pct": -28.6,
+   "to_high_pct": 40.0,
+   "last_seen": "2026-12-19"
   },
   "GRAL": {
    "added": "2026-11-14",
@@ -2770,11 +2492,11 @@
    "name": "GRAIL, Inc.",
    "sector": "Healthcare",
    "mkt_cap_B": 5.2,
-   "close": 100.48,
+   "close": 90.33,
    "state": "Uptrend",
-   "dd_pct": -29.9,
-   "to_high_pct": 42.7,
-   "last_seen": "2026-12-12"
+   "dd_pct": -37.0,
+   "to_high_pct": 58.8,
+   "last_seen": "2026-12-19"
   },
   "GSHD": {
    "added": "2026-11-14",
@@ -2784,11 +2506,11 @@
    "name": "Goosehead Insurance, Inc.",
    "sector": "Financial Services",
    "mkt_cap_B": 1.6,
-   "close": 42.92,
+   "close": 40.56,
    "state": "Mixed",
-   "dd_pct": -43.0,
-   "to_high_pct": 81.3,
-   "last_seen": "2026-12-12"
+   "dd_pct": -46.1,
+   "to_high_pct": 85.7,
+   "last_seen": "2026-12-19"
   },
   "HPE": {
    "added": "2026-11-14",
@@ -2798,11 +2520,11 @@
    "name": "Hewlett Packard Enterprise Comp",
    "sector": "Technology",
    "mkt_cap_B": 64.1,
-   "close": 42.14,
+   "close": 48.32,
    "state": "Uptrend",
-   "dd_pct": -42.4,
-   "to_high_pct": 73.7,
-   "last_seen": "2026-12-12"
+   "dd_pct": -34.0,
+   "to_high_pct": 51.5,
+   "last_seen": "2026-12-19"
   },
   "IBM": {
    "added": "2026-11-14",
@@ -2812,11 +2534,11 @@
    "name": "International Business Machines",
    "sector": "Technology",
    "mkt_cap_B": 233.6,
-   "close": 275.3,
+   "close": 276.58,
    "state": "Uptrend",
-   "dd_pct": -7.8,
-   "to_high_pct": 9.3,
-   "last_seen": "2026-12-12"
+   "dd_pct": -7.3,
+   "to_high_pct": 7.9,
+   "last_seen": "2026-12-19"
   },
   "MTSI": {
    "added": "2026-11-14",
@@ -2826,11 +2548,11 @@
    "name": "MACOM Technology Solutions Hold",
    "sector": "Technology",
    "mkt_cap_B": 17.7,
-   "close": 228.48,
+   "close": 271.81,
    "state": "Uptrend",
-   "dd_pct": -41.6,
-   "to_high_pct": 71.3,
-   "last_seen": "2026-12-12"
+   "dd_pct": -30.6,
+   "to_high_pct": 44.0,
+   "last_seen": "2026-12-19"
   },
   "COMP": {
    "added": "2026-11-21",
@@ -2840,11 +2562,11 @@
    "name": "Compass, Inc.",
    "sector": "Real Estate",
    "mkt_cap_B": 7.4,
-   "close": 10.75,
+   "close": 10.27,
    "state": "Uptrend",
-   "dd_pct": -19.4,
-   "to_high_pct": 24.0,
-   "last_seen": "2026-12-12"
+   "dd_pct": -23.0,
+   "to_high_pct": 29.8,
+   "last_seen": "2026-12-19"
   },
   "ECHO": {
    "added": "2026-11-21",
@@ -2854,11 +2576,11 @@
    "name": "EchoStar Corporation",
    "sector": "Communication Services",
    "mkt_cap_B": 24.5,
-   "close": 94.14,
-   "state": "Uptrend",
-   "dd_pct": -31.4,
-   "to_high_pct": 45.8,
-   "last_seen": "2026-12-12"
+   "close": 102.04,
+   "state": "Mixed",
+   "dd_pct": -25.6,
+   "to_high_pct": 34.5,
+   "last_seen": "2026-12-19"
   },
   "ESTA": {
    "added": "2026-11-21",
@@ -2868,11 +2590,11 @@
    "name": "Establishment Labs Holdings Inc",
    "sector": "Healthcare",
    "mkt_cap_B": 2.1,
-   "close": 68.04,
+   "close": 66.63,
    "state": "Uptrend",
-   "dd_pct": -26.5,
-   "to_high_pct": 36.1,
-   "last_seen": "2026-12-12"
+   "dd_pct": -28.0,
+   "to_high_pct": 38.9,
+   "last_seen": "2026-12-19"
   },
   "AVTR": {
    "added": "2026-11-28",
@@ -2882,11 +2604,11 @@
    "name": "Avantor, Inc.",
    "sector": "Healthcare",
    "mkt_cap_B": 9.9,
-   "close": 13.41,
+   "close": 13.72,
    "state": "Uptrend",
-   "dd_pct": -22.4,
-   "to_high_pct": 28.9,
-   "last_seen": "2026-12-12"
+   "dd_pct": -20.6,
+   "to_high_pct": 26.0,
+   "last_seen": "2026-12-19"
   },
   "BH": {
    "added": "2026-11-28",
@@ -2896,11 +2618,11 @@
    "name": "Biglari Holdings Inc.",
    "sector": "Consumer Cyclical",
    "mkt_cap_B": 1.2,
-   "close": 405.0,
+   "close": 425.26,
    "state": "Mixed",
-   "dd_pct": -13.3,
-   "to_high_pct": 15.3,
-   "last_seen": "2026-12-12"
+   "dd_pct": -9.0,
+   "to_high_pct": 9.8,
+   "last_seen": "2026-12-19"
   },
   "CSGP": {
    "added": "2026-11-28",
@@ -2910,11 +2632,11 @@
    "name": "CoStar Group, Inc.",
    "sector": "Real Estate",
    "mkt_cap_B": 14.0,
-   "close": 32.58,
+   "close": 30.46,
    "state": "Uptrend",
-   "dd_pct": -51.4,
-   "to_high_pct": 109.4,
-   "last_seen": "2026-12-12"
+   "dd_pct": -54.5,
+   "to_high_pct": 120.0,
+   "last_seen": "2026-12-19"
   },
   "PAHC": {
    "added": "2026-11-28",
@@ -2924,11 +2646,11 @@
    "name": "Phibro Animal Health Corporatio",
    "sector": "Healthcare",
    "mkt_cap_B": 1.4,
-   "close": 33.34,
+   "close": 34.45,
    "state": "Uptrend",
-   "dd_pct": -41.8,
-   "to_high_pct": 71.8,
-   "last_seen": "2026-12-12"
+   "dd_pct": -39.8,
+   "to_high_pct": 66.2,
+   "last_seen": "2026-12-19"
   },
   "PRKS": {
    "added": "2026-11-28",
@@ -2938,11 +2660,11 @@
    "name": "United Parks & Resorts Inc.",
    "sector": "Consumer Cyclical",
    "mkt_cap_B": 1.8,
-   "close": 36.3,
-   "state": "Uptrend",
-   "dd_pct": -25.1,
-   "to_high_pct": 33.4,
-   "last_seen": "2026-12-12"
+   "close": 31.76,
+   "state": "Mixed",
+   "dd_pct": -34.4,
+   "to_high_pct": 52.5,
+   "last_seen": "2026-12-19"
   },
   "SNAP": {
    "added": "2026-11-28",
@@ -2952,11 +2674,11 @@
    "name": "Snap Inc.",
    "sector": "Communication Services",
    "mkt_cap_B": 9.0,
-   "close": 5.41,
+   "close": 5.56,
    "state": "Uptrend",
-   "dd_pct": -34.1,
-   "to_high_pct": 51.8,
-   "last_seen": "2026-12-12"
+   "dd_pct": -32.3,
+   "to_high_pct": 47.7,
+   "last_seen": "2026-12-19"
   },
   "SONY": {
    "added": "2026-11-28",
@@ -2966,11 +2688,11 @@
    "name": "Sony Group Corporation",
    "sector": "Technology",
    "mkt_cap_B": 163.0,
-   "close": 25.39,
+   "close": 25.47,
    "state": "Uptrend",
-   "dd_pct": -9.2,
-   "to_high_pct": 10.2,
-   "last_seen": "2026-12-12"
+   "dd_pct": -8.9,
+   "to_high_pct": 9.8,
+   "last_seen": "2026-12-19"
   },
   "TEAM": {
    "added": "2026-11-28",
@@ -2980,11 +2702,11 @@
    "name": "Atlassian Corporation",
    "sector": "Technology",
    "mkt_cap_B": 36.8,
-   "close": 122.23,
+   "close": 127.69,
    "state": "Uptrend",
-   "dd_pct": -46.3,
-   "to_high_pct": 86.2,
-   "last_seen": "2026-12-12"
+   "dd_pct": -43.9,
+   "to_high_pct": 78.3,
+   "last_seen": "2026-12-19"
   },
   "VEEV": {
    "added": "2026-11-28",
@@ -2994,11 +2716,11 @@
    "name": "Veeva Systems Inc.",
    "sector": "Healthcare",
    "mkt_cap_B": 44.0,
-   "close": 264.62,
+   "close": 270.53,
    "state": "Uptrend",
-   "dd_pct": -18.1,
-   "to_high_pct": 22.1,
-   "last_seen": "2026-12-12"
+   "dd_pct": -16.3,
+   "to_high_pct": 19.4,
+   "last_seen": "2026-12-19"
   },
   "CAI": {
    "added": "2026-12-05",
@@ -3008,11 +2730,11 @@
    "name": "Caris Life Sciences, Inc.",
    "sector": "Healthcare",
    "mkt_cap_B": 5.1,
-   "close": 16.25,
+   "close": 16.33,
    "state": "Uptrend",
-   "dd_pct": -52.7,
-   "to_high_pct": 111.3,
-   "last_seen": "2026-12-12"
+   "dd_pct": -52.4,
+   "to_high_pct": 110.2,
+   "last_seen": "2026-12-19"
   },
   "CBRL": {
    "added": "2026-12-05",
@@ -3022,11 +2744,11 @@
    "name": "Cracker Barrel Old Country Stor",
    "sector": "Consumer Cyclical",
    "mkt_cap_B": 1.7,
-   "close": 67.65,
+   "close": 64.61,
    "state": "Uptrend",
-   "dd_pct": -11.7,
-   "to_high_pct": 13.2,
-   "last_seen": "2026-12-12"
+   "dd_pct": -15.6,
+   "to_high_pct": 18.5,
+   "last_seen": "2026-12-19"
   },
   "DOW": {
    "added": "2026-12-05",
@@ -3036,11 +2758,11 @@
    "name": "Dow Inc.",
    "sector": "Basic Materials",
    "mkt_cap_B": 21.3,
-   "close": 25.61,
+   "close": 25.62,
    "state": "Uptrend",
    "dd_pct": -36.0,
-   "to_high_pct": 56.4,
-   "last_seen": "2026-12-12"
+   "to_high_pct": 56.3,
+   "last_seen": "2026-12-19"
   },
   "DVA": {
    "added": "2026-12-05",
@@ -3050,11 +2772,11 @@
    "name": "DaVita Inc.",
    "sector": "Healthcare",
    "mkt_cap_B": 10.4,
-   "close": 160.51,
+   "close": 161.34,
    "state": "Uptrend",
-   "dd_pct": -33.1,
-   "to_high_pct": 49.6,
-   "last_seen": "2026-12-12"
+   "dd_pct": -32.8,
+   "to_high_pct": 48.8,
+   "last_seen": "2026-12-19"
   },
   "EL": {
    "added": "2026-12-05",
@@ -3064,11 +2786,11 @@
    "name": "Estee Lauder Companies, Inc. (T",
    "sector": "Consumer Defensive",
    "mkt_cap_B": 41.3,
-   "close": 109.16,
+   "close": 107.63,
    "state": "Uptrend",
-   "dd_pct": -6.0,
-   "to_high_pct": 6.4,
-   "last_seen": "2026-12-12"
+   "dd_pct": -7.3,
+   "to_high_pct": 7.9,
+   "last_seen": "2026-12-19"
   },
   "HALO": {
    "added": "2026-12-05",
@@ -3078,11 +2800,11 @@
    "name": "Halozyme Therapeutics, Inc.",
    "sector": "Healthcare",
    "mkt_cap_B": 11.3,
-   "close": 100.24,
+   "close": 101.92,
    "state": "Uptrend",
-   "dd_pct": -23.4,
-   "to_high_pct": 30.6,
-   "last_seen": "2026-12-12"
+   "dd_pct": -22.1,
+   "to_high_pct": 28.4,
+   "last_seen": "2026-12-19"
   },
   "NOG": {
    "added": "2026-12-05",
@@ -3092,11 +2814,11 @@
    "name": "Northern Oil and Gas, Inc.",
    "sector": "Energy",
    "mkt_cap_B": 2.4,
-   "close": 19.53,
+   "close": 19.51,
    "state": "Uptrend",
-   "dd_pct": -32.8,
-   "to_high_pct": 48.9,
-   "last_seen": "2026-12-12"
+   "dd_pct": -32.9,
+   "to_high_pct": 49.1,
+   "last_seen": "2026-12-19"
   },
   "PRGS": {
    "added": "2026-12-05",
@@ -3106,11 +2828,11 @@
    "name": "Progress Software Corporation",
    "sector": "Technology",
    "mkt_cap_B": 1.6,
-   "close": 37.16,
+   "close": 29.16,
    "state": "Uptrend",
-   "dd_pct": -20.0,
-   "to_high_pct": 25.0,
-   "last_seen": "2026-12-12"
+   "dd_pct": -37.2,
+   "to_high_pct": 59.3,
+   "last_seen": "2026-12-19"
   },
   "PTRN": {
    "added": "2026-12-05",
@@ -3120,11 +2842,11 @@
    "name": "Pattern Group Inc. - Series A",
    "sector": "Consumer Cyclical",
    "mkt_cap_B": 4.0,
-   "close": 20.21,
+   "close": 20.74,
    "state": "Uptrend",
-   "dd_pct": -30.2,
-   "to_high_pct": 43.2,
-   "last_seen": "2026-12-12"
+   "dd_pct": -28.4,
+   "to_high_pct": 39.6,
+   "last_seen": "2026-12-19"
   },
   "RES": {
    "added": "2026-12-05",
@@ -3134,11 +2856,11 @@
    "name": "RPC, Inc.",
    "sector": "Energy",
    "mkt_cap_B": 1.2,
-   "close": 5.06,
+   "close": 5.42,
    "state": "Uptrend",
-   "dd_pct": -35.4,
-   "to_high_pct": 54.9,
-   "last_seen": "2026-12-12"
+   "dd_pct": -30.9,
+   "to_high_pct": 44.6,
+   "last_seen": "2026-12-19"
   },
   "SG": {
    "added": "2026-12-05",
@@ -3148,11 +2870,11 @@
    "name": "Sweetgreen, Inc.",
    "sector": "Consumer Cyclical",
    "mkt_cap_B": 1.6,
-   "close": 13.15,
+   "close": 12.34,
    "state": "Uptrend",
-   "dd_pct": -4.8,
-   "to_high_pct": 5.1,
-   "last_seen": "2026-12-12"
+   "dd_pct": -10.7,
+   "to_high_pct": 12.0,
+   "last_seen": "2026-12-19"
   },
   "TREX": {
    "added": "2026-12-05",
@@ -3162,39 +2884,11 @@
    "name": "Trex Company, Inc.",
    "sector": "Industrials",
    "mkt_cap_B": 5.4,
-   "close": 53.36,
+   "close": 48.94,
    "state": "Uptrend",
-   "dd_pct": -2.5,
-   "to_high_pct": 2.6,
-   "last_seen": "2026-12-12"
-  },
-  "TRUP": {
-   "added": "2026-12-05",
-   "signal_date": "2026-10-26",
-   "signal": "BOTTOM",
-   "tag": "QUALITY",
-   "name": "Trupanion, Inc.",
-   "sector": "Financial Services",
-   "mkt_cap_B": 1.7,
-   "close": 37.94,
-   "state": "Uptrend",
-   "dd_pct": -2.1,
-   "to_high_pct": 2.2,
-   "last_seen": "2026-12-12"
-  },
-  "VRDN": {
-   "added": "2026-12-05",
-   "signal_date": "2026-09-21",
-   "signal": "BOTTOM",
-   "tag": "SPEC",
-   "name": "Viridian Therapeutics, Inc.",
-   "sector": "Healthcare",
-   "mkt_cap_B": 4.4,
-   "close": 37.95,
-   "state": "Uptrend",
-   "dd_pct": -2.2,
-   "to_high_pct": 2.3,
-   "last_seen": "2026-12-12"
+   "dd_pct": -10.6,
+   "to_high_pct": 11.9,
+   "last_seen": "2026-12-19"
   },
   "WS": {
    "added": "2026-12-05",
@@ -3204,11 +2898,11 @@
    "name": "Worthington Steel, Inc.",
    "sector": "Basic Materials",
    "mkt_cap_B": 2.0,
-   "close": 33.55,
+   "close": 34.18,
    "state": "Uptrend",
-   "dd_pct": -28.7,
-   "to_high_pct": 40.3,
-   "last_seen": "2026-12-12"
+   "dd_pct": -27.0,
+   "to_high_pct": 37.0,
+   "last_seen": "2026-12-19"
   },
   "YMM": {
    "added": "2026-12-05",
@@ -3218,11 +2912,11 @@
    "name": "Full Truck Alliance Co. Ltd.",
    "sector": "Technology",
    "mkt_cap_B": 9.5,
-   "close": 9.56,
+   "close": 9.42,
    "state": "Uptrend",
-   "dd_pct": -12.5,
-   "to_high_pct": 19.4,
-   "last_seen": "2026-12-12"
+   "dd_pct": -13.7,
+   "to_high_pct": 15.9,
+   "last_seen": "2026-12-19"
   },
   "ABT": {
    "added": "2026-12-12",
@@ -3232,11 +2926,11 @@
    "name": "Abbott Laboratories",
    "sector": "Healthcare",
    "mkt_cap_B": 180.3,
-   "close": 104.1,
+   "close": 104.93,
    "state": "Uptrend",
-   "dd_pct": -15.3,
-   "to_high_pct": 18.0,
-   "last_seen": "2026-12-12"
+   "dd_pct": -14.6,
+   "to_high_pct": 17.1,
+   "last_seen": "2026-12-19"
   },
   "BBNX": {
    "added": "2026-12-12",
@@ -3246,11 +2940,11 @@
    "name": "Beta Bionics, Inc.",
    "sector": "Healthcare",
    "mkt_cap_B": 1.1,
-   "close": 20.72,
+   "close": 25.08,
    "state": "Uptrend",
-   "dd_pct": -35.0,
-   "to_high_pct": 53.8,
-   "last_seen": "2026-12-12"
+   "dd_pct": -21.3,
+   "to_high_pct": 27.0,
+   "last_seen": "2026-12-19"
   },
   "BL": {
    "added": "2026-12-12",
@@ -3260,11 +2954,11 @@
    "name": "BlackLine, Inc.",
    "sector": "Technology",
    "mkt_cap_B": 1.4,
-   "close": 24.7,
+   "close": 25.86,
    "state": "Uptrend",
-   "dd_pct": -57.3,
-   "to_high_pct": 137.5,
-   "last_seen": "2026-12-12"
+   "dd_pct": -55.2,
+   "to_high_pct": 123.7,
+   "last_seen": "2026-12-19"
   },
   "BLKB": {
    "added": "2026-12-12",
@@ -3274,25 +2968,11 @@
    "name": "Blackbaud, Inc.",
    "sector": "Technology",
    "mkt_cap_B": 1.8,
-   "close": 49.14,
+   "close": 47.66,
    "state": "Uptrend",
-   "dd_pct": -23.5,
-   "to_high_pct": 30.7,
-   "last_seen": "2026-12-12"
-  },
-  "BRZE": {
-   "added": "2026-12-12",
-   "signal_date": "2026-09-28",
-   "signal": "BOTTOM",
-   "tag": "QUALITY",
-   "name": "Braze, Inc.",
-   "sector": "Technology",
-   "mkt_cap_B": 5.3,
-   "close": 46.55,
-   "state": "Uptrend",
-   "dd_pct": -0.2,
-   "to_high_pct": 0.2,
-   "last_seen": "2026-12-12"
+   "dd_pct": -25.8,
+   "to_high_pct": 34.7,
+   "last_seen": "2026-12-19"
   },
   "CLF": {
    "added": "2026-12-12",
@@ -3302,25 +2982,11 @@
    "name": "Cleveland-Cliffs Inc.",
    "sector": "Basic Materials",
    "mkt_cap_B": 5.9,
-   "close": 10.42,
+   "close": 11.91,
    "state": "Uptrend",
-   "dd_pct": -30.9,
-   "to_high_pct": 44.8,
-   "last_seen": "2026-12-12"
-  },
-  "EXTR": {
-   "added": "2026-12-12",
-   "signal_date": "2026-12-07",
-   "signal": "BOTTOM",
-   "tag": "QUALITY",
-   "name": "Extreme Networks, Inc.",
-   "sector": "Technology",
-   "mkt_cap_B": 3.7,
-   "close": 28.56,
-   "state": "Uptrend",
-   "dd_pct": -15.3,
-   "to_high_pct": 18.0,
-   "last_seen": "2026-12-12"
+   "dd_pct": -21.1,
+   "to_high_pct": 26.7,
+   "last_seen": "2026-12-19"
   },
   "HLI": {
    "added": "2026-12-12",
@@ -3330,11 +2996,11 @@
    "name": "Houlihan Lokey, Inc.",
    "sector": "Financial Services",
    "mkt_cap_B": 9.1,
-   "close": 131.72,
+   "close": 128.2,
    "state": "Uptrend",
-   "dd_pct": -29.3,
-   "to_high_pct": 41.4,
-   "last_seen": "2026-12-12"
+   "dd_pct": -31.2,
+   "to_high_pct": 45.3,
+   "last_seen": "2026-12-19"
   },
   "ISRG": {
    "added": "2026-12-12",
@@ -3344,11 +3010,11 @@
    "name": "Intuitive Surgical, Inc.",
    "sector": "Healthcare",
    "mkt_cap_B": 139.6,
-   "close": 402.67,
+   "close": 417.49,
    "state": "Uptrend",
-   "dd_pct": -31.3,
-   "to_high_pct": 45.6,
-   "last_seen": "2026-12-12"
+   "dd_pct": -28.8,
+   "to_high_pct": 40.4,
+   "last_seen": "2026-12-19"
   },
   "JKHY": {
    "added": "2026-12-12",
@@ -3358,25 +3024,11 @@
    "name": "Jack Henry & Associates, Inc.",
    "sector": "Technology",
    "mkt_cap_B": 10.7,
-   "close": 153.46,
+   "close": 152.39,
    "state": "Uptrend",
-   "dd_pct": -18.1,
-   "to_high_pct": 22.1,
-   "last_seen": "2026-12-12"
-  },
-  "QNST": {
-   "added": "2026-12-12",
-   "signal_date": "2026-09-14",
-   "signal": "BOTTOM",
-   "tag": "QUALITY",
-   "name": "QuinStreet, Inc.",
-   "sector": "Communication Services",
-   "mkt_cap_B": 1.2,
-   "close": 21.61,
-   "state": "Uptrend",
-   "dd_pct": 0.0,
-   "to_high_pct": -2.5,
-   "last_seen": "2026-12-12"
+   "dd_pct": -18.7,
+   "to_high_pct": 23.0,
+   "last_seen": "2026-12-19"
   },
   "SPOT": {
    "added": "2026-12-12",
@@ -3386,11 +3038,11 @@
    "name": "Spotify Technology S.A.",
    "sector": "Communication Services",
    "mkt_cap_B": 130.3,
-   "close": 633.95,
+   "close": 598.79,
    "state": "Uptrend",
-   "dd_pct": 0.0,
-   "to_high_pct": -0.5,
-   "last_seen": "2026-12-12"
+   "dd_pct": -5.5,
+   "to_high_pct": 5.9,
+   "last_seen": "2026-12-19"
   },
   "SWIM": {
    "added": "2026-12-12",
@@ -3400,11 +3052,11 @@
    "name": "Latham Group, Inc.",
    "sector": "Industrials",
    "mkt_cap_B": 1.1,
-   "close": 9.37,
+   "close": 8.77,
    "state": "Uptrend",
-   "dd_pct": 0.0,
-   "to_high_pct": -4.7,
-   "last_seen": "2026-12-12"
+   "dd_pct": -6.4,
+   "to_high_pct": 6.8,
+   "last_seen": "2026-12-19"
   },
   "TM": {
    "added": "2026-12-12",
@@ -3414,11 +3066,11 @@
    "name": "Toyota Motor Corporation",
    "sector": "Consumer Cyclical",
    "mkt_cap_B": 245.7,
-   "close": 209.44,
+   "close": 206.25,
    "state": "Uptrend",
-   "dd_pct": -15.6,
-   "to_high_pct": 18.5,
-   "last_seen": "2026-12-12"
+   "dd_pct": -16.9,
+   "to_high_pct": 20.4,
+   "last_seen": "2026-12-19"
   },
   "WAY": {
    "added": "2026-12-12",
@@ -3428,11 +3080,137 @@
    "name": "Waystar Holding Corp.",
    "sector": "Healthcare",
    "mkt_cap_B": 5.1,
-   "close": 26.64,
+   "close": 28.37,
+   "state": "Uptrend",
+   "dd_pct": -17.8,
+   "to_high_pct": 21.6,
+   "last_seen": "2026-12-19"
+  },
+  "BB": {
+   "added": "2026-12-19",
+   "signal_date": "2026-10-19",
+   "signal": "BOTTOM",
+   "tag": "QUALITY",
+   "name": "BlackBerry Limited",
+   "sector": "Technology",
+   "mkt_cap_B": 7.5,
+   "close": 12.72,
+   "state": "Uptrend",
+   "dd_pct": 0.0,
+   "to_high_pct": -9.5,
+   "last_seen": "2026-12-19"
+  },
+  "BRZE": {
+   "added": "2026-12-19",
+   "signal_date": "2026-09-28",
+   "signal": "BOTTOM",
+   "tag": "QUALITY",
+   "name": "Braze, Inc.",
+   "sector": "Technology",
+   "mkt_cap_B": 5.4,
+   "close": 46.65,
+   "state": "Uptrend",
+   "dd_pct": 0.0,
+   "to_high_pct": -0.0,
+   "last_seen": "2026-12-19"
+  },
+  "EXTR": {
+   "added": "2026-12-19",
+   "signal_date": "2026-12-07",
+   "signal": "BOTTOM",
+   "tag": "QUALITY",
+   "name": "Extreme Networks, Inc.",
+   "sector": "Technology",
+   "mkt_cap_B": 4.4,
+   "close": 33.48,
+   "state": "Uptrend",
+   "dd_pct": -0.7,
+   "to_high_pct": 0.7,
+   "last_seen": "2026-12-19"
+  },
+  "GRFS": {
+   "added": "2026-12-19",
+   "signal_date": "2026-12-14",
+   "signal": "BOTTOM",
+   "tag": "QUALITY",
+   "name": "Grifols, S.A.",
+   "sector": "Healthcare",
+   "mkt_cap_B": 4.5,
+   "close": 6.54,
+   "state": "Uptrend",
+   "dd_pct": -27.8,
+   "to_high_pct": 38.5,
+   "last_seen": "2026-12-19"
+  },
+  "HRI": {
+   "added": "2026-12-19",
+   "signal_date": "2026-12-14",
+   "signal": "BOTTOM",
+   "tag": "QUALITY",
+   "name": "Herc Holdings Inc.",
+   "sector": "Industrials",
+   "mkt_cap_B": 4.9,
+   "close": 146.29,
+   "state": "Uptrend",
+   "dd_pct": -17.3,
+   "to_high_pct": 20.9,
+   "last_seen": "2026-12-19"
+  },
+  "MH": {
+   "added": "2026-12-19",
+   "signal_date": "2026-12-14",
+   "signal": "BOTTOM",
+   "tag": "SPEC",
+   "name": "McGraw Hill, Inc.",
+   "sector": "Consumer Defensive",
+   "mkt_cap_B": 2.5,
+   "close": 13.11,
    "state": "Uptrend",
    "dd_pct": -22.8,
-   "to_high_pct": 29.5,
-   "last_seen": "2026-12-12"
+   "to_high_pct": 30.6,
+   "last_seen": "2026-12-19"
+  },
+  "TRUP": {
+   "added": "2026-12-19",
+   "signal_date": "2026-10-26",
+   "signal": "BOTTOM",
+   "tag": "QUALITY",
+   "name": "Trupanion, Inc.",
+   "sector": "Financial Services",
+   "mkt_cap_B": 1.7,
+   "close": 38.61,
+   "state": "Uptrend",
+   "dd_pct": -0.4,
+   "to_high_pct": 0.4,
+   "last_seen": "2026-12-19"
+  },
+  "VIR": {
+   "added": "2026-12-19",
+   "signal_date": "2026-12-14",
+   "signal": "BOTTOM",
+   "tag": "SPEC",
+   "name": "Vir Biotechnology, Inc.",
+   "sector": "Healthcare",
+   "mkt_cap_B": 1.7,
+   "close": 9.33,
+   "state": "Uptrend",
+   "dd_pct": -23.6,
+   "to_high_pct": 30.9,
+   "last_seen": "2026-12-19"
+  },
+  "VRDN": {
+   "added": "2026-12-19",
+   "signal_date": "2026-09-21",
+   "signal": "BOTTOM",
+   "tag": "SPEC",
+   "name": "Viridian Therapeutics, Inc.",
+   "sector": "Healthcare",
+   "mkt_cap_B": 4.5,
+   "close": 39.88,
+   "state": "Uptrend",
+   "dd_pct": 0.0,
+   "to_high_pct": -2.7,
+   "last_seen": "2026-12-19"
   }
  }
 }

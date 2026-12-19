@@ -1,38 +1,29 @@
-symbol directory: 6150 common-stock symbols
-scanned 200/6150
-scanned 1200/6150
-scanned 2200/6150
-scanned 3200/6150
+symbol directory: 6142 common-stock symbols
+scanned 200/6142
+scanned 1200/6142
+scanned 2200/6142
+scanned 3200/6142
 
 1 Failed download:
 ['MFICL']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2026-12-01 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
-
-1 Failed download:
-['OGN']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2026-11-09 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
-scanned 4200/6150
+scanned 4200/6142
 
 1 Failed download:
 ['SNTI']: YFException("The following 'Stock Splits' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2026-11-19 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
-scanned 5200/6150
+scanned 5200/6142
 
 1 Failed download:
 ['YFOR']: YFException("The following 'Stock Splits' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2026-11-19 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
-scanned 6150/6150
-analyzed: 2644 symbols past liquidity floors
-BOTTOM: 15, BREAKOUT: 2, watchlist: 215
-  BOTTOM QUALITY ABT    Abbott Laboratories        dd -15.3%  cap 180.3B  18.0% to 52w high
-  BOTTOM SPEC    BBNX   Beta Bionics, Inc.         dd -35.0%  cap 1.1B  53.8% to 52w high
-  BOTTOM QUALITY BL     BlackLine, Inc.            dd -57.3%  cap 1.4B  137.5% to 52w high
-  BOTTOM QUALITY BLKB   Blackbaud, Inc.            dd -23.5%  cap 1.8B  30.7% to 52w high
-  BOTTOM QUALITY BRZE   Braze, Inc.                dd -0.2%  cap 5.3B  0.2% to 52w high
-  BOTTOM QUALITY CLF    Cleveland-Cliffs Inc.      dd -30.9%  cap 5.9B  44.8% to 52w high
-  BOTTOM QUALITY EXTR   Extreme Networks, Inc.     dd -15.3%  cap 3.7B  18.0% to 52w high
-  BOTTOM QUALITY HLI    Houlihan Lokey, Inc.       dd -29.3%  cap 9.1B  41.4% to 52w high
-  BOTTOM QUALITY ISRG   Intuitive Surgical, Inc.   dd -31.3%  cap 139.6B  45.6% to 52w high
-  BOTTOM QUALITY JKHY   Jack Henry & Associates, I dd -18.1%  cap 10.7B  22.1% to 52w high
-  BOTTOM QUALITY QNST   QuinStreet, Inc.           dd 0.0%  cap 1.2B  -2.5% to 52w high
-  BOTTOM QUALITY SPOT   Spotify Technology S.A.    dd 0.0%  cap 130.3B  -0.5% to 52w high
-  BOTTOM QUALITY SWIM   Latham Group, Inc.         dd 0.0%  cap 1.1B  -4.7% to 52w high
-  BOTTOM QUALITY TM     Toyota Motor Corporation   dd -15.6%  cap 245.7B  18.5% to 52w high
-  BOTTOM QUALITY WAY    Waystar Holding Corp.      dd -22.8%  cap 5.1B  29.5% to 52w high
+scanned 6142/6142
+analyzed: 2664 symbols past liquidity floors
+BOTTOM: 9, BREAKOUT: 2, watchlist: 209
+  BOTTOM QUALITY BB     BlackBerry Limited         dd 0.0%  cap 7.5B  -9.5% to 52w high
+  BOTTOM QUALITY BRZE   Braze, Inc.                dd 0.0%  cap 5.4B  -0.0% to 52w high
+  BOTTOM QUALITY EXTR   Extreme Networks, Inc.     dd -0.7%  cap 4.4B  0.7% to 52w high
+  BOTTOM QUALITY GRFS   Grifols, S.A.              dd -27.8%  cap 4.5B  38.5% to 52w high
+  BOTTOM QUALITY HRI    Herc Holdings Inc.         dd -17.3%  cap 4.9B  20.9% to 52w high
+  BOTTOM SPEC    MH     McGraw Hill, Inc.          dd -22.8%  cap 2.5B  30.6% to 52w high
+  BOTTOM QUALITY TRUP   Trupanion, Inc.            dd -0.4%  cap 1.7B  0.4% to 52w high
+  BOTTOM SPEC    VIR    Vir Biotechnology, Inc.    dd -23.6%  cap 1.7B  30.9% to 52w high
+  BOTTOM SPEC    VRDN   Viridian Therapeutics, Inc dd 0.0%  cap 4.5B  -2.7% to 52w high
 status=ok

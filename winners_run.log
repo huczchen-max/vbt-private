@@ -3,28 +3,28 @@ prices 100/177
 1 Failed download:
 ['IRDM']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2026-09-15 00:00:00-04:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
 prices 177/177
-ai        top5: P:69.9, HPE:68.9, MPWR:68.3, NET:67.3, ANET:65.7
-grid      top5: ITRI:65.8, TLN:65.3, PWR:65.3, CEG:61.8, BE:61.2
-robotics  top5: EMR:65.6, ZBRA:62.5, DE:47.7, TER:47.3, OUST:46.2
-defense   top5: HEI:68.0, RTX:63.0, CACI:62.4, LMT:61.0, SAIC:54.6
-health    top5: REGN:82.9, GH:70.1, LLY:69.6, SDGR:64.7, EW:63.7
-outlier   top5: PLTR:72.4, GEV:52.7, HOOD:47.1, TSLA:42.3, UBER:34.9
+ai        top5: HPE:71.1, P:69.0, MPWR:68.3, NET:68.1, ANET:67.2
+grid      top5: TLN:77.8, PWR:65.3, ITRI:65.2, SO:62.5, CEG:61.5
+robotics  top5: EMR:63.3, ZBRA:61.8, DE:49.6, NOVT:46.9, SYM:46.2
+defense   top5: HEI:66.3, RTX:63.7, LMT:62.4, CACI:61.8, GD:54.6
+health    top5: REGN:83.3, LLY:69.6, GH:67.8, SDGR:66.0, EW:62.4
+outlier   top5: PLTR:78.4, GEV:51.2, HOOD:47.1, TSLA:42.3, UBER:36.4
 status=ok
-ai/P: llm 64 (MEDIUM) — Everpure is riding an early-stage hyperscaler/AI data-infrastructure design-win cycle with accelerating revenue and RPO growth, but negative free cash flow, thin product margins, and unconfirmed hyperscaler revenue timing keep conviction capped at medium.
-ai/HPE: llm 66 (MEDIUM) — HPE's AI systems and Juniper networking backlog is compounding at triple-digit rates and gaining share, but near-term estimate cuts on margin dilution and supply constraints temper conviction despite a clearly early-stage product cycle.
-ai/MPWR: llm 78 (HIGH) — MPWR is riding an accelerating AI data-center power-content cycle with raised guidance and broad estimate upgrades, but heavy insider selling and customer/competitive concentration risks temper otherwise strong momentum.
-grid/ITRI: llm 70 (MEDIUM) — Itron's Grid Edge Intelligence platform is driving accelerating bookings, backlog, and ARR with consistent EPS beats and raised guidance, but top-line growth remains lumpy and leverage/key-person risk temper conviction.
-grid/TLN: llm 74 (MEDIUM) — TLN is mid-cycle in monetizing scarce nuclear/gas baseload via hyperscaler PPAs with expanding TAM and rising estimates, but high leverage and insider selling temper conviction despite the screen's weak trend signal.
-grid/PWR: llm 82 (HIGH) — Quanta is the picks-and-shovels compounder of the grid/AI-power buildout, with backlog and estimates accelerating every quarter even as valuation and insider selling warrant a trim on strength.
-robotics/EMR: llm 71 (MEDIUM) — Emerson's AI-enabled automation platform cycle is just starting with accelerating orders/backlog and above-consensus FY27 guidance, but China/Europe softness and stretched valuation cap near-term upside.
-robotics/ZBRA: llm 64 (MEDIUM) — Zebra is a credible 'physical AI' compounder riding a genuine automation/refresh upcycle with raised guidance and a $35B TAM, but memory-cost margin pressure into 2027 and cooling analyst sentiment temper near-term conviction.
-robotics/DE: llm 54 (MEDIUM) — Deere has the clearest autonomy-in-ag platform and a cycle-bottom setup for FY2027, but near-term estimate cuts, margin pressure, and encroaching retrofit competitors keep this a patient compounding story rather than an imminent breakout.
-defense/HEI: llm 74 (MEDIUM) — HEICO's defense/space electronics backlog is at a record high and demand is durable into FY27, but the stock already prices in near-flawless execution, leaving upside contingent on margin/estimate upgrades rather than multiple expansion.
-defense/RTX: llm 76 (HIGH) — RTX is riding a genuine double product cycle—accelerating munitions production and the GTF Advantage engine ramp—backed by a record, highly-funded $340B backlog and broad analyst upgrades, despite legacy GTF liabilities and a valuation that has partly caught up.
-defense/CACI: llm 74 (MEDIUM) — CACI is compounding via accelerating EW/space/AI defense-tech backlog and share gains, but near-term upside is partly priced in after a strong run to 1-year highs and near-total government customer concentration.
-health/REGN: llm 81 (HIGH) — Dupixent's still-accelerating global franchise plus a resurgent EYLEA HD and a maturing Factor XI/bispecific pipeline are offsetting legacy Eylea biosimilar erosion, driving broad-based upward estimate revisions.
-health/GH: llm 80 (HIGH) — Guardant is riding an early-innings Shield/MCD product cycle with accelerating volumes, raised guidance, and broad analyst upgrades, though Abbott-backed Freenome competition and persistent losses temper the moat.
-health/LLY: llm 86 (HIGH) — Lilly's incretin franchise is still accelerating (39% revenue growth) while a second oral GLP-1 growth leg (Foundayo) is just beginning global rollout, backed by broad-based share gains across oncology/immunology and rising analyst estimates.
-outlier/PLTR: llm 80 (HIGH) — Sovereign AI/AIP is driving an accelerating, broad-based commercial and government product cycle with rising estimates and a deepening switching-cost moat, though extreme valuation and persistent insider selling/dilution cap near-term margin of safety.
-outlier/GEV: llm 61 (MEDIUM) — GE Vernova's gas-turbine/grid backlog and pricing power keep compounding even as the stock's sharp post-July selloff and insider selling reflect a real debate over whether 2027 orders and free cash flow have peaked.
-outlier/HOOD: llm 38 (LOW) — Robinhood has real new-product optionality (prediction markets, tokenization, Gold flywheel) but core crypto revenue is collapsing, estimates are being cut across the Street, and insider selling plus weak relative strength argue against calling this the next big winner yet.
+ai/HPE: llm 62 (MEDIUM) — HPE's AI systems and networking backlog is accelerating sharply (record $10.5B backlog, orders +130%), but margin dilution and supply-chain risk are driving analyst target cuts despite raised guidance, creating a show-me setup.
+ai/P: llm 64 (MEDIUM) — Everpure is a genuine AI-infrastructure beneficiary with an accelerating hyperscale licensing moat and raised guidance, but customer concentration, margin compression, and heavy persistent insider selling temper conviction despite strong growth and relative strength.
+ai/MPWR: llm 80 (HIGH) — MPWR is riding a broadening AI-power-delivery cycle (GPU/ASIC, 800V DC architectures, automotive 48V) with confirmed share gains and capacity buildout through 2027, though NVIDIA-linked customer concentration and rich valuation temper upside.
+grid/TLN: llm 74 (MEDIUM) — TLN is riding an early-innings nuclear-to-data-center power supercycle with scarce powered-land assets and price-cap-clearing PJM auctions, but single-counterparty concentration and high leverage cap conviction after a steep run-up.
+grid/PWR: llm 80 (HIGH) — Quanta is the scaled, moat-protected market leader riding an early-stage, multi-year grid-modernization and AI-driven power buildout, evidenced by record backlog, repeated beat-and-raise quarters, and widening competitive gap versus peers.
+grid/ITRI: llm 66 (MEDIUM) — Itron is mid-cycle in a structural grid-intelligence platform shift, with margin inflection and raised guidance outweighing modest, lumpy top-line growth.
+robotics/EMR: llm 61 (MEDIUM) — Emerson's AspenTech-driven software-defined automation platform is gaining share in power/LNG/data-center verticals with rising estimates, but FY27 guidance implies deceleration and China/Europe remain structural drags.
+robotics/ZBRA: llm 58 (MEDIUM) — ZBRA is a high-quality AI-device-refresh beat-and-raise story with real pricing power, but it exited actual robotics hardware and faces a persistent 2027 memory-cost overhang that caps multiple expansion.
+robotics/DE: llm 52 (MEDIUM) — Deere is the dominant incumbent scaling a real robotics/computer-vision platform (See & Spray, autonomous 8R) atop a cyclically-troughing core ag business, offering moat and TAM tailwinds but muted near-term growth and guidance.
+defense/HEI: llm 74 (MEDIUM) — HEICO is a high-moat aerospace aftermarket compounder with a genuine, still-early defense growth leg (missile defense, military PMA adoption) driving upward estimate revisions, though it remains majority commercial-aviation exposed and faces family succession/key-person risk.
+defense/RTX: llm 74 (MEDIUM) — RTX is a high-quality, backlog-driven compounder riding a defense/aerospace supercycle with upward estimate revisions and new Golden Dome optionality, but its megacap size and lingering GTF engine risk cap explosive 'next big winner' upside.
+defense/LMT: llm 71 (HIGH) — A record $292B backlog and accelerating missile-defense/Golden Dome awards are offsetting F-35 maturation and legacy-program charges, driving sustained guidance raises and estimate upgrades.
+health/REGN: llm 82 (HIGH) — Regeneron is compounding through a rare multi-engine cycle—Eylea HD share gains, Dupixent/Libtayo records, and a newly maturing rare-disease pipeline (PNH, gMG, FOP)—while estimates and price targets are being revised sharply upward.
+health/LLY: llm 74 (MEDIUM) — Dominant, patent-protected incretin franchise with expanding TAM and raised guidance, but oral GLP-1 launch is trailing Novo and pricing power is eroding, capping near-term upside.
+health/GH: llm 74 (MEDIUM) — Shield's accelerating volume/ASP ramp and widening payer coverage are driving repeated guidance raises and bullish estimate revisions, but heavy insider selling and lingering CMS reimbursement friction temper near-term conviction.
+outlier/PLTR: llm 76 (MEDIUM) — Sovereign AI is igniting a fresh, accelerating growth leg with rising estimates and share gains, but extreme valuation, heavy insider selling, and a widening TCV/revenue gap temper conviction.
+outlier/GEV: llm 55 (MEDIUM) — Fundamentals (orders, backlog, margins, guidance) remain strong and estimates are being revised up, but the stock's momentum break and multiple peak-cycle downgrades signal the market is now pricing execution/conversion risk over growth, making this a show-me story rather than a clean breakout.
+outlier/HOOD: llm 38 (LOW) — Robinhood is pivoting from a fading crypto-trading driver to prediction markets/tokenization, but decelerating growth, margin compression, and broken price momentum argue against a 'next big winner' setup right now.

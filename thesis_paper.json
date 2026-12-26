@@ -33,7 +33,9 @@
    "notional_at_entry": 7565.96
   }
  },
- "broken_weeks": {},
+ "broken_weeks": {
+  "BE": 1
+ },
  "ledger": [
   {
    "date": "2026-07-19",
@@ -79,12 +81,12 @@
   }
  ],
  "snapshot": {
-  "date": "2026-12-19",
-  "account_equity": 88122.7,
-  "vbt2_budget": 35249.08,
-  "stock_sleeve": 28199.26,
-  "options_sleeve": 7049.82,
-  "options_committed": 7012.0,
+  "date": "2026-12-26",
+  "account_equity": 86618.16,
+  "vbt2_budget": 34647.26,
+  "stock_sleeve": 27717.81,
+  "options_sleeve": 6929.45,
+  "options_committed": 6622.0,
   "options_sizing": [
    {
     "ticker": "DE",
@@ -93,28 +95,16 @@
     "max_loss_total": 2635.0
    },
    {
-    "ticker": "RTX",
-    "strategy": "BULL_PUT_SPREAD",
-    "contracts": 1,
-    "max_loss_total": 893.0
-   },
-   {
     "ticker": "ZBRA",
     "strategy": "BULL_PUT_SPREAD",
     "contracts": 1,
     "max_loss_total": 1662.0
    },
    {
-    "ticker": "DUOL",
-    "strategy": "BULL_PUT_SPREAD",
-    "contracts": 2,
-    "max_loss_total": 1350.0
-   },
-   {
-    "ticker": "EW",
-    "strategy": "BULL_PUT_SPREAD",
+    "ticker": "CACI",
+    "strategy": "CALL_DEBIT_SPREAD",
     "contracts": 1,
-    "max_loss_total": 472.0
+    "max_loss_total": 2325.0
    }
   ],
   "book": {
@@ -125,7 +115,7 @@
     "door_at_entry": "IN-TREND",
     "target_weight": 0.27,
     "notional_at_entry": 8627.31,
-    "current_close": 806.37,
+    "current_close": 760.19,
     "door_now": "IN-TREND"
    },
    "GH": {
@@ -135,7 +125,7 @@
     "door_at_entry": "IN-TREND",
     "target_weight": 0.253,
     "notional_at_entry": 8087.93,
-    "current_close": 175.98,
+    "current_close": 176.51,
     "door_now": "IN-TREND"
    },
    "LLY": {
@@ -145,7 +135,7 @@
     "door_at_entry": "IN-TREND",
     "target_weight": 0.241,
     "notional_at_entry": 7718.8,
-    "current_close": 1315.0,
+    "current_close": 1349.81,
     "door_now": "IN-TREND"
    },
    "BE": {
@@ -155,8 +145,8 @@
     "door_at_entry": "IN-TREND",
     "target_weight": 0.236,
     "notional_at_entry": 7565.96,
-    "current_close": 212.87,
-    "door_now": "IN-TREND"
+    "current_close": 212.42,
+    "door_now": "BROKEN"
    }
   }
  }

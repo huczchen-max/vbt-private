@@ -3,22 +3,22 @@ prices 100/196
 1 Failed download:
 ['IRDM']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2026-09-15 00:00:00-04:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
 prices 196/196
-tracked 193 names; doors {'BROKEN': 122, 'IN-TREND': 59, 'ENTRY-MACROSS': 7, 'ENTRY-BOTTOM': 5}; events this run 11
-  ai        etf=IN-TREND/Mixed breadth intact 39.3% uptrend 36.1%
-  grid      etf=BROKEN/Mixed breadth intact 12.5% uptrend 6.2%
-  robotics  etf=BROKEN/Mixed breadth intact 30.8% uptrend 23.1%
+tracked 193 names; doors {'BROKEN': 123, 'IN-TREND': 57, 'ENTRY-MACROSS': 7, 'ENTRY-BOTTOM': 6}; events this run 13
+  ai        etf=BROKEN/Mixed breadth intact 36.1% uptrend 37.7%
+  grid      etf=BROKEN/Downtrend breadth intact 15.6% uptrend 6.2%
+  robotics  etf=BROKEN/Downtrend breadth intact 30.8% uptrend 23.1%
   defense   etf=BROKEN/Mixed breadth intact 23.3% uptrend 23.3%
   health    etf=IN-TREND/Uptrend breadth intact 61.3% uptrend 51.6%
-  outlier   etf=IN-TREND/Uptrend breadth intact 14.3% uptrend 14.3%
+  outlier   etf=IN-TREND/Mixed breadth intact 14.3% uptrend 28.6%
 status=ok
 exhaustion: 37 symbols, 1 flagged (score>=2)
   EW     TOP-exhaustion 2/5: bear_divergence, extended_top_decile
 ai        extremity -4 (split, hotter)
-grid      extremity None (None, None)
+grid      extremity -2 (split, hotter)
 robotics  extremity 4 (split, hotter)
-defense   extremity 2 (split, hotter)
-health    extremity 3 (split, hotter)
-outlier   extremity 2 (split, hotter)
+defense   extremity 3 (split, cooler)
+health    extremity 4 (bullish, hotter)
+outlier   extremity -2 (split, hotter)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
   warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
@@ -59,12 +59,19 @@ outlier   extremity 2 (split, hotter)
   warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
   warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
-skip HPE: vol gate (IV-RV -0.4275)
-skip MPWR: vol gate (IV-RV -0.4226)
-options engine: 5 new proposals, 17 open, 20 journal events
-  BULL_PUT_SPREAD   P      [BULL-NORMAL] exp 2027-01-15 short 120.0 credit 1.25 max_loss 3.75
-  BULL_PUT_SPREAD   ITRI   [BULL-NORMAL] exp 2027-01-15 short 95.0 credit 0.58 max_loss 9.42
-  BULL_PUT_SPREAD   PWR    [BULL-NORMAL] exp 2027-01-15 short 590.0 credit 3.25 max_loss 26.75
-  BULL_PUT_SPREAD   EMR    [BULL-NORMAL] exp 2027-01-29 short 150.0 credit 0.88 max_loss 9.12
-  BULL_PUT_SPREAD   HEI    [BULL-NORMAL] exp 2027-01-15 short 310.0 credit 2.12 max_loss 7.88
-thesis-paper: equity $88,123, budget $35,249, book ['MU', 'GH', 'LLY', 'BE'], options sized 5 ($7,012/7,050)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
+  warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
+skip HPE: vol gate (IV-RV -0.091)
+skip MPWR: vol gate (IV-RV -0.3056)
+skip TLN: no usable chain for BULL_PUT_SPREAD
+skip PLTR: vol gate (IV-RV -0.0654)
+skip LITE: vol gate (IV-RV -0.2862)
+skip TER: vol gate (IV-RV -0.1543)
+options engine: 4 new proposals, 19 open, 21 journal events
+  BULL_PUT_SPREAD   RTX    [BULL-NORMAL] exp 2027-01-29 short 190.0 credit 0.88 max_loss 9.12
+  BULL_PUT_SPREAD   GH     [BULL-NORMAL] exp 2027-02-19 short 160.0 credit 3.0 max_loss 7.0
+  CASH_SECURED_PUT  SMCI   [RANGE] exp 2027-01-29 short 24.0 credit 0.84 max_loss 23.16
+  CASH_SECURED_PUT  ABT    [RANGE] exp 2027-01-29 short 92.0 credit 0.38 max_loss 91.62
+thesis-paper: equity $86,618, budget $34,647, book ['MU', 'GH', 'LLY', 'BE'], options sized 3 ($6,622/6,929)

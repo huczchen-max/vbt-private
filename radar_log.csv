@@ -720,3 +720,37 @@ date,signal,ticker,name,tag,close,dd_pct,max_dd_26w_pct,to_high_pct,prior_52w_hi
 2026-12-19,BOTTOM,TRUP,"Trupanion, Inc.",QUALITY,38.61,-0.4,-52.0,0.4,38.77,1.7,Financial Services,Insurance - Property & Casualty,61.285717,8.83524,10.5,1.7,0.04
 2026-12-19,BOTTOM,VIR,"Vir Biotechnology, Inc.",SPEC,9.33,-23.6,-31.3,30.9,12.21,1.7,Healthcare,Biotechnology,,-3.931964,,-61.0,-0.08
 2026-12-19,BOTTOM,VRDN,"Viridian Therapeutics, Inc.",SPEC,39.88,0.0,-46.2,-2.7,38.82,4.5,Healthcare,Biotechnology,,-19.363924,-63.5,0.0,-0.22
+2026-12-26,GRADUATED,DMRA,,,34.99,0.0,-46.0,-2.4,34.14,,,,,,,,
+2026-12-26,DROP,AGIO,,,29.93,-27.4,-33.1,37.7,41.23,,,,,,,,
+2026-12-26,DROP,BAND,,,42.56,-43.6,-54.6,77.3,75.48,,,,,,,,
+2026-12-26,DROP,CALM,,,63.57,-29.6,-30.7,42.1,90.32,,,,,,,,
+2026-12-26,DROP,PINS,,,20.61,-24.1,-46.8,31.7,27.14,,,,,,,,
+2026-12-26,DROP,KYIV,,,12.51,-20.2,-30.9,25.3,15.68,,,,,,,,
+2026-12-26,DROP,HMY,,,14.72,-35.7,-44.0,55.5,22.9,,,,,,,,
+2026-12-26,DROP,GOLD,,,38.5,-34.3,-38.5,52.1,58.56,,,,,,,,
+2026-12-26,DROP,CAVA,,,54.37,-43.2,-49.0,76.0,95.68,,,,,,,,
+2026-12-26,GRADUATED,SPOT,,,621.6,-1.9,-34.9,2.0,633.95,,,,,,,,
+2026-12-26,GRADUATED,BB,,,13.06,0.0,-33.4,-2.6,12.72,,,,,,,,
+2026-12-26,GRADUATED,BRZE,,,46.69,0.0,-38.7,-0.1,46.65,,,,,,,,
+2026-12-26,GRADUATED,TRUP,,,39.58,0.0,-50.9,-2.0,38.77,,,,,,,,
+2026-12-26,GRADUATED,VRDN,,,40.7,0.0,-45.8,-2.0,39.88,,,,,,,,
+2026-12-26,BOTTOM,AERO,"Grupo Aeromexico, S.A.B. de C.V",QUALITY,17.91,-18.4,-40.1,27.9,22.91,2.8,Industrials,Airlines,1.791,13.5112705,13.6,2.7,0.57
+2026-12-26,BOTTOM,ANGX,"Angel Studios, Inc.",QUALITY,5.13,-5.9,-73.3,6.2,5.45,1.0,Communication Services,Entertainment,,-22.304348,107.7,-24.6,0.01
+2026-12-26,BOTTOM,BB,BlackBerry Limited,QUALITY,13.06,0.0,-33.4,-2.6,12.72,7.6,Technology,Software - Infrastructure,100.46155,55.40707,15.4,13.5,0.2
+2026-12-26,BOTTOM,BRZE,"Braze, Inc.",QUALITY,46.69,0.0,-38.7,-0.1,46.65,5.4,Technology,Software - Application,,47.55212,24.0,-11.9,0.21
+2026-12-26,BREAKOUT,CCI,Crown Castle Inc.,SPEC,91.89,0.0,-29.1,-1.1,90.92,39.1,Real Estate,REIT - Specialty,36.903614,31.188057,-7.2,20.1,0.98
+2026-12-26,BREAKOUT,DHR,Danaher Corporation,QUALITY,239.49,0.0,-19.3,-1.2,236.55,168.5,Healthcare,Diagnostics & Research,39.650665,25.707138,8.3,16.9,4.75
+2026-12-26,BREAKOUT,DMRA,"Damora Therapeutics, Inc.",SPEC,34.99,0.0,-46.0,-2.4,34.14,2.5,Healthcare,Biotechnology,20.461988,-16.013731,,0.0,-0.02
+2026-12-26,BOTTOM,DT,"Dynatrace, Inc.",QUALITY,52.82,-17.5,-32.2,21.3,64.05,15.2,Technology,Software - Application,97.81481,24.629417,17.4,7.4,0.51
+2026-12-26,BOTTOM,EFOR,"Everforth, Inc.",QUALITY,36.64,-30.2,-68.0,43.3,52.5,1.5,Technology,Information Technology Services,22.478527,8.607244,2.0,1.7,0.18
+2026-12-26,BOTTOM,LITE,Lumentum Holdings Inc.,QUALITY,632.33,-42.7,-58.3,74.5,1103.35,57.3,Technology,Communication Equipment,,15.770445,136.5,-175.8,0.14
+2026-12-26,BOTTOM,OMER,Omeros Corporation,QUALITY,15.24,-24.1,-43.3,31.8,20.08,1.1,Healthcare,Biotechnology,18.361446,13.791855,,132.3,0.19
+2026-12-26,BOTTOM,SLS,"SELLAS Life Sciences Group, Inc",SPEC,10.28,-43.1,-49.2,75.9,18.08,2.2,Healthcare,Biotechnology,,-41.959183,,0.0,-0.01
+2026-12-26,BOTTOM,SPOT,Spotify Technology S.A.,QUALITY,621.6,-1.9,-34.9,2.0,633.95,127.8,Communication Services,Internet Content & Information,37.87934,36.19966,16.3,15.7,1.42
+2026-12-26,BREAKOUT,TKO,"TKO Group Holdings, Inc.",QUALITY,227.05,0.0,-21.8,-2.9,220.39,42.8,Communication Services,Entertainment,60.38564,51.863476,21.5,5.2,0.83
+2026-12-26,BOTTOM,TRMB,Trimble Inc.,QUALITY,58.29,-27.7,-39.4,38.3,80.61,13.4,Technology,Scientific & Technical Instruments,,14.458567,7.3,-4.1,0.71
+2026-12-26,BOTTOM,TRUP,"Trupanion, Inc.",QUALITY,39.58,0.0,-50.9,-2.0,38.77,1.7,Financial Services,Insurance - Property & Casualty,64.88525,9.057209,10.5,1.7,0.04
+2026-12-26,BREAKOUT,TS,Tenaris S.A.,QUALITY,62.47,0.0,-16.3,-1.4,61.57,31.5,Energy,Oil & Gas Equipment & Services,15.69598,13.666414,4.2,16.2,1.93
+2026-12-26,BOTTOM,URGN,UroGen Pharma Ltd.,SPEC,29.66,-38.5,-48.7,62.6,48.22,1.5,Healthcare,Biotechnology,,12.230928,223.9,-26.3,-0.1
+2026-12-26,BOTTOM,VSTM,"Verastem, Inc.",SPEC,8.01,-20.2,-58.2,25.3,10.04,1.0,Healthcare,Biotechnology,,-5.1677423,113.6,-178.4,-0.09
+2026-12-26,BREAKOUT,WMG,Warner Music Group Corp.,QUALITY,34.46,0.0,-25.7,-1.1,34.07,18.1,Communication Services,Entertainment,24.971014,17.473936,7.1,10.0,0.26

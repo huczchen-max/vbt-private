@@ -1,29 +1,28 @@
-symbol directory: 6142 common-stock symbols
-scanned 200/6142
-scanned 1200/6142
-scanned 2200/6142
-scanned 3200/6142
+symbol directory: 6132 common-stock symbols
+scanned 200/6132
+scanned 1200/6132
+scanned 2200/6132
+scanned 3200/6132
 
 1 Failed download:
 ['MFICL']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2026-12-01 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
-scanned 4200/6142
-
-1 Failed download:
-['SNTI']: YFException("The following 'Stock Splits' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2026-11-19 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
-scanned 5200/6142
-
-1 Failed download:
-['YFOR']: YFException("The following 'Stock Splits' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2026-11-19 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
-scanned 6142/6142
-analyzed: 2664 symbols past liquidity floors
-BOTTOM: 9, BREAKOUT: 2, watchlist: 209
-  BOTTOM QUALITY BB     BlackBerry Limited         dd 0.0%  cap 7.5B  -9.5% to 52w high
-  BOTTOM QUALITY BRZE   Braze, Inc.                dd 0.0%  cap 5.4B  -0.0% to 52w high
-  BOTTOM QUALITY EXTR   Extreme Networks, Inc.     dd -0.7%  cap 4.4B  0.7% to 52w high
-  BOTTOM QUALITY GRFS   Grifols, S.A.              dd -27.8%  cap 4.5B  38.5% to 52w high
-  BOTTOM QUALITY HRI    Herc Holdings Inc.         dd -17.3%  cap 4.9B  20.9% to 52w high
-  BOTTOM SPEC    MH     McGraw Hill, Inc.          dd -22.8%  cap 2.5B  30.6% to 52w high
-  BOTTOM QUALITY TRUP   Trupanion, Inc.            dd -0.4%  cap 1.7B  0.4% to 52w high
-  BOTTOM SPEC    VIR    Vir Biotechnology, Inc.    dd -23.6%  cap 1.7B  30.9% to 52w high
-  BOTTOM SPEC    VRDN   Viridian Therapeutics, Inc dd 0.0%  cap 4.5B  -2.7% to 52w high
+scanned 4200/6132
+scanned 5200/6132
+scanned 6132/6132
+analyzed: 2645 symbols past liquidity floors
+BOTTOM: 14, BREAKOUT: 6, watchlist: 209
+  BOTTOM QUALITY AERO   Grupo Aeromexico, S.A.B. d dd -18.4%  cap 2.8B  27.9% to 52w high
+  BOTTOM QUALITY ANGX   Angel Studios, Inc.        dd -5.9%  cap 1.0B  6.2% to 52w high
+  BOTTOM QUALITY BB     BlackBerry Limited         dd 0.0%  cap 7.6B  -2.6% to 52w high
+  BOTTOM QUALITY BRZE   Braze, Inc.                dd 0.0%  cap 5.4B  -0.1% to 52w high
+  BOTTOM QUALITY DT     Dynatrace, Inc.            dd -17.5%  cap 15.2B  21.3% to 52w high
+  BOTTOM QUALITY EFOR   Everforth, Inc.            dd -30.2%  cap 1.5B  43.3% to 52w high
+  BOTTOM QUALITY LITE   Lumentum Holdings Inc.     dd -42.7%  cap 57.3B  74.5% to 52w high
+  BOTTOM QUALITY OMER   Omeros Corporation         dd -24.1%  cap 1.1B  31.8% to 52w high
+  BOTTOM SPEC    SLS    SELLAS Life Sciences Group dd -43.1%  cap 2.2B  75.9% to 52w high
+  BOTTOM QUALITY SPOT   Spotify Technology S.A.    dd -1.9%  cap 127.8B  2.0% to 52w high
+  BOTTOM QUALITY TRMB   Trimble Inc.               dd -27.7%  cap 13.4B  38.3% to 52w high
+  BOTTOM QUALITY TRUP   Trupanion, Inc.            dd 0.0%  cap 1.7B  -2.0% to 52w high
+  BOTTOM SPEC    URGN   UroGen Pharma Ltd.         dd -38.5%  cap 1.5B  62.6% to 52w high
+  BOTTOM SPEC    VSTM   Verastem, Inc.             dd -20.2%  cap 1.0B  25.3% to 52w high
 status=ok

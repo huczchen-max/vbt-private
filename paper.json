@@ -1,29 +1,29 @@
 {
- "as_of": "2026-12-26",
- "updated_utc": "2026-12-26T01:51:48+00:00",
+ "as_of": "2026-12-29",
+ "updated_utc": "2026-12-29T04:06:23+00:00",
  "account": {
-  "equity": 86618.16,
+  "equity": 86617.68,
   "cash": 15546.31,
-  "pl_total": 0.0
+  "pl_total": -0.48
  },
  "positions": [
   {
    "symbol": "AMD",
    "qty": 15.0,
    "avg_entry": 472.76,
-   "current": 481.1,
-   "pl_pct": 1.76,
-   "pl_usd": 125.15,
-   "entered": "2026-11-07",
-   "stage": "CONFIRMED"
+   "current": 486.44,
+   "pl_pct": 2.89,
+   "pl_usd": 205.25,
+   "entered": "\u2014",
+   "stage": "Base building"
   },
   {
    "symbol": "BE",
    "qty": 33.528805309,
    "avg_entry": 225.44,
-   "current": 212.42,
-   "pl_pct": -5.78,
-   "pl_usd": -436.51,
+   "current": 215.8,
+   "pl_pct": -4.28,
+   "pl_usd": -323.18,
    "entered": "\u2014",
    "stage": "\u2014"
   },
@@ -31,19 +31,19 @@
    "symbol": "DELL",
    "qty": 18.0,
    "avg_entry": 403.15,
-   "current": 369.71,
-   "pl_pct": -8.29,
-   "pl_usd": -601.92,
-   "entered": "2026-11-03",
-   "stage": "CONFIRMED"
+   "current": 360.0,
+   "pl_pct": -10.7,
+   "pl_usd": -776.7,
+   "entered": "\u2014",
+   "stage": "Base building"
   },
   {
    "symbol": "GH",
    "qty": 53.159766419,
    "avg_entry": 152.43,
-   "current": 176.5,
-   "pl_pct": 15.79,
-   "pl_usd": 1279.78,
+   "current": 175.0,
+   "pl_pct": 14.81,
+   "pl_usd": 1199.78,
    "entered": "\u2014",
    "stage": "\u2014"
   },
@@ -51,19 +51,19 @@
    "symbol": "LITE",
    "qty": 9.0,
    "avg_entry": 760.05,
-   "current": 632.33,
-   "pl_pct": -16.8,
-   "pl_usd": -1149.44,
-   "entered": "2026-10-24",
-   "stage": "CONFIRMED"
+   "current": 642.0,
+   "pl_pct": -15.53,
+   "pl_usd": -1062.41,
+   "entered": "\u2014",
+   "stage": "Base building"
   },
   {
    "symbol": "LLY",
    "qty": 6.592266609,
    "avg_entry": 1170.89,
-   "current": 1349.81,
-   "pl_pct": 15.28,
-   "pl_usd": 1179.47,
+   "current": 1345.35,
+   "pl_pct": 14.9,
+   "pl_usd": 1150.07,
    "entered": "\u2014",
    "stage": "\u2014"
   },
@@ -71,9 +71,9 @@
    "symbol": "MPWR",
    "qty": 5.0,
    "avg_entry": 1227.91,
-   "current": 1435.27,
-   "pl_pct": 16.89,
-   "pl_usd": 1036.8,
+   "current": 1446.0,
+   "pl_pct": 17.76,
+   "pl_usd": 1090.45,
    "entered": "2026-11-07",
    "stage": "Intact"
   },
@@ -81,19 +81,19 @@
    "symbol": "MU",
    "qty": 9.679731907,
    "avg_entry": 891.27,
-   "current": 760.19,
-   "pl_pct": -14.71,
-   "pl_usd": -1268.86,
+   "current": 750.3,
+   "pl_pct": -15.82,
+   "pl_usd": -1364.6,
    "entered": "\u2014",
-   "stage": "Base building"
+   "stage": "Downtrend"
   },
   {
    "symbol": "NVDA",
    "qty": 41.0,
    "avg_entry": 159.09,
-   "current": 141.83,
-   "pl_pct": -10.85,
-   "pl_usd": -707.61,
+   "current": 142.4,
+   "pl_pct": -10.49,
+   "pl_usd": -684.24,
    "entered": "2026-11-14",
    "stage": "CONFIRMED"
   },
@@ -101,49 +101,21 @@
    "symbol": "WDC",
    "qty": 16.0,
    "avg_entry": 531.45,
-   "current": 359.77,
-   "pl_pct": -32.3,
-   "pl_usd": -2746.84,
-   "entered": "2026-07-21",
-   "stage": "CONFIRMED"
+   "current": 361.28,
+   "pl_pct": -32.02,
+   "pl_usd": -2722.68,
+   "entered": "\u2014",
+   "stage": "Base building"
   }
  ],
  "entries": {
-  "WDC": "2026-07-21",
   "HUT": "2026-10-06",
   "COHR": "2026-10-09",
-  "LITE": "2026-10-24",
-  "DELL": "2026-11-03",
-  "AMD": "2026-11-07",
   "MPWR": "2026-11-07",
   "NVDA": "2026-11-14"
  },
  "seeded": true,
  "ledger": [
-  {
-   "date": "2026-07-18",
-   "action": "BUY",
-   "symbol": "CORZ",
-   "note": "191 sh ~$4,000 (spec 4%) on stage-3 seed (transition 2026-07-10) @ 20.94"
-  },
-  {
-   "date": "2026-07-18",
-   "action": "BUY",
-   "symbol": "SNPS",
-   "note": "20 sh ~$7,686 (quality 8%) on stage-3 seed (transition 2026-07-03) @ 384.28"
-  },
-  {
-   "date": "2026-07-18",
-   "action": "BUY",
-   "symbol": "TLN",
-   "note": "10 sh ~$3,724 (spec 4%) on stage-3 seed (transition 2026-06-26) @ 372.37"
-  },
-  {
-   "date": "2026-07-21",
-   "action": "SELL",
-   "symbol": "BE",
-   "note": "left universe"
-  },
   {
    "date": "2026-07-21",
    "action": "SELL",
@@ -479,6 +451,30 @@
    "action": "SKIP",
    "symbol": "TSM",
    "note": "group cap (semi already at 4)"
+  },
+  {
+   "date": "2026-12-29",
+   "action": "SELL",
+   "symbol": "AMD",
+   "note": "breakdown to stage 2 (Base building)"
+  },
+  {
+   "date": "2026-12-29",
+   "action": "SELL",
+   "symbol": "DELL",
+   "note": "breakdown to stage 2 (Base building)"
+  },
+  {
+   "date": "2026-12-29",
+   "action": "SELL",
+   "symbol": "LITE",
+   "note": "breakdown to stage 2 (Base building)"
+  },
+  {
+   "date": "2026-12-29",
+   "action": "SELL",
+   "symbol": "WDC",
+   "note": "breakdown to stage 2 (Base building)"
   }
  ]
 }

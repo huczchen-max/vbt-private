@@ -1,69 +1,39 @@
 {
- "as_of": "2026-12-29",
- "updated_utc": "2026-12-29T04:06:23+00:00",
+ "as_of": "2026-12-30",
+ "updated_utc": "2026-12-30T02:19:58+00:00",
  "account": {
-  "equity": 86617.68,
-  "cash": 15546.31,
-  "pl_total": -0.48
+  "equity": 85612.99,
+  "cash": 40715.05,
+  "pl_total": -702.65
  },
  "positions": [
-  {
-   "symbol": "AMD",
-   "qty": 15.0,
-   "avg_entry": 472.76,
-   "current": 486.44,
-   "pl_pct": 2.89,
-   "pl_usd": 205.25,
-   "entered": "\u2014",
-   "stage": "Base building"
-  },
   {
    "symbol": "BE",
    "qty": 33.528805309,
    "avg_entry": 225.44,
-   "current": 215.8,
-   "pl_pct": -4.28,
-   "pl_usd": -323.18,
+   "current": 209.87,
+   "pl_pct": -6.91,
+   "pl_usd": -521.99,
    "entered": "\u2014",
    "stage": "\u2014"
-  },
-  {
-   "symbol": "DELL",
-   "qty": 18.0,
-   "avg_entry": 403.15,
-   "current": 360.0,
-   "pl_pct": -10.7,
-   "pl_usd": -776.7,
-   "entered": "\u2014",
-   "stage": "Base building"
   },
   {
    "symbol": "GH",
    "qty": 53.159766419,
    "avg_entry": 152.43,
-   "current": 175.0,
-   "pl_pct": 14.81,
-   "pl_usd": 1199.78,
+   "current": 172.73,
+   "pl_pct": 13.32,
+   "pl_usd": 1079.11,
    "entered": "\u2014",
    "stage": "\u2014"
-  },
-  {
-   "symbol": "LITE",
-   "qty": 9.0,
-   "avg_entry": 760.05,
-   "current": 642.0,
-   "pl_pct": -15.53,
-   "pl_usd": -1062.41,
-   "entered": "\u2014",
-   "stage": "Base building"
   },
   {
    "symbol": "LLY",
    "qty": 6.592266609,
    "avg_entry": 1170.89,
-   "current": 1345.35,
-   "pl_pct": 14.9,
-   "pl_usd": 1150.07,
+   "current": 1351.69,
+   "pl_pct": 15.44,
+   "pl_usd": 1191.86,
    "entered": "\u2014",
    "stage": "\u2014"
   },
@@ -71,9 +41,9 @@
    "symbol": "MPWR",
    "qty": 5.0,
    "avg_entry": 1227.91,
-   "current": 1446.0,
-   "pl_pct": 17.76,
-   "pl_usd": 1090.45,
+   "current": 1420.39,
+   "pl_pct": 15.68,
+   "pl_usd": 962.42,
    "entered": "2026-11-07",
    "stage": "Intact"
   },
@@ -81,9 +51,9 @@
    "symbol": "MU",
    "qty": 9.679731907,
    "avg_entry": 891.27,
-   "current": 750.3,
-   "pl_pct": -15.82,
-   "pl_usd": -1364.6,
+   "current": 715.29,
+   "pl_pct": -19.74,
+   "pl_usd": -1703.48,
    "entered": "\u2014",
    "stage": "Downtrend"
   },
@@ -91,21 +61,11 @@
    "symbol": "NVDA",
    "qty": 41.0,
    "avg_entry": 159.09,
-   "current": 142.4,
-   "pl_pct": -10.49,
-   "pl_usd": -684.24,
+   "current": 140.06,
+   "pl_pct": -11.96,
+   "pl_usd": -780.18,
    "entered": "2026-11-14",
    "stage": "CONFIRMED"
-  },
-  {
-   "symbol": "WDC",
-   "qty": 16.0,
-   "avg_entry": 531.45,
-   "current": 361.28,
-   "pl_pct": -32.02,
-   "pl_usd": -2722.68,
-   "entered": "\u2014",
-   "stage": "Base building"
   }
  ],
  "entries": {

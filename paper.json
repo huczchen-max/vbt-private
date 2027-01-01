@@ -1,19 +1,19 @@
 {
- "as_of": "2026-12-31",
- "updated_utc": "2026-12-31T02:07:00+00:00",
+ "as_of": "2027-01-01",
+ "updated_utc": "2027-01-01T02:18:15+00:00",
  "account": {
-  "equity": 85123.95,
+  "equity": 84564.65,
   "cash": 40714.52,
-  "pl_total": -479.57
+  "pl_total": -661.21
  },
  "positions": [
   {
    "symbol": "BE",
    "qty": 33.528805309,
    "avg_entry": 225.44,
-   "current": 209.35,
-   "pl_pct": -7.14,
-   "pl_usd": -539.44,
+   "current": 204.26,
+   "pl_pct": -9.4,
+   "pl_usd": -710.11,
    "entered": "\u2014",
    "stage": "\u2014"
   },
@@ -21,9 +21,9 @@
    "symbol": "GH",
    "qty": 53.159766419,
    "avg_entry": 152.43,
-   "current": 173.77,
-   "pl_pct": 14.0,
-   "pl_usd": 1134.39,
+   "current": 174.53,
+   "pl_pct": 14.5,
+   "pl_usd": 1174.79,
    "entered": "\u2014",
    "stage": "\u2014"
   },
@@ -31,9 +31,9 @@
    "symbol": "LLY",
    "qty": 6.592266609,
    "avg_entry": 1170.89,
-   "current": 1340.76,
-   "pl_pct": 14.51,
-   "pl_usd": 1119.81,
+   "current": 1326.75,
+   "pl_pct": 13.31,
+   "pl_usd": 1027.45,
    "entered": "\u2014",
    "stage": "\u2014"
   },
@@ -41,9 +41,9 @@
    "symbol": "MPWR",
    "qty": 5.0,
    "avg_entry": 1227.91,
-   "current": 1394.31,
-   "pl_pct": 13.55,
-   "pl_usd": 831.98,
+   "current": 1385.0,
+   "pl_pct": 12.79,
+   "pl_usd": 785.45,
    "entered": "2026-11-07",
    "stage": "Intact"
   },
@@ -51,9 +51,9 @@
    "symbol": "MU",
    "qty": 9.679731907,
    "avg_entry": 891.27,
-   "current": 696.7,
-   "pl_pct": -21.83,
-   "pl_usd": -1883.43,
+   "current": 675.62,
+   "pl_pct": -24.2,
+   "pl_usd": -2087.48,
    "entered": "\u2014",
    "stage": "Downtrend"
   },
@@ -61,9 +61,9 @@
    "symbol": "NVDA",
    "qty": 41.0,
    "avg_entry": 159.09,
-   "current": 136.55,
-   "pl_pct": -14.17,
-   "pl_usd": -924.09,
+   "current": 134.45,
+   "pl_pct": -15.49,
+   "pl_usd": -1010.19,
    "entered": "2026-11-14",
    "stage": "CONFIRMED"
   }

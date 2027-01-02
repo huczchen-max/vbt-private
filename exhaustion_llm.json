@@ -1,29 +1,30 @@
 {
- "date": "2026-12-26",
- "generated_utc": "2026-12-26T12:32:25+00:00",
+ "date": "2027-01-02",
+ "generated_utc": "2027-01-02T13:07:26+00:00",
  "themes": {
   "ai": {
    "theme": "ai",
-   "extremity": -4,
+   "extremity": -2,
    "kol_unanimity": "split",
-   "direction_2wk": "hotter",
+   "direction_2wk": "cooler",
    "evidence": [
-    "SOXX down >40% from highs and Super Micro down >80%, with a Polymarket 'AI bubble burst' contract formally resolved YES on Dec 16",
-    "Michael Burry publicly declared 'The AI bubble has popped' (Dec 21-22) and said an Anthropic short position is 'getting close'",
-    "Washington Post (Dec 20) and Forbes (Dec 12) framed the sector with dot-com-bust comparisons amid neocloud financing failures (Nscale halting construction)",
-    "Goldman Sachs and Dan Ives publicly called the chip selloff 'overdone' and said the data center boom is 'nowhere close to peaking', while retail investors kept aggressively buying Nvidia dips"
+    "Michael Burry (New Yorker, Dec 28): \"I think the bubble has been busted\" while Nvidia financing troubles threaten the AI build-out",
+    "Gavin Baker counters that Nvidia could be worth $25-30 trillion on a dot-com Cisco comparison",
+    "Neocloud sector (NCLD, Nebius) fell sharply again in the most recent week on funding/debt worries after a 20-28% December bounce",
+    "Morningstar warns 2027 AI capex growth will decelerate sharply, the first slowdown since 2023, even as Dan Ives and Jensen Huang call it the largest infrastructure buildout in history"
    ]
   },
   "grid": {
    "theme": "grid",
-   "extremity": -2,
+   "extremity": -3,
    "kol_unanimity": "split",
-   "direction_2wk": "hotter",
+   "direction_2wk": "cooler",
    "evidence": [
-    "NuScale shed ~80% YTD while retail (Stocktwits) stayed bullish despite a Rothschild Sell rating/$1.60 target \u2014 institutional/retail split",
-    "GE Vernova fell on JPMorgan's 'peak orders' downgrade (target cut to $590 from $1,200) then rallied 19.4% in a week as Bernstein called the selloff overblown",
-    "Goldman: nuclear construction/grid connections hit records in 2026 even as nuclear stocks averaged -49% YTD \u2014 fundamentals-vs-price disconnect",
-    "Rothschild's Dec. 15 coverage split four nuclear names almost evenly between Buy and Sell, underscoring lack of analyst consensus"
+    "NuScale/Oklo down 68-78% YTD with stocktwits sentiment flipping to 'extremely bearish' after Romania contract loss and a securities class action filed",
+    "$30B+ market cap evaporated from new nuclear stocks with short sellers banking $2.1B in profits",
+    "GE Vernova sits 30% below record highs despite record $197B backlog; Huatai downgraded to Sell on 'peak orders' the same week Citi upgraded on 'discounting materially slower growth'",
+    "Huang's reinstatement sparked single-day rallies of 9-22% across Bloom Energy/GEV/Vistra/Core Scientific after a two-week slump, then faded again into year-end downgrades",
+    "Burry says the AI bubble 'has been busted' while Gavin Baker argues Nvidia is still cheap, reflecting unresolved top-KOL disagreement over the capex/power buildout thesis"
    ]
   },
   "robotics": {
@@ -32,47 +33,47 @@
    "kol_unanimity": "split",
    "direction_2wk": "hotter",
    "evidence": [
-    "Agility Robotics (AGLT) tripled in under 4 weeks to $16.17, trading at ~309x 2027 sales, blowing past every analyst price target",
-    "China A-share humanoid sector saw repeated back-to-back limit-up days (Dec 14-15) on OpenAI GPT-6.3 Astra catalyst",
-    "Musk declared Tesla is building Optimus 'in our image... we are the gods' and called it 'the best product of all time'",
-    "Counter-voices remain loud: Optimus called 'vaporware' by tech press amid a 10% Tesla drop, and Morgan Stanley says humanoid robots 'still have a long way to go'",
-    "Korean robot stocks (Rainbow Robotics) fell >10% in profit-taking after a 72% monthly surge, showing violent two-way volatility"
+    "Korean humanoid ETFs averaged ~31.7% gains in a month ahead of CES 2027, beating KOSDAQ by 26pp (FN News)",
+    "Figure AI's $39B valuation vastly exceeds disclosed revenue; bubble-research report calls it 'the clearest case' of overvaluation (The Inference / NewMarketPitch)",
+    "Agility Robotics (AGLT) swung from -52% post-IPO to +23% Christmas Eve rally to -11% days later, showing speculative whipsaw (CNBC/Kalkine)",
+    "FT/Interact Analysis: China shipped 50,000+ humanoid robots in 2026 but under 20% do real factory work, raising bubble concerns (i10x/FT)"
    ]
   },
   "defense": {
    "theme": "defense",
-   "extremity": 3,
+   "extremity": 2,
    "kol_unanimity": "split",
    "direction_2wk": "cooler",
    "evidence": [
-    "Space & Satellites theme screen showed 29%/0% bull/bear with +28.6% net flip on Dec 21, then RKLB/ASTS/LUNR/PL fell 7-9% in the following 48 hours on chip-export risk-off",
-    "PitchBook/VC debate explicitly framed as 'a live debate, not a settled one' with one VC saying 'I do not believe defense tech is in a bubble' while others warn of a hype cycle",
-    "AST SpaceMobile down ~67% YTD with Cramer calling it 'a very hard stock to own' even as analysts hold $40-53 price targets",
-    "Traditional primes (LMT, NOC, RTX) stayed calm/lower-beta with steady contract-win support, showing the extremity is concentrated in speculative space-tech, not the whole theme"
+    "German analysis: Rheinmetall/Hensoldt/Renk basket 45% below Oct 2025 highs, 'rally... is over'",
+    "Northrop Grumman ~27% off its March 2026 high as of early December",
+    "Space stocks (Rocket Lab -8%, Intuitive Machines -9%, AST SpaceMobile -8%) sold off sharply Dec 22 despite 56-75%+ analyst upside targets on SpaceX/LUNR/ASTS",
+    "Motley Fool's year-long 'defense stocks cost too much' thesis still running and partly vindicated by recent underperformance",
+    "Tikehau/Morningstar urging selectivity ('tide may not lift all boats') rather than blanket bullishness"
    ]
   },
   "health": {
    "theme": "health",
-   "extremity": 4,
-   "kol_unanimity": "bullish",
+   "extremity": 2,
+   "kol_unanimity": "split",
    "direction_2wk": "hotter",
    "evidence": [
-    "Healthcare sector hit record highs, outperforming tech by ~25pp over 3 months with media framing it as an 'antidote to tech tremors' (Reuters, Dec 7)",
-    "27 of 33 analysts rate Eli Lilly buy/strong-buy; Morgan Stanley and Truist both raised price targets in the past two weeks (CNBC, Dec 15; Everhint, Dec 21)",
-    "Moderna up ~745% YTD as best-performing S&P 500 stock, with a single trial readout sending shares up 28% in a day (MarketWatch/Archyde, Dec 23-24)",
-    "Novo Nordisk down 3.8% in a month with BofA issuing a bear target, and options strategists flagging crowded put-call ratios in GE HealthCare/Medtronic as sell signals"
+    "Scott Galloway declared GLP-1s 'the more transformative technology,' ranking them above OpenAI/Anthropic commercially (Yahoo Finance, ~12 days ago)",
+    "Morningstar: healthcare stocks up 19% in 2026 as rotation away from tech/AI accelerated, framed as 2027's safe bullish bet (Dec 29, 2026)",
+    "CNBC/Jefferies/Barclays urging selectivity and citing shrinking 2027 pipeline upside ('choose wisely'), tempering the bull case (Dec 31, 2026)",
+    "Recurring 'GLP-1 bubble' warnings citing discontinuation rates and a 52% drop in MA commercial insurance utilization (worldofdtcmarketing, ~62 days ago)"
    ]
   },
   "outlier": {
    "theme": "outlier",
-   "extremity": -2,
+   "extremity": 3,
    "kol_unanimity": "split",
    "direction_2wk": "hotter",
    "evidence": [
-    "SpaceX analyst targets span $10 (Galloway) to $800 (Raymond James), an unprecedented valuation dispersion signaling exhaustion of consensus",
-    "Coinbase down 57-62% YTD with bearish retail Stocktwits sentiment and Saylor's forced bitcoin sale triggering a selloff, yet rallying 3.55% and 2.71% in the two sessions before Dec 26",
-    "GE Vernova whipsawed between JPMorgan/Redburn downgrades and Citi/BofA upgrades, then surged 19% in its best week since listing",
-    "Palantir trades near 52-week highs even as Michael Burry's bearish bet and insider-selling headlines spook part of the crowd"
+    "Burry calls Palantir 'a bubble stock with a cult following' and shorts it via puts even as shares hit record highs and ~20% YTD gains",
+    "SpaceX analyst price targets leapfrogging from $220 to $300 to $800 even as Morningstar/Galloway see $10-70 downside targets",
+    "Longtime Tesla bear Whitney Tilson flips bullish calling Cybercab 'this decade's iPhone,' while retail Stocktwits sentiment stays bearish and stock is down 14% YTD",
+    "Huatai explicitly cites 'AI-power euphoria' while downgrading GE Vernova, even as Goldman names it a 2027 Top Pick with an $825-$1400 target"
    ]
   }
  }

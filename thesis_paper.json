@@ -34,7 +34,7 @@
   }
  },
  "broken_weeks": {
-  "BE": 1
+  "BE": 2
  },
  "ledger": [
   {
@@ -81,19 +81,13 @@
   }
  ],
  "snapshot": {
-  "date": "2026-12-26",
-  "account_equity": 86618.16,
-  "vbt2_budget": 34647.26,
-  "stock_sleeve": 27717.81,
-  "options_sleeve": 6929.45,
-  "options_committed": 6622.0,
+  "date": "2027-01-02",
+  "account_equity": 84650.37,
+  "vbt2_budget": 33860.15,
+  "stock_sleeve": 27088.12,
+  "options_sleeve": 6772.03,
+  "options_committed": 6753.0,
   "options_sizing": [
-   {
-    "ticker": "DE",
-    "strategy": "BULL_PUT_SPREAD",
-    "contracts": 1,
-    "max_loss_total": 2635.0
-   },
    {
     "ticker": "ZBRA",
     "strategy": "BULL_PUT_SPREAD",
@@ -105,6 +99,18 @@
     "strategy": "CALL_DEBIT_SPREAD",
     "contracts": 1,
     "max_loss_total": 2325.0
+   },
+   {
+    "ticker": "DUOL",
+    "strategy": "BULL_PUT_SPREAD",
+    "contracts": 2,
+    "max_loss_total": 1350.0
+   },
+   {
+    "ticker": "EW",
+    "strategy": "BULL_PUT_SPREAD",
+    "contracts": 3,
+    "max_loss_total": 1416.0
    }
   ],
   "book": {
@@ -115,7 +121,7 @@
     "door_at_entry": "IN-TREND",
     "target_weight": 0.27,
     "notional_at_entry": 8627.31,
-    "current_close": 760.19,
+    "current_close": 680.03,
     "door_now": "IN-TREND"
    },
    "GH": {
@@ -125,7 +131,7 @@
     "door_at_entry": "IN-TREND",
     "target_weight": 0.253,
     "notional_at_entry": 8087.93,
-    "current_close": 176.51,
+    "current_close": 174.37,
     "door_now": "IN-TREND"
    },
    "LLY": {
@@ -135,7 +141,7 @@
     "door_at_entry": "IN-TREND",
     "target_weight": 0.241,
     "notional_at_entry": 7718.8,
-    "current_close": 1349.81,
+    "current_close": 1326.73,
     "door_now": "IN-TREND"
    },
    "BE": {
@@ -145,7 +151,7 @@
     "door_at_entry": "IN-TREND",
     "target_weight": 0.236,
     "notional_at_entry": 7565.96,
-    "current_close": 212.42,
+    "current_close": 205.54,
     "door_now": "BROKEN"
    }
   }

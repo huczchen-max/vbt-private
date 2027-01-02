@@ -1,22 +1,6 @@
 {
  "open": [
   {
-   "ticker": "DE",
-   "strategy": "BULL_PUT_SPREAD",
-   "regime": "BULL-NORMAL",
-   "tag": "QUALITY",
-   "experimental": false,
-   "opened": "2026-11-28",
-   "exp": "2027-01-15",
-   "dte": 47,
-   "short_k": 590.0,
-   "long_k": 560.0,
-   "credit": 3.65,
-   "width": 30.0,
-   "max_loss": 26.35,
-   "spot_open": 654.24
-  },
-  {
    "ticker": "LLY",
    "strategy": "BULL_PUT_SPREAD",
    "regime": "BULL-NORMAL",
@@ -47,22 +31,6 @@
    "width": 20.0,
    "max_loss": 16.62,
    "spot_open": 332.15
-  },
-  {
-   "ticker": "LMT",
-   "strategy": "BULL_PUT_SPREAD",
-   "regime": "BULL-NORMAL",
-   "tag": "QUALITY",
-   "experimental": false,
-   "opened": "2026-12-05",
-   "exp": "2027-01-15",
-   "dte": 40,
-   "short_k": 565.0,
-   "long_k": 535.0,
-   "credit": 1.63,
-   "width": 30.0,
-   "max_loss": 28.37,
-   "spot_open": 627.11
   },
   {
    "ticker": "CACI",
@@ -143,22 +111,6 @@
    "width": 10.0,
    "max_loss": 9.35,
    "spot_open": 290.78
-  },
-  {
-   "ticker": "ISRG",
-   "strategy": "CASH_SECURED_PUT",
-   "regime": "RANGE",
-   "tag": "?",
-   "experimental": false,
-   "opened": "2026-12-12",
-   "exp": "2027-01-22",
-   "dte": 40,
-   "short_k": 350.0,
-   "long_k": null,
-   "credit": 5.33,
-   "width": null,
-   "max_loss": 344.67,
-   "spot_open": 402.67
   },
   {
    "ticker": "P",
@@ -303,6 +255,70 @@
    "width": null,
    "max_loss": 91.62,
    "spot_open": 108.03
+  },
+  {
+   "ticker": "ANET",
+   "strategy": "BULL_PUT_SPREAD",
+   "regime": "BULL-NORMAL",
+   "tag": "QUALITY",
+   "experimental": false,
+   "opened": "2027-01-02",
+   "exp": "2027-02-05",
+   "dte": 33,
+   "short_k": 205.0,
+   "long_k": 200.0,
+   "credit": 1.03,
+   "width": 5.0,
+   "max_loss": 3.97,
+   "spot_open": 228.02
+  },
+  {
+   "ticker": "SNOW",
+   "strategy": "BULL_PUT_SPREAD",
+   "regime": "BULL-NORMAL",
+   "tag": "QUALITY",
+   "experimental": false,
+   "opened": "2027-01-02",
+   "exp": "2027-02-05",
+   "dte": 33,
+   "short_k": 285.0,
+   "long_k": 270.0,
+   "credit": 3.65,
+   "width": 15.0,
+   "max_loss": 11.35,
+   "spot_open": 312.8
+  },
+  {
+   "ticker": "TLN",
+   "strategy": "BULL_PUT_SPREAD",
+   "regime": "BULL-NORMAL",
+   "tag": "QUALITY",
+   "experimental": false,
+   "opened": "2027-01-02",
+   "exp": "2027-02-19",
+   "dte": 47,
+   "short_k": 390.0,
+   "long_k": 370.0,
+   "credit": 5.1,
+   "width": 20.0,
+   "max_loss": 14.9,
+   "spot_open": 432.75
+  },
+  {
+   "ticker": "PLTR",
+   "strategy": "CALL_DEBIT_SPREAD",
+   "regime": "BULL-PARABOLIC",
+   "tag": "QUALITY",
+   "experimental": true,
+   "opened": "2027-01-02",
+   "exp": "2027-02-05",
+   "dte": 33,
+   "short_k": 225.0,
+   "long_k": 210.0,
+   "credit": -6.38,
+   "width": 15.0,
+   "max_loss": 6.38,
+   "spot_open": 210.54
   }
  ]
 }

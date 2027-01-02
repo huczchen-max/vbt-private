@@ -754,3 +754,54 @@ date,signal,ticker,name,tag,close,dd_pct,max_dd_26w_pct,to_high_pct,prior_52w_hi
 2026-12-26,BOTTOM,URGN,UroGen Pharma Ltd.,SPEC,29.66,-38.5,-48.7,62.6,48.22,1.5,Healthcare,Biotechnology,,12.230928,223.9,-26.3,-0.1
 2026-12-26,BOTTOM,VSTM,"Verastem, Inc.",SPEC,8.01,-20.2,-58.2,25.3,10.04,1.0,Healthcare,Biotechnology,,-5.1677423,113.6,-178.4,-0.09
 2026-12-26,BREAKOUT,WMG,Warner Music Group Corp.,QUALITY,34.46,0.0,-25.7,-1.1,34.07,18.1,Communication Services,Entertainment,24.971014,17.473936,7.1,10.0,0.26
+2027-01-02,DROP,NVTS,,,6.54,-79.4,-79.5,386.1,31.79,,,,,,,,
+2027-01-02,DROP,APP,,,493.24,-26.2,-66.3,35.6,668.63,,,,,,,,
+2027-01-02,DROP,ENPH,,,21.42,-70.4,-72.8,237.7,72.33,,,,,,,,
+2027-01-02,DROP,VOYG,,,21.29,-57.0,-62.2,132.6,49.53,,,,,,,,
+2027-01-02,DROP,ALAB,,,193.04,-60.0,-62.5,150.2,483.02,,,,,,,,
+2027-01-02,DROP,AMSC,,,24.5,-55.5,-63.4,124.5,55.01,,,,,,,,
+2027-01-02,DROP,AXTI,,,30.65,-76.9,-76.9,332.6,132.6,,,,,,,,
+2027-01-02,DROP,FICO,,,599.32,-63.1,-67.1,170.8,1623.18,,,,,,,,
+2027-01-02,DROP,MRVL,,,155.54,-47.8,-55.8,91.4,297.75,,,,,,,,
+2027-01-02,DROP,NBIS,,,85.94,-68.9,-69.0,221.4,276.17,,,,,,,,
+2027-01-02,DROP,OUST,,,26.85,-57.1,-60.0,132.8,62.52,,,,,,,,
+2027-01-02,DROP,PENG,,,36.1,-53.8,-54.8,116.6,78.2,,,,,,,,
+2027-01-02,DROP,RDW,,,5.97,-72.9,-73.5,269.2,22.04,,,,,,,,
+2027-01-02,DROP,RKLB,,,51.95,-63.7,-67.9,175.6,143.2,,,,,,,,
+2027-01-02,DROP,ARM,,,171.56,-57.4,-61.9,134.7,402.71,,,,,,,,
+2027-01-02,DROP,AMBQ,,,43.57,-51.8,-57.4,107.7,90.48,,,,,,,,
+2027-01-02,DROP,CIEN,,,254.4,-59.4,-61.8,146.5,627.0,,,,,,,,
+2027-01-02,DROP,DOCN,,,77.68,-55.4,-57.5,124.2,174.18,,,,,,,,
+2027-01-02,DROP,RMBS,,,92.99,-44.2,-58.8,79.4,166.78,,,,,,,,
+2027-01-02,DROP,GENI,,,6.54,-35.8,-54.4,61.5,10.56,,,,,,,,
+2027-01-02,DROP,ECHO,,,98.9,-27.6,-37.3,38.0,136.52,,,,,,,,
+2027-01-02,GRADUATED,EXTR,,,34.49,-0.4,-36.2,0.4,34.62,,,,,,,,
+2027-01-02,GRADUATED,BB,,,14.34,0.0,-38.4,-8.7,13.09,,,,,,,,
+2027-01-02,GRADUATED,BRZE,,,46.74,-0.0,-35.6,0.0,46.75,,,,,,,,
+2027-01-02,GRADUATED,TRUP,,,38.65,-2.0,-51.3,2.0,39.44,,,,,,,,
+2027-01-02,BOTTOM,ABCL,AbCellera Biologics Inc.,QUALITY,10.82,-27.0,-32.6,37.0,14.82,3.5,Healthcare,Biotechnology,,-15.42981,18.8,-218.6,0.03
+2027-01-02,BOTTOM,ACN,Accenture plc,QUALITY,234.04,-13.0,-52.1,15.0,269.05,138.0,Technology,Information Technology Services,16.622158,14.948013,3.7,11.5,9.5
+2027-01-02,BOTTOM,ADSK,"Autodesk, Inc.",QUALITY,218.45,-19.3,-36.7,34.2,293.17,45.4,Technology,Software - Application,24.823862,15.313243,16.6,23.0,3.18
+2027-01-02,BOTTOM,APPF,"AppFolio, Inc.",QUALITY,204.85,-9.3,-46.5,14.6,234.82,7.3,Technology,Software - Application,43.126316,24.63306,18.6,15.6,0.24
+2027-01-02,BOTTOM,CERT,"Certara, Inc.",QUALITY,10.64,-12.2,-48.4,14.0,12.12,1.6,Healthcare,Health Information Services,,27.284151,4.4,-15.1,0.07
+2027-01-02,BOTTOM,DFIN,"Donnelley Financial Solutions,",QUALITY,56.39,-17.2,-28.2,20.8,68.14,1.4,Technology,Software - Application,14.800525,9.992327,5.5,12.4,0.16
+2027-01-02,BOTTOM,FRSH,Freshworks Inc.,QUALITY,10.71,-28.1,-29.0,39.1,14.9,2.8,Technology,Software - Application,14.874999,12.307798,14.1,22.3,0.26
+2027-01-02,BOTTOM,GLOB,Globant S.A.,SPEC,40.9,-40.9,-66.0,71.3,70.08,1.8,Technology,Information Technology Services,19.023256,6.663832,-1.0,3.9,
+2027-01-02,BOTTOM,INSP,"Inspire Medical Systems, Inc.",SPEC,55.42,-41.3,-65.0,75.4,97.21,1.6,Healthcare,Medical Devices,16.896341,37.304287,-7.9,11.4,0.08
+2027-01-02,BOTTOM,KSS,Kohl's Corporation,QUALITY,22.16,-17.6,-32.0,21.3,26.89,2.5,Consumer Cyclical,Department Stores,5.0249434,11.8469095,1.8,3.3,0.47
+2027-01-02,BOTTOM,KVYO,"Klaviyo, Inc. Series A",QUALITY,19.31,-28.9,-53.3,50.4,29.04,5.4,Technology,Software - Application,643.6667,17.647112,24.6,0.5,0.26
+2027-01-02,BOTTOM,MMS,"Maximus, Inc.",SPEC,60.01,-36.7,-44.3,58.1,94.87,3.2,Industrials,Specialty Business Services,8.25447,6.4044824,-1.3,7.5,-0.03
+2027-01-02,BOTTOM,NE,Noble Corporation plc A,SPEC,41.74,-20.4,-29.2,25.6,52.41,6.7,Energy,Oil & Gas Drilling,122.76471,22.322289,-9.7,1.9,-0.07
+2027-01-02,BOTTOM,NTNX,"Nutanix, Inc.",QUALITY,53.09,-27.7,-37.3,38.3,73.41,14.5,Technology,Software - Infrastructure,9.741284,19.584263,15.2,53.7,0.78
+2027-01-02,BOTTOM,PCOR,"Procore Technologies, Inc.",QUALITY,75.39,-5.4,-45.4,5.7,79.71,11.3,Technology,Software - Application,,29.655882,18.7,-2.3,0.37
+2027-01-02,BOTTOM,PLNT,"Planet Fitness, Inc.",QUALITY,54.23,-45.3,-63.5,94.6,105.53,4.0,Consumer Cyclical,Leisure,18.445578,14.6878395,6.2,17.5,0.15
+2027-01-02,BOTTOM,POWI,"Power Integrations, Inc.",QUALITY,44.72,-46.4,-52.6,86.5,83.42,2.5,Technology,Semiconductors,56.607594,24.927536,5.5,9.8,0.07
+2027-01-02,BOTTOM,REPL,"Replimune Group, Inc.",SPEC,23.35,-7.9,-53.5,8.6,25.35,2.2,Healthcare,Biotechnology,,-34.807106,,0.0,-0.15
+2027-01-02,BOTTOM,RGEN,Repligen Corporation,QUALITY,176.98,-9.0,-20.5,9.9,194.57,11.3,Healthcare,Medical Instruments & Supplies,,66.940506,10.9,-1.5,0.11
+2027-01-02,BOTTOM,SDRL,Seadrill Limited,QUALITY,45.33,-16.4,-25.7,19.6,54.23,2.8,Energy,Oil & Gas Drilling,,12.757084,14.8,-1.2,0.22
+2027-01-02,BOTTOM,SHAK,"Shake Shack, Inc.",QUALITY,63.54,-38.2,-58.8,61.7,102.76,2.7,Consumer Cyclical,Restaurants,61.096157,43.969883,15.2,2.7,-0.07
+2027-01-02,BOTTOM,SSL,Sasol Ltd.,QUALITY,11.1,-35.3,-39.4,54.5,17.15,7.1,Basic Materials,Specialty Chemicals,10.0,4.050696,17.9,4.5,5.58
+2027-01-02,BOTTOM,TEM,"Tempus AI, Inc.",QUALITY,64.15,-22.3,-53.9,28.7,82.58,12.8,Healthcare,Health Information Services,,6897.8496,23.1,-12.5,0.04
+2027-01-02,BOTTOM,TRUP,"Trupanion, Inc.",QUALITY,38.65,-2.0,-51.3,2.0,39.44,1.7,Financial Services,Insurance - Property & Casualty,63.360657,8.844394,10.5,1.7,0.04
+2027-01-02,BOTTOM,TSCO,Tractor Supply Company,QUALITY,35.22,-35.2,-51.4,54.2,54.32,18.3,Consumer Cyclical,Specialty Retail,18.935484,17.125105,5.1,6.1,0.13
+2027-01-02,BOTTOM,UI,Ubiquiti Inc.,QUALITY,841.02,-17.8,-47.9,21.6,1022.88,50.9,Technology,Communication Equipment,45.982502,39.155457,39.9,30.1,0.8

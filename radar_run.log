@@ -1,28 +1,132 @@
-symbol directory: 6132 common-stock symbols
-scanned 200/6132
-scanned 1200/6132
-scanned 2200/6132
-scanned 3200/6132
 
-1 Failed download:
-['MFICL']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2026-12-01 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
-scanned 4200/6132
-scanned 5200/6132
-scanned 6132/6132
-analyzed: 2645 symbols past liquidity floors
-BOTTOM: 14, BREAKOUT: 6, watchlist: 209
-  BOTTOM QUALITY AERO   Grupo Aeromexico, S.A.B. d dd -18.4%  cap 2.8B  27.9% to 52w high
-  BOTTOM QUALITY ANGX   Angel Studios, Inc.        dd -5.9%  cap 1.0B  6.2% to 52w high
-  BOTTOM QUALITY BB     BlackBerry Limited         dd 0.0%  cap 7.6B  -2.6% to 52w high
-  BOTTOM QUALITY BRZE   Braze, Inc.                dd 0.0%  cap 5.4B  -0.1% to 52w high
-  BOTTOM QUALITY DT     Dynatrace, Inc.            dd -17.5%  cap 15.2B  21.3% to 52w high
-  BOTTOM QUALITY EFOR   Everforth, Inc.            dd -30.2%  cap 1.5B  43.3% to 52w high
-  BOTTOM QUALITY LITE   Lumentum Holdings Inc.     dd -42.7%  cap 57.3B  74.5% to 52w high
-  BOTTOM QUALITY OMER   Omeros Corporation         dd -24.1%  cap 1.1B  31.8% to 52w high
-  BOTTOM SPEC    SLS    SELLAS Life Sciences Group dd -43.1%  cap 2.2B  75.9% to 52w high
-  BOTTOM QUALITY SPOT   Spotify Technology S.A.    dd -1.9%  cap 127.8B  2.0% to 52w high
-  BOTTOM QUALITY TRMB   Trimble Inc.               dd -27.7%  cap 13.4B  38.3% to 52w high
-  BOTTOM QUALITY TRUP   Trupanion, Inc.            dd 0.0%  cap 1.7B  -2.0% to 52w high
-  BOTTOM SPEC    URGN   UroGen Pharma Ltd.         dd -38.5%  cap 1.5B  62.6% to 52w high
-  BOTTOM SPEC    VSTM   Verastem, Inc.             dd -20.2%  cap 1.0B  25.3% to 52w high
+15 Failed downloads:
+['ABCB', 'ACRE', 'ADAMZ', 'ADC', 'AGNC', 'AGNCM', 'ADAMN', 'AFCG', 'AGNCO', 'AGNCN', 'A', 'ADAMM', 'AGNCL', 'ADAML', 'AHR']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2024-12-31 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
+symbol directory: 6123 common-stock symbols
+scanned 200/6123
+
+3 Failed downloads:
+['APLE', 'AIZN', 'AKR']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2024-12-31 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
+
+7 Failed downloads:
+['AVAL', 'AQN', 'ATNI', 'AXS', 'ARE', 'ATHM', 'ATLCZ']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2024-12-31 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
+
+5 Failed downloads:
+['BCSF', 'BHR', 'BANF', 'BGS', 'BHE']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2024-12-31 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
+
+6 Failed downloads:
+['BXSL', 'BSRT', 'BXP', 'BNL', 'BRSP', 'BXMT']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2024-12-31 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
+
+6 Failed downloads:
+['CGBD', 'CCZ', 'CIGI', 'CCAP', 'CIM', 'CDP']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2024-12-31 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
+scanned 1200/6123
+
+5 Failed downloads:
+['CPHC', 'CRT', 'CLDT', 'CMSC', 'COLD']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2024-12-31 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
+
+7 Failed downloads:
+['DDS', 'DE', 'CTRE', 'CVBF', 'CURB', 'DEI', 'DCBG']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2024-12-31 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
+
+9 Failed downloads:
+['EARN', 'DOO', 'DPG', 'EFC', 'DRH', 'DNP', 'DTB', 'DOX', 'EGP']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2024-12-31 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
+
+8 Failed downloads:
+['FBRT', 'FBNC', 'EPRT', 'ENO', 'ESAB', 'EQBK', 'EPR', 'ENSG']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2024-12-31 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
+
+7 Failed downloads:
+['FMC', 'FPF', 'FITB', 'FMY', 'FR', 'FCPT', 'FSV']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2024-12-31 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
+scanned 2200/6123
+
+5 Failed downloads:
+['GHI', 'GJT', 'FULT', 'GECC', 'FVR']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2024-12-31 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
+
+5 Failed downloads:
+['HERZ', 'GPJA', 'HBANL', 'GVA', 'GSBD']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2024-12-31 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
+
+3 Failed downloads:
+['IIPR', 'HST', 'HUM']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2024-12-31 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
+
+4 Failed downloads:
+['INBK', 'ITW', 'ISTR', 'IRT']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2024-12-31 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
+
+8 Failed downloads:
+['KEP', 'KREF', 'KBDC', 'KRC', 'LECO', 'LFT', 'KTN', 'LADR']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2024-12-31 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
+scanned 3200/6123
+
+3 Failed downloads:
+['LII', 'LINE', 'LOAN']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2024-12-31 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
+
+5 Failed downloads:
+['MFA', 'MDLZ', 'MKZR', 'MITT', 'MPWR']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2024-12-31 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
+
+7 Failed downloads:
+['NEWT', 'NCDL', 'NBH', 'NFG', 'MSDL', 'NHI', 'MTR']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2024-12-31 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
+
+4 Failed downloads:
+['NLY', 'OBDC', 'NUE', 'NTR']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2024-12-31 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
+
+5 Failed downloads:
+['ORC', 'OFG', 'OR', 'ONL']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2024-12-31 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
+['OST']: YFException("The following 'Stock Splits' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2024-12-31 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
+scanned 4200/6123
+
+4 Failed downloads:
+['PEB', 'PK', 'PCG', 'PBT']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2024-12-31 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
+
+3 Failed downloads:
+['PRT', 'PRIM', 'RC']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2024-12-31 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
+
+6 Failed downloads:
+['RLJ', 'RITM', 'RHP', 'RRX', 'REFI', 'REXR']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2024-12-31 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
+
+3 Failed downloads:
+['SHO', 'SCM', 'RZC']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2024-12-31 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
+
+4 Failed downloads:
+['SOBO', 'SLG', 'STLD', 'STAG']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2024-12-31 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
+scanned 5200/6123
+
+7 Failed downloads:
+['SYK', 'SUNS', 'STWD', 'SUI', 'STN', 'TFII', 'TGLS']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2024-12-31 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
+
+7 Failed downloads:
+['TRIN', 'TRAK', 'TOWN', 'TRP', 'TSI', 'TTE']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2024-12-31 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
+['TVRD']: YFException("The following 'Stock Splits' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2024-12-31 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
+
+5 Failed downloads:
+['VOXR', 'UTG', 'USB', 'VET', 'VLTO']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2024-12-31 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
+
+4 Failed downloads:
+['WPC', 'WTW', 'XHR', 'VTR']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2024-12-31 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
+
+3 Failed downloads:
+['ZSQR']: YFException("The following 'Stock Splits' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2024-12-31 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
+['XRX', 'YORW']: YFException("The following 'Dividends' events are out-of-range, did not expect with interval 1wk: DatetimeIndex(['2024-12-31 00:00:00-05:00'],\n              dtype='datetime64[s, America/New_York]', freq=None)")
+scanned 6123/6123
+analyzed: 2508 symbols past liquidity floors
+BOTTOM: 26, BREAKOUT: 0, watchlist: 210
+  BOTTOM QUALITY ABCL   AbCellera Biologics Inc.   dd -27.0%  cap 3.5B  37.0% to 52w high
+  BOTTOM QUALITY ACN    Accenture plc              dd -13.0%  cap 138.0B  15.0% to 52w high
+  BOTTOM QUALITY ADSK   Autodesk, Inc.             dd -19.3%  cap 45.4B  34.2% to 52w high
+  BOTTOM QUALITY APPF   AppFolio, Inc.             dd -9.3%  cap 7.3B  14.6% to 52w high
+  BOTTOM QUALITY CERT   Certara, Inc.              dd -12.2%  cap 1.6B  14.0% to 52w high
+  BOTTOM QUALITY DFIN   Donnelley Financial Soluti dd -17.2%  cap 1.4B  20.8% to 52w high
+  BOTTOM QUALITY FRSH   Freshworks Inc.            dd -28.1%  cap 2.8B  39.1% to 52w high
+  BOTTOM SPEC    GLOB   Globant S.A.               dd -40.9%  cap 1.8B  71.3% to 52w high
+  BOTTOM SPEC    INSP   Inspire Medical Systems, I dd -41.3%  cap 1.6B  75.4% to 52w high
+  BOTTOM QUALITY KSS    Kohl's Corporation         dd -17.6%  cap 2.5B  21.3% to 52w high
+  BOTTOM QUALITY KVYO   Klaviyo, Inc. Series A     dd -28.9%  cap 5.4B  50.4% to 52w high
+  BOTTOM SPEC    MMS    Maximus, Inc.              dd -36.7%  cap 3.2B  58.1% to 52w high
+  BOTTOM SPEC    NE     Noble Corporation plc A    dd -20.4%  cap 6.7B  25.6% to 52w high
+  BOTTOM QUALITY NTNX   Nutanix, Inc.              dd -27.7%  cap 14.5B  38.3% to 52w high
+  BOTTOM QUALITY PCOR   Procore Technologies, Inc. dd -5.4%  cap 11.3B  5.7% to 52w high
+  BOTTOM QUALITY PLNT   Planet Fitness, Inc.       dd -45.3%  cap 4.0B  94.6% to 52w high
+  BOTTOM QUALITY POWI   Power Integrations, Inc.   dd -46.4%  cap 2.5B  86.5% to 52w high
+  BOTTOM SPEC    REPL   Replimune Group, Inc.      dd -7.9%  cap 2.2B  8.6% to 52w high
+  BOTTOM QUALITY RGEN   Repligen Corporation       dd -9.0%  cap 11.3B  9.9% to 52w high
+  BOTTOM QUALITY SDRL   Seadrill Limited           dd -16.4%  cap 2.8B  19.6% to 52w high
+  BOTTOM QUALITY SHAK   Shake Shack, Inc.          dd -38.2%  cap 2.7B  61.7% to 52w high
+  BOTTOM QUALITY SSL    Sasol Ltd.                 dd -35.3%  cap 7.1B  54.5% to 52w high
+  BOTTOM QUALITY TEM    Tempus AI, Inc.            dd -22.3%  cap 12.8B  28.7% to 52w high
+  BOTTOM QUALITY TRUP   Trupanion, Inc.            dd -2.0%  cap 1.7B  2.0% to 52w high
+  BOTTOM QUALITY TSCO   Tractor Supply Company     dd -35.2%  cap 18.3B  54.2% to 52w high
 status=ok
